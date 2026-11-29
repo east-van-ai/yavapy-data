@@ -55,7 +55,7 @@ siglab-py,44335880,,,,2026-11-14T01:31:29+00:00,,,,,,,,
 flmcp-studio,44335878,,,,,,,,,,,,
 dakarabase,44335848,,,,,,,,,,,,
 pocket-editor,44335847,,,,,,,,,,,,
-xpd,44335835,2.2.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and eight more libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-11-29T15:16:37+00:00,,https://github.com/bjoernaagaard/xpd,v2.2.0,4,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
+xpd,44335835,2.3.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and eight more libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-11-29T16:42:53+00:00,2026-11-29T17:37:42+00:00,https://github.com/bjoernaagaard/xpd,v2.3.0,4,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
 prism-code-review,44335833,,,,2026-11-14T18:37:08+00:00,,,,,,,,
 khipu-metabolomics,44335822,,,,,,,,,,,,
 minimage,44335818,,,,2026-11-16T04:43:48+00:00,,,,,,,,
@@ -333,7 +333,7 @@ pipelex,44334559,,,,2026-11-28T17:08:09+00:00,,,,,,,,
 queen-hive,44334550,,,,,,,,,,,,
 aiohikvision,44334549,,,,,,,,,,,,
 vigil-fuse,44334544,,,,,,,,,,,,
-peerhub,44334543,0.28.5,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-11-29T09:36:32+00:00,,https://github.com/greatgc-flow/peerhub,v0.28.5,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
+peerhub,44334543,0.29.0,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-11-29T16:00:27+00:00,2026-11-29T17:37:42+00:00,https://github.com/greatgc-flow/peerhub,v0.29.0,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
 godharness,44334537,,,,,,,,,,,,
 clarent-methods,44334527,,,,,,,,,,,,
 licensing,44334524,,,,2026-11-09T09:57:52+00:00,,,,,,,,
