@@ -31,7 +31,7 @@ cadbuildr-piping,44313932,,,,,,,,,,,,
 cadbuildr-architecture,44313927,,,,,,,,,,,,
 runlight,44313920,,,,2026-11-25T16:48:14+00:00,,,,,,,,
 cadbuildr-flatpack,44313916,,,,,,,,,,,,
-bitranox-skills,44313911,11.29.9,"The bitranox Claude Code skill collection and its hooks, installable without the plugin marketplace.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development,2026-11-29T00:24:11+00:00,,https://github.com/bitranox/bitranox-skills,v11.29.9,92,plugins/bitranox/skills/devops-bmk/SKILL.md,agent-memory; agent-skills; agentic-ai; ai-agents; anthropic; claude; claude-code; claude-code-hooks; claude-code-plugin; claude-code-skills; developer-tools; llm; long-term-memory; plugin-marketplace; prompt-engineering; pypi; python; self-improving; self-learning,NOASSERTION,"agent-skills, ai-agents, anthropic, claude, claude-code"
+bitranox-skills,44313911,11.31.0,"The bitranox Claude Code skill collection and its hooks, installable without the plugin marketplace.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development,2026-11-29T01:27:23+00:00,2026-11-29T01:37:41+00:00,https://github.com/bitranox/bitranox-skills,v11.31.0,97,plugins/bitranox/skills/devops-bmk/SKILL.md,agent-memory; agent-skills; agentic-ai; ai-agents; anthropic; claude; claude-code; claude-code-hooks; claude-code-plugin; claude-code-skills; developer-tools; llm; long-term-memory; plugin-marketplace; prompt-engineering; pypi; python; self-improving; self-learning,NOASSERTION,"agent-skills, ai-agents, anthropic, claude, claude-code"
 dagz,44313908,,,,2026-09-02T09:11:34+00:00,,,,,,,,
 dup-presenter,44313906,,,,,,,,,,,,
 probe-research,44313905,,,,2026-11-28T08:13:46+00:00,,,,,,,,
@@ -48,7 +48,7 @@ dwy-apple-notify,44313865,,,,,,,,,,,,
 fibernet,44313861,,,,,,,,,,,,
 ffwf-tau-tokens,44313858,,,,,,,,,,,,
 ffwf-tau,44313857,,,,,,,,,,,,
-code-coordinator,44313835,0.5.874,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-11-28T22:46:33+00:00,,https://github.com/JDonaghy/claude-coordinator,v0.5.874,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
+code-coordinator,44313835,0.5.875,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-11-29T00:58:48+00:00,2026-11-29T01:37:41+00:00,https://github.com/JDonaghy/claude-coordinator,v0.5.875,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
 nexy,44313829,,,,2026-11-16T19:55:14+00:00,,,,,,,,
 torchmonarch,44313824,,,,2026-11-13T23:20:06+00:00,,,,,,,,
 gamai-guard,44313823,,,,2026-11-01T14:26:36+00:00,,,,,,,,
@@ -123,7 +123,7 @@ vapoursynth-dfttest2-hiprtc,44313542,,,,,,,,,,,,
 lightwave2d,44313533,,,,2026-10-27T15:30:54+00:00,,,,,,,,
 code-puppy,44313527,,,,,,,,,,,,
 anvil,44313517,,,,,,,,,,,,
-xpd,44313514,1.2.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and eight more libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-11-28T23:35:01+00:00,,https://github.com/bjoernaagaard/xpd,v1.2.0,4,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
+xpd,44313514,1.3.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and eight more libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-11-29T00:44:29+00:00,2026-11-29T01:37:41+00:00,https://github.com/bjoernaagaard/xpd,v1.3.0,4,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
 git-overlap,44313510,,,,,,,,,,,,
 vapoursynth-dfttest2-gcc,44313509,,,,,,,,,,,,
 napari-vipp,44313506,,,,,,,,,,,,
@@ -264,7 +264,7 @@ basejump,44312836,,,,,,,,,,,,
 valun,44312833,,,,2026-11-13T21:40:45+00:00,,,,,,,,
 codext,44312830,2.0.1,Native codecs extension,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Programming Language :: Python :: 3; Topic :: Software Development :: Libraries :: Python Modules,2026-11-01T10:24:33+00:00,,https://github.com/dhondta/python-codext,,,,alphabet; base; base36; base45; base58; base62; braille; cli-tools; codecs; cryptography; cryptography-tools; ctf; ctf-tools; decode-strings; decoder; encoder-decoder; encoding; encodings; infosec; python,GPL-3.0,"python, development, programming, codecs, encodings"
 gama-l,44312827,,,,2026-11-05T20:40:03+00:00,,,,,,,,
-runpane,44312825,2.4.264,Thin PyPI installer and remote setup CLI for Pane,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Software Development,2026-11-28T23:01:17+00:00,,https://github.com/greenfield-inc/Pane,v2.4.264,41,claude-plugin/skills/pane/SKILL.md,agent-manager; agentic-ai; agents; ai; aider; claude-code; cli; codex; coding-agents; cursor-ai; desktop; developer; electron; git; opencode; orchestration; parallel-agents; terminal; windows; worktree-manager,NOASSERTION,"pane, installer, remote, daemon, cli"
+runpane,44312825,2.4.265,Thin PyPI installer and remote setup CLI for Pane,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Software Development,2026-11-29T00:15:25+00:00,2026-11-29T01:37:41+00:00,https://github.com/greenfield-inc/Pane,v2.4.265,41,claude-plugin/skills/pane/SKILL.md,agent-manager; agentic-ai; agents; ai; aider; claude-code; cli; codex; coding-agents; cursor-ai; desktop; developer; electron; git; opencode; orchestration; parallel-agents; terminal; windows; worktree-manager,NOASSERTION,"pane, installer, remote, daemon, cli"
 canvasxpress,44312822,,,,,,,,,,,,
 aollivierre-sca,44312819,,,,,,,,,,,,
 chiefofstaff,44312816,,,,,,,,,,,,
@@ -348,7 +348,7 @@ megacode-agent-sdk,44312452,,,,2026-11-06T05:34:30+00:00,,,,,,,,
 pyqtschema,44312442,,,,,,,,,,,,
 hunspell-sv,44312434,,,,,,,,,,,,
 karcytics-sdk,44312424,,,,,,,,,,,,
-oblako,44312421,0.7.5,"AWS data services on your machine: real engines behind the AWS APIs, for unmodified boto3 code",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Database; Topic :: Software Development :: Testing,2026-11-28T16:29:58+00:00,,https://github.com/almostly/oblako,v0.7.5,1,.claude/skills/check-bedrock-mapping/SKILL.md,ai; aws; local-first; machine-learning,Apache-2.0,"athena, aws, boto3, dynamodb, glue, local, redshift, s3"
+oblako,44312421,0.7.6,"AWS data services on your machine: real engines behind the AWS APIs, for unmodified boto3 code",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Database; Topic :: Software Development :: Testing,2026-11-28T23:58:13+00:00,2026-11-29T01:37:41+00:00,https://github.com/almostly/oblako,v0.7.6,1,.claude/skills/check-bedrock-mapping/SKILL.md,ai; aws; local-first; machine-learning,Apache-2.0,"athena, aws, boto3, dynamodb, glue, local, redshift, s3"
 own-baseline,44312418,,,,,,,,,,,,
 aliasgate,44312415,,,,,,,,,,,,
 napkinstack,44312412,,,,,,,,,,,,
@@ -376,7 +376,7 @@ python-vaultwarden2,44312277,,,,,,,,,,,,
 pqproof,44312274,,,,,,,,,,,,
 vxci,44312273,,,,2026-11-02T05:41:24+00:00,,,,,,,,
 quiddity,44312270,,,,,,,,,,,,
-moarch-py,44312266,0.4.0,"FastAPI CLI — scaffold a feature-first FastAPI project on uv, SQLAlchemy and Alembic, with your own conventions.",Development Status :: 3 - Alpha; Environment :: Console; Framework :: FastAPI; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Code Generators,2026-11-27T16:38:34+00:00,,https://github.com/SuperMoooo/moarch-py,v0.4.0,10,.agents/skills/explain/SKILL.md,,MIT,"alembic, cli, fastapi, scaffolding, sqlalchemy, uv"
+moarch-py,44312266,0.5.1,"FastAPI CLI — scaffold a feature-first FastAPI project on uv, SQLAlchemy and Alembic, with your own conventions.",Development Status :: 3 - Alpha; Environment :: Console; Framework :: FastAPI; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Code Generators,2026-11-28T23:53:04+00:00,2026-11-29T01:37:41+00:00,https://github.com/SuperMoooo/moarch-py,v0.5.1,10,.agents/skills/explain/SKILL.md,,MIT,"alembic, cli, fastapi, scaffolding, sqlalchemy, uv"
 diffcone,44312256,,,,,,,,,,,,
 edgepoint-booster,44312253,,,,,,,,,,,,
 vahana,44312250,,,,,,,,,,,,
@@ -428,7 +428,7 @@ dap-prompt-dsl,44312031,,,,,,,,,,,,
 dap-engine,44312030,,,,,,,,,,,,
 dap-database,44312029,,,,,,,,,,,,
 dap-cli,44312028,,,,,,,,,,,,
-assetcat,44312015,1.0.2,"AssetCat: index, search and browse a big game asset library, with licenses and AI provenance in plain files.",Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Games/Entertainment; Topic :: Multimedia :: Graphics; Topic :: Multimedia :: Sound/Audio,2026-11-13T06:32:25+00:00,,https://github.com/digitalhobbit/assetcat,v1.0.2,1,skills/assetcat/SKILL.md,asset-management; claude-code; cli; fastapi; game-assets; gamedev; local-ai; pixel-art; semantic-search; siglip; sprites,MIT,"asset browser, asset library, game assets, gamedev, licenses, sprites"
+assetcat,44312015,1.1.0,"AssetCat: index, search and browse a big game asset library, with licenses and AI provenance in plain files.",Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Games/Entertainment; Topic :: Multimedia :: Graphics; Topic :: Multimedia :: Sound/Audio,2026-11-28T23:43:21+00:00,2026-11-29T01:37:41+00:00,https://github.com/digitalhobbit/assetcat,v1.1.0,1,skills/assetcat/SKILL.md,asset-management; claude-code; cli; fastapi; game-assets; gamedev; local-ai; pixel-art; semantic-search; siglip; sprites,MIT,"asset browser, asset library, game assets, gamedev, licenses, sprites"
 mcp-drongo,44312012,,,,,,,,,,,,
 qig-stack,44312009,,,,2026-11-18T01:49:17+00:00,,,,,,,,
 paces,44312003,,,,2026-11-02T18:49:32+00:00,,,,,,,,
