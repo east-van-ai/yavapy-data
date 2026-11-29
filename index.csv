@@ -104709,16 +104709,16 @@ fontpkg-andada-pro,42570698,,,,2026-10-22T01:31:30+00:00,2026-11-29T00:07:48+00:
 fontpkg-titan-one,42570691,,,,2026-10-22T01:31:28+00:00,2026-11-29T00:07:48+00:00,,,,,,,
 fontpkg-yanone-kaffeesatz,42570683,,,,2026-10-22T01:31:26+00:00,2026-11-29T00:07:48+00:00,,,,,,,
 fontpkg-syne,42570676,,,,2026-10-22T01:31:25+00:00,2026-11-29T00:07:48+00:00,,,,,,,
-z-image-studio,42570624,,,,,,,,,,,,
-adext,42570597,,,,,,,,,,,,
-bcmc,42570588,,,,,,,,,,,,
-zerocap-api,42570527,,,,,,,,,,,,
-priorityheader,42570490,,,,,,,,,,,,
-lazystack,42570456,,,,,,,,,,,,
-fdnpy,42570430,,,,,,,,,,,,
-tuicast,42570423,,,,,,,,,,,,
-terser-hints,42570418,,,,,,,,,,,,
-py-terser,42570417,,,,,,,,,,,,
+z-image-studio,42570624,,,,2026-10-22T01:30:21+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+adext,42570597,,,,2026-10-22T01:29:23+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+bcmc,42570588,0.2.0,a CLI-centric broadcast and multicast validation tool,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Intended Audience :: Telecommunications Industry; License :: OSI Approved :: BSD License; Natural Language :: English; Programming Language :: Python :: 3; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: System :: Networking; Topic :: System :: Networking :: Monitoring; Topic :: Utilities,2026-10-22T01:28:57+00:00,2026-11-29T00:22:48+00:00,https://github.com/joshschmelzle/bcmc,v0.2.0,0,,,BSD-3-Clause,"bcmc, broadcast, multicast"
+zerocap-api,42570527,,,,2026-10-22T01:26:10+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+priorityheader,42570490,1.0.0,"Parse, merge and build the HTTP Priority field and PRIORITY_UPDATE frames (RFC 9218), zero dependencies and typed.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Internet :: WWW/HTTP; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-10-22T01:25:15+00:00,2026-11-29T00:22:48+00:00,https://github.com/JaviLianes8/priorityheader,,,,,MIT,"headers, http, http2, http3, priority, priority-update, rfc9218, rfc9651, structured-fields"
+lazystack,42570456,,,,2026-10-22T01:22:20+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+fdnpy,42570430,,,,2026-10-22T01:21:29+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+tuicast,42570423,,,,2026-10-22T01:21:13+00:00,2026-11-29T00:22:48+00:00,,,,,,,
+terser-hints,42570418,0.3.0,Type hint stubs for py-terser,Development Status :: 3 - Alpha; Environment :: Console; Environment :: Plugins; Framework :: Hatch; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: Free Threading; Programming Language :: Python :: Free Threading :: 3 - Stable; Programming Language :: Python :: Implementation :: CPython; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Software Development :: Pre-processors; Topic :: Text Processing :: General; Topic :: Utilities,2026-10-22T01:20:51+00:00,2026-11-29T00:22:48+00:00,https://github.com/MadeByAlpha/py-terser,,,,,MIT,"compressor, mangler, minifier, minify, uglifier, uglify"
+py-terser,42570417,0.3.0,Fork of python-minifier: transform Python project into its most compact representation,Development Status :: 3 - Alpha; Environment :: Console; Environment :: Plugins; Framework :: Hatch; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: Free Threading; Programming Language :: Python :: Free Threading :: 3 - Stable; Programming Language :: Python :: Implementation :: CPython; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Software Development :: Pre-processors; Topic :: Text Processing :: General; Topic :: Utilities,2026-10-22T01:20:50+00:00,2026-11-29T00:22:48+00:00,https://github.com/MadeByAlpha/py-terser,,,,,MIT,"compressor, mangler, minifier, minify, uglifier, uglify"
 tantivy,42570344,,,,,,,,,,,,
 pkgforge,42570329,,,,,,,,,,,,
 libcellml,42570312,,,,,,,,,,,,
