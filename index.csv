@@ -104878,16 +104878,16 @@ isojson,42569083,,,,2026-10-22T00:25:54+00:00,2026-11-29T01:22:47+00:00,,,,,,,
 funredpandagames,42569041,,,,2026-10-22T00:24:51+00:00,2026-11-29T01:22:47+00:00,,,,,,,
 md-to-office,42569036,1.0.2,Markdown → 排版规范的中文 Word/PDF；把稿内的 ASCII 字符画替换成真正的分层框图；附公文模板引擎,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Natural Language :: Chinese (Simplified); Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Office/Business :: Office Suites; Topic :: Text Processing :: Markup :: Markdown,2026-10-22T00:24:47+00:00,2026-11-29T01:22:47+00:00,https://github.com/darkknight110/md-to-office,v1.0.2,1,SKILL.md,agent-skill; architecture-diagram; ascii-art; chinese; cli; documentation; docx; libreoffice; markdown; pdf; python-docx; word,MIT,"markdown, docx, word, pdf, chinese, typography, diagram, gongwen, 公文"
 deliverable-check,42569033,1.0.2,交付前体检：Excel 会不会被算错、方案骨架够不够、稿子改了几轮（可复跑的测量，不是打分）,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Natural Language :: Chinese (Simplified); Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Office/Business; Topic :: Scientific/Engineering :: Information Analysis,2026-10-22T00:24:43+00:00,2026-11-29T01:22:47+00:00,https://github.com/darkknight110/deliverable-check,v1.0.2,1,SKILL.md,,MIT,"excel, audit, data-quality, chinese, proposal, writing, delivery, preflight"
-server-sentinel,42569021,,,,,,,,,,,,
-pack-doctor,42569020,,,,,,,,,,,,
-forge-server-doctor,42569019,,,,,,,,,,,,
-voxweaver,42568976,,,,,,,,,,,,
-localtools-cli-output-to-json,42568861,,,,,,,,,,,,
-clinvar-proto,42568828,,,,,,,,,,,,
-vartests,42568794,,,,,,,,,,,,
-walley-sdk,42568790,,,,,,,,,,,,
-bolt-anchors,42568782,,,,,,,,,,,,
-tokenprune,42568655,,,,,,,,,,,,
+server-sentinel,42569021,1.1.0,Tells you when your Minecraft server crashed the SAME way as last time. Read-only log watcher with crash signatures.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Games/Entertainment; Topic :: System :: Monitoring; Topic :: Utilities,2026-10-22T00:24:14+00:00,2026-11-29T01:37:57+00:00,https://github.com/jaakoby/server-sentinel,,,,crash-report; forge; minecraft; minecraft-server; modded-minecraft; monitoring; neoforge; python; server-admin; troubleshooting,MIT,"minecraft, minecraft-server, monitoring, crash-report, forge, neoforge, modded-minecraft, log-monitoring, server-admin"
+pack-doctor,42569020,1.1.0,"Finds the IDs your Minecraft modpack references that no installed mod registers -- dead IDs in quests, KubeJS scripts and datapacks.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Games/Entertainment; Topic :: System :: Monitoring; Topic :: Utilities,2026-10-22T00:24:13+00:00,2026-11-29T01:37:57+00:00,https://github.com/jaakoby/pack-doctor,,,,datapack; forge; kubejs; minecraft; minecraft-server; modded-minecraft; modpack; modpack-development; neoforge; python; troubleshooting; validation,MIT,"minecraft, modpack, kubejs, datapack, forge, neoforge, modded-minecraft, modpack-development, validation, ftbquests"
+forge-server-doctor,42569019,1.1.0,"Reads a modded Minecraft crash report and tells you which mod actually broke it. Forge and NeoForge, 1.16-1.21.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Games/Entertainment; Topic :: System :: Monitoring; Topic :: Utilities,2026-10-22T00:24:12+00:00,2026-11-29T01:37:57+00:00,https://github.com/jaakoby/forge-server-doctor,,,,crash-analysis; crash-report; diagnostics; forge; log-analysis; minecraft; minecraft-server; modded-minecraft; neoforge; python; server-admin; troubleshooting,MIT,"minecraft, forge, neoforge, crash-report, modded-minecraft, minecraft-server, crash-analysis, log-analysis, troubleshooting"
+voxweaver,42568976,,,,,2026-11-29T01:37:57+00:00,,,,,,,
+localtools-cli-output-to-json,42568861,,,,2026-10-22T00:17:47+00:00,2026-11-29T01:37:57+00:00,,,,,,,
+clinvar-proto,42568828,,,,2026-10-22T00:16:16+00:00,2026-11-29T01:37:57+00:00,,,,,,,
+vartests,42568794,,,,2026-10-22T00:14:45+00:00,2026-11-29T01:37:57+00:00,,,,,,,
+walley-sdk,42568790,,,,2026-10-22T00:14:37+00:00,2026-11-29T01:37:57+00:00,,,,,,,
+bolt-anchors,42568782,,,,2026-10-22T00:14:32+00:00,2026-11-29T01:37:57+00:00,,,,,,,
+tokenprune,42568655,,,,2026-10-22T00:09:42+00:00,2026-11-29T01:37:57+00:00,,,,,,,
 natcashify-flask,42568593,,,,,,,,,,,,
 natcashify-fastapi,42568592,,,,,,,,,,,,
 natcashify-django,42568591,,,,,,,,,,,,
