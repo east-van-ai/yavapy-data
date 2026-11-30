@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-agentenv-framework-protocol,44387673,,,,2026-11-29T05:43:01+00:00,,,,,,,,
-people-context,44387670,1.6.0,Local-first MCP server giving AI agents contextual knowledge about the people in your life,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Database; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-30T10:09:27+00:00,,https://github.com/JinyangWang27/people-context,v1.6.0,8,skills/who/SKILL.md,ai-agents; ai-memory; claude; claude-code; codex; cursor; local-first; mcp; mcp-server; model-context-protocol; personal-crm; privacy; python; sqlite,MIT,"ai-agents, local-first, mcp, model-context-protocol, personal-context"
-ezcompiler,44387667,4.1.3,Project compilation and distribution framework for Python projects,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries :: Python Modules,2026-10-26T17:13:29+00:00,,https://github.com/neuraaak/ezcompiler,v4.1.3,0,,build-tool; compiler; cx-freeze; developer-tools; executable; helper-library; nuitka; packaging; pyinstaller; python; python-library; python3,MIT,"compilation, cx_freeze, distribution, packaging, pyinstaller, versioning"
-microsoft-agents-testing,44387666,,,,,,,,,,,,
-microsoft-agents-storage-cosmos,44387663,,,,,,,,,,,,
-microsoft-agents-storage-blob,44387662,,,,,,,,,,,,
-microsoft-agents-hosting-teams,44387661,,,,,,,,,,,,
-microsoft-agents-hosting-slack,44387660,,,,,,,,,,,,
-microsoft-agents-hosting-msteams,44387659,,,,,,,,,,,,
-microsoft-agents-hosting-fastapi,44387658,,,,,,,,,,,,
+agentenv-framework-protocol,44387673,,,,2026-11-30T18:04:01+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+people-context,44387670,1.6.1,Local-first MCP server giving AI agents contextual knowledge about the people in your life,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Database; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-30T18:03:59+00:00,2026-11-30T18:37:36+00:00,https://github.com/JinyangWang27/people-context,v1.6.1,8,skills/who/SKILL.md,ai-agents; ai-memory; claude; claude-code; codex; cursor; local-first; mcp; mcp-server; model-context-protocol; personal-crm; privacy; python; sqlite,MIT,"ai-agents, local-first, mcp, model-context-protocol, personal-context"
+ezcompiler,44387667,4.2.1,Project compilation and distribution framework for Python projects,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries :: Python Modules,2026-11-30T18:31:05+00:00,2026-11-30T18:37:36+00:00,https://github.com/neuraaak/ezcompiler,v4.2.1,0,,build-tool; compiler; cx-freeze; developer-tools; executable; helper-library; nuitka; packaging; pyinstaller; python; python-library; python3,MIT,"compilation, cx_freeze, distribution, packaging, pyinstaller, versioning"
+microsoft-agents-testing,44387666,,,,2026-11-30T18:03:41+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-storage-cosmos,44387663,,,,2026-11-30T18:03:40+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-storage-blob,44387662,,,,2026-11-30T18:03:38+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-hosting-teams,44387661,,,,2026-11-30T18:03:37+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-hosting-slack,44387660,,,,2026-11-30T18:03:36+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-hosting-msteams,44387659,,,,2026-11-30T18:03:35+00:00,2026-11-30T18:37:36+00:00,,,,,,,
+microsoft-agents-hosting-fastapi,44387658,,,,2026-11-30T18:03:34+00:00,2026-11-30T18:37:36+00:00,,,,,,,
 microsoft-agents-hosting-dialogs,44387657,,,,,,,,,,,,
 microsoft-agents-hosting-core,44387656,,,,,,,,,,,,
 microsoft-agents-hosting-aiohttp,44387655,,,,,,,,,,,,
