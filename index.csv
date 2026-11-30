@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-rammappy,44357271,,,,2026-11-28T06:02:04+00:00,,,,,,,,
-swarmauri-storage-webdav,44357269,,,,2026-11-05T07:53:50+00:00,,,,,,,,
-marmalade-ai,44357265,,,,,,,,,,,,
-mcp-gee-sweet,44357260,,,,2026-11-12T06:41:22+00:00,,,,,,,,
-swarmauri-storage-s3fs,44357251,,,,,,,,,,,,
-brimp,44357248,,,,,,,,,,,,
-mcp-openai-pro,44357246,,,,,,,,,,,,
-poop-detector,44357239,1.1.2,犬のトイレの変化を検知して通知するローカル監視ツール,Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: Web Environment; Intended Audience :: End Users/Desktop; Natural Language :: Japanese; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Home Automation; Topic :: Multimedia :: Video :: Capture,2026-11-27T00:14:47+00:00,,https://github.com/ysakae/poop-detector,v1.1.2,0,,dog; home-automation; monitoring; opencv; pet; python; rtsp,MIT,"camera, dog, monitoring, ntfy, opencv, pet, rtsp, toilet"
-mcp-producer,44357238,,,,2026-11-29T21:52:41+00:00,,,,,,,,
-readme-standards,44357231,,,,,,,,,,,,
+rammappy,44357271,,,,2026-11-30T03:56:35+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+swarmauri-storage-webdav,44357269,,,,2026-11-30T03:56:33+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+marmalade-ai,44357265,0.2.0,"Open source alternative to Profound, Peec AI and Jam: find out which brands AI recommends to your buyers.",Environment :: Console; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Internet :: WWW/HTTP :: Indexing/Search,2026-11-30T03:56:31+00:00,2026-11-30T04:37:37+00:00,https://github.com/AlexjComeau/marmalade,v0.2.0,8,plugin/skills/ai-bot-traffic/SKILL.md,aeo; agent-skills; ai-search; ai-search-visibility; ai-visibility; ai-visibility-tracking; answer-engine-optimization; brand-monitoring; chatgpt; claude-code-plugin; claude-code-skill; gemini; generative-engine-optimization; geo; geo-optimization; gtm-engineering; llm-seo; mcp; perplexity; seo,MIT,"aeo, geo, ai-visibility, ai-search, llm-seo, generative-engine-optimization, agent-skills, mcp, treg"
+mcp-gee-sweet,44357260,,,,2026-11-12T06:41:22+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+swarmauri-storage-s3fs,44357251,,,,2026-11-30T03:55:51+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+brimp,44357248,,,,2026-11-30T03:55:39+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+mcp-openai-pro,44357246,,,,2026-11-30T03:55:39+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+poop-detector,44357239,1.5.1,犬のトイレの変化を検知して通知するローカル監視ツール,Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: Web Environment; Intended Audience :: End Users/Desktop; Natural Language :: Japanese; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Home Automation; Topic :: Multimedia :: Video :: Capture,2026-11-30T03:55:32+00:00,2026-11-30T04:37:37+00:00,https://github.com/ysakae/poop-detector,v1.5.1,0,,dog; home-automation; monitoring; opencv; pet; python; rtsp,MIT,"camera, dog, monitoring, ntfy, opencv, pet, rtsp, toilet"
+mcp-producer,44357238,,,,2026-11-30T03:55:32+00:00,2026-11-30T04:37:37+00:00,,,,,,,
+readme-standards,44357231,0.1.5,"Versioned package README generation, authoring checks, and pytest gates.",Environment :: Console; Framework :: Pytest; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Documentation; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-11-30T03:55:25+00:00,2026-11-30T04:37:37+00:00,https://github.com/groupsum/readme-standards,v0.1.5,0,,badges; continuous-integration; documentation; documentation-standards; markdown; monorepo; pytest-plugin; python; python-packaging; readme; readme-generator; readme-linter,Apache-2.0,"badge generation, continuous integration, documentation, documentation standards, markdown, monorepo, pytest plugin, python packaging, readme, readme generator, readme linter"
 mcp-minimax,44357228,,,,2026-11-29T21:52:29+00:00,,,,,,,,
 mcp-hailuo,44357225,,,,,,,,,,,,
 mcp-wan,44357222,,,,2026-11-29T21:52:36+00:00,,,,,,,,
