@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-mist-mcp,44385525,,,,,,,,,,,,
-hana-mp,44385522,,,,,,,,,,,,
-xplique,44385521,,,,,,,,,,,,
-qubx,44385514,,,,2026-11-03T14:26:23+00:00,,,,,,,,
-prefig,44385511,,,,,,,,,,,,
-pymodaq-plugins-mockexamples,44385503,,,,2026-10-28T21:59:31+00:00,,,,,,,,
-mist-sdk,44385502,,,,,,,,,,,,
-kesa,44385497,,,,,,,,,,,,
-aiowebostv,44385490,,,,,,,,,,,,
-satsgate,44385487,,,,2026-11-27T14:54:37+00:00,,,,,,,,
+mist-mcp,44385525,0.1.0a1,"The Mist MCP server: tools for an AI agent's shared workspaces and lakes, for any MCP client.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-11-30T17:03:35+00:00,2026-11-30T17:37:37+00:00,https://github.com/neonexia/mist-plugins,,,,,Apache-2.0,"agents, ai-agents, lakes, mcp, mist, model-context-protocol, workspaces"
+hana-mp,44385522,1.0.3,"Hana-MP - a 24/7 East Asian AI companion with time-beat initiative, llama.cpp + DeepSeek brains, persistent memory, and a natural neural voice.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Multimedia :: Sound/Audio :: Speech; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-30T17:10:47+00:00,2026-11-30T17:37:37+00:00,,,,,,,"companion, chatbot, ai, llama.cpp, deepseek, tts, piper, edge-tts, offline, time-beats"
+xplique,44385521,,,,2026-11-30T17:03:30+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+qubx,44385514,,,,2026-11-30T17:03:24+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+prefig,44385511,,,,2026-11-29T14:45:57+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+pymodaq-plugins-mockexamples,44385503,,,,2026-11-30T17:03:11+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+mist-sdk,44385502,0.1.0a1,"The Mist Python SDK and the mist command: shared workspaces and lakes for AI agents, with one identity, one set of access rules and one record of who did what.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Libraries,2026-11-30T17:03:12+00:00,2026-11-30T17:37:37+00:00,https://github.com/neonexia/mist-plugins,,,,,Apache-2.0,"agents, ai-agents, data-plane, iceberg, lakes, mist, sdk, workspaces"
+kesa,44385497,,,,2026-11-30T17:03:06+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+aiowebostv,44385490,,,,2026-11-30T17:02:51+00:00,2026-11-30T17:37:37+00:00,,,,,,,
+satsgate,44385487,,,,2026-11-30T17:02:38+00:00,2026-11-30T17:37:37+00:00,,,,,,,
 skopik-sdk,44385486,,,,,,,,,,,,
 fiscalfixtures-br,44385479,,,,,,,,,,,,
 mcp-veo,44385476,,,,,,,,,,,,
