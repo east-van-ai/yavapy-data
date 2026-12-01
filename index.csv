@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-colibri-artifacts,44420476,,,,,,,,,,,,
-bauplan,44420473,0.3.7,The client SDK and CLI for Bauplan,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Rust; Typing :: Typed,2026-11-06T17:03:17+00:00,,https://github.com/BauplanLabs/bauplan,v0.3.7,0,,,Apache-2.0,"bauplan, data-pipelines, iceberg, lakehouse, data-versioning"
-c2cciutils,44420472,,,,2025-10-28T12:31:33+00:00,,,,,,,,
-pybiocfilecache,44420468,,,,,,,,,,,,
-missioncache-install,44420467,1.0.27,Bootstrap installer for MissionCache - the project manager for Claude Code,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: System :: Installation/Setup,2026-10-26T16:49:08+00:00,,https://github.com/missioncache/missioncache,,,,ai-tools; claude-code; cli; developer-tools; fastapi; mcp; project-management; python,MIT,"bootstrap, claude, installer, missioncache, plugin"
-mcp-missioncache,44420462,,,,2026-10-26T16:47:57+00:00,,,,,,,,
-gamai-guard,44420459,,,,2026-11-29T17:49:54+00:00,,,,,,,,
-missioncache-db,44420456,,,,2026-10-26T16:47:48+00:00,,,,,,,,
-durin-agent,44420455,,,,,,,,,,,,
-mxcubeweb,44420452,,,,,,,,,,,,
+colibri-artifacts,44420476,,,,2026-12-01T10:12:32+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+bauplan,44420473,0.3.7,The client SDK and CLI for Bauplan,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Rust; Typing :: Typed,2026-11-06T17:03:17+00:00,2026-12-01T10:37:38+00:00,https://github.com/BauplanLabs/bauplan,v0.3.7,0,,,Apache-2.0,"bauplan, data-pipelines, iceberg, lakehouse, data-versioning"
+c2cciutils,44420472,,,,2025-10-28T12:31:33+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+pybiocfilecache,44420468,,,,2026-12-01T10:12:09+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+missioncache-install,44420467,1.0.29,Bootstrap installer for MissionCache - the project manager for Claude Code,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: System :: Installation/Setup,2026-12-01T10:12:08+00:00,2026-12-01T10:37:38+00:00,https://github.com/missioncache/missioncache,,,,ai-tools; claude-code; cli; developer-tools; fastapi; mcp; project-management; python,MIT,"bootstrap, claude, installer, missioncache, plugin"
+mcp-missioncache,44420462,,,,2026-12-01T10:12:05+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+gamai-guard,44420459,,,,2026-12-01T10:12:02+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+missioncache-db,44420456,,,,2026-12-01T10:11:55+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+durin-agent,44420455,,,,2026-12-01T10:11:52+00:00,2026-12-01T10:37:38+00:00,,,,,,,
+mxcubeweb,44420452,,,,2026-12-01T10:11:53+00:00,2026-12-01T10:37:38+00:00,,,,,,,
 pubrules,44420449,,,,,,,,,,,,
 siwpan-agent,44420445,,,,,,,,,,,,
 sigil-profile,44420444,,,,2026-11-01T12:52:54+00:00,,,,,,,,
