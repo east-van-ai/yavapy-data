@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-naughtynodes,44429843,,,,,,,,,,,,
-openmeter,44429841,,,,2026-11-17T13:58:02+00:00,,,,,,,,
-letschatty,44429839,,,,2026-11-26T17:12:58+00:00,,,,,,,,
-iii-sdk,44429836,,,,,,,,,,,,
-warn-scraper,44429833,,,,2026-03-07T01:37:52+00:00,,,,,,,,
-imio-events-core,44429830,,,,,,,,,,,,
-music-assistant-models,44429827,1.1.247,Music Assistant Base Models,Environment :: Console; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15,2026-11-19T02:14:12+00:00,,,,,,,,
-gonogox,44429824,,,,,,,,,,,,
-sqlfluff-templater-sqlsource,44429821,,,,,,,,,,,,
-biosteam,44429818,,,,,,,,,,,,
+naughtynodes,44429843,,,,2026-12-01T14:07:41+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+openmeter,44429841,,,,2026-11-29T20:25:50+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+letschatty,44429839,,,,2026-12-01T14:07:02+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+iii-sdk,44429836,,,,2026-11-25T11:46:24+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+warn-scraper,44429833,,,,2026-12-01T14:11:37+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+imio-events-core,44429830,,,,2026-12-01T14:06:44+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+music-assistant-models,44429827,1.1.256,Music Assistant Base Models,Environment :: Console; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15,2026-12-01T14:06:43+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+gonogox,44429824,,,,2026-12-01T14:06:34+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+sqlfluff-templater-sqlsource,44429821,,,,2026-11-29T15:59:45+00:00,2026-12-01T14:37:36+00:00,,,,,,,
+biosteam,44429818,2.55.6,The Biorefinery Simulation and Techno-Economic Analysis Modules,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: Manufacturing; Intended Audience :: Science/Research; License :: OSI Approved :: University of Illinois/NCSA Open Source License; Natural Language :: English; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX; Operating System :: POSIX :: BSD; Operating System :: POSIX :: Linux; Operating System :: Unix; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: Implementation :: CPython; Topic :: Education; Topic :: Scientific/Engineering; Topic :: Scientific/Engineering :: Chemistry; Topic :: Scientific/Engineering :: Mathematics,2026-12-01T14:06:31+00:00,2026-12-01T14:37:36+00:00,https://github.com/BioSTEAMDevelopmentGroup/biosteam,,,,biochemical-process; bioprocess; biorefinery; centrifuge; chemical-engineering; distillation; fermentation; flash; heat-exchanger; life-cycle-assessment; monte-carlo; process-simulation; pump; reactor; sensitivity-analysis; techno-economic-analysis; thermodynamics; unit-operation,NOASSERTION,"chemical process simulation, bioprocess engineering, mass and energy balance, material properties, phase equilibrium, CABBI, biorefinery, biofuel, bioproducts"
 boto3-stubs-full,44429816,1.43.125,All-in-one type annotations for boto3 1.43.125 generated with mypy-boto3-builder 8.12.0,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Programming Language :: Python :: Implementation :: CPython; Typing :: Stubs Only,2026-11-06T04:58:23+00:00,,https://github.com/youtype/mypy_boto3_builder,,,,annotations; annotations-builder; auto-generated; autocomplete; boto3; boto3-stubs; docker; emacs; mypy; mypy-stubs; pycharm; pyright; python3; sublime-text; type-annotations; typeshed; vscode,MIT,"boto3, boto3-stubs, type-annotations, mypy, typeshed, autocomplete"
 iii-observability,44429813,,,,,,,,,,,,
 heinzel,44429808,0.9.59,An open-source crew of Heinzels that drafts your team's busywork and asks before anything leaves your machine.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Typing :: Typed,2026-11-29T21:03:00+00:00,,https://github.com/helmut-hoffer-von-ankershoffen/heinzel,v0.9.59,21,.claude/skills/codify/SKILL.md,ai-agents; claude-code; cli; mcp; modulith; pluggy; product-development; python; typer; uv,MIT,"agents, cli, pluggy, product-development, typer, workflows"
