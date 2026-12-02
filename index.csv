@@ -113367,16 +113367,16 @@ shim,42480601,1.2.3,Local traffic visibility and privacy controls for coding age
 md2plain,42480580,0.2.0,Convert Markdown letters to plain-text email bodies.,Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Communications :: Email; Topic :: Text Processing :: Markup,2026-10-20T08:23:22+00:00,2026-12-02T02:52:46+00:00,https://github.com/hoshF/md2plain,v0.2.0,0,,cli; clipboard; email; linux; macos; markdown; plain-text; wayland,MIT,"cli, clipboard, email, markdown, plain-text, wayland"
 aiosaj,42480564,,,,2026-10-20T08:23:08+00:00,2026-12-02T02:52:46+00:00,,,,,,,
 doiggie-dataverse,42480525,,,,2026-10-20T08:21:27+00:00,2026-12-02T02:52:46+00:00,,,,,,,
-glpwniou,42480518,,,,,,,,,,,,
-doiggie-figshare,42480515,,,,,,,,,,,,
-django-reversion-rest-framework,42480507,,,,,,,,,,,,
-finopal-py-sdk,42480496,,,,,,,,,,,,
-doiggie-invenio,42480412,,,,,,,,,,,,
-cuddler,42480366,,,,,,,,,,,,
-aimarket-oracle-landauer,42480310,,,,,,,,,,,,
-tokenwatt-check,42480304,,,,,,,,,,,,
-django-mfa,42480253,,,,,,,,,,,,
-holoscan-cli,42480250,,,,,,,,,,,,
+glpwniou,42480518,1.0.1,Rogue Man-in-The-Middle GLPI server used to obtain RCE on managed devices. For AUTHORIZED USE only,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Information Technology; License :: OSI Approved :: GNU General Public License v3 (GPLv3); Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Security,2026-10-20T08:20:52+00:00,2026-12-02T03:07:55+00:00,https://github.com/FenriskSecurity/glpwniou,,,,,GPL-3.0,"esc17, glpi, mitm, pentest, red-team, security"
+doiggie-figshare,42480515,,,,2026-10-20T08:20:39+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+django-reversion-rest-framework,42480507,,,,2026-10-20T08:20:15+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+finopal-py-sdk,42480496,,,,2026-10-20T08:20:07+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+doiggie-invenio,42480412,,,,2026-10-20T08:17:07+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+cuddler,42480366,,,,2026-10-20T08:15:39+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+aimarket-oracle-landauer,42480310,,,,2026-10-20T08:14:42+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+tokenwatt-check,42480304,0.4.2,"Check whether the GPU you rented performs like it should: power cap, clocks under load, compute, memory bandwidth, PCIe, disk and network.",Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Programming Language :: Python :: 3; Topic :: System :: Benchmark; Topic :: System :: Hardware,2026-10-20T08:14:28+00:00,2026-12-02T03:07:55+00:00,https://github.com/tokenwatt/tokenwatt-check,v0.4.2,0,,benchmark; cloud-gpu; gpu; h100; h200; inference; llm; nvidia; runpod; vast-ai,MIT,"benchmark, cloud, gpu, h100, inference, llm, nvidia, runpod, vast.ai"
+django-mfa,42480253,,,,2026-10-20T08:13:15+00:00,2026-12-02T03:07:55+00:00,,,,,,,
+holoscan-cli,42480250,5.0.0,Command line interface for HoloHub-style Holoscan source-project workflows.,Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: GPU :: NVIDIA CUDA :: 12; Environment :: GPU :: NVIDIA CUDA :: 13; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: Healthcare Industry; Intended Audience :: Science/Research; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-10-20T08:13:05+00:00,2026-12-02T03:07:55+00:00,https://github.com/nvidia-holoscan/holoscan-cli,v5.0.0,0,,,Apache-2.0,"AI, holoscan, medical, streaming, HPC, nvidia, docker, container"
 eii-cloud,42480232,,,,,,,,,,,,
 doiggie,42480218,,,,,,,,,,,,
 keelmap,42480191,,,,,,,,,,,,
