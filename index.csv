@@ -56786,26 +56786,26 @@ vdi2770,43792002,,,,,,,,,,,,
 behave-modern-json-report,43791993,,,,,,,,,,,,
 designate-tempest-plugin,43791984,,,,,,,,,,,,
 noisysecrets,43791913,,,,,,,,,,,,
-haystack-enterprise-sdk,43791905,,,,,,,,,,,,
-klayout-pex-plugin-palace,43791871,,,,,,,,,,,,
-skeltahtls,43791865,,,,2026-10-28T19:56:35+00:00,,,,,,,,
-agtmls-scorecard,43791857,,,,,,,,,,,,
-parrotia,43791839,,,,,,,,,,,,
-rusender,43791836,,,,,,,,,,,,
-bad-ass-mcp,43791831,,,,,,,,,,,,
-llama-index-tools-flashdata,43791826,,,,,,,,,,,,
-flashdata-youtube-video-download-api,43791823,,,,,,,,,,,,
-flashdata-youtube-transcript,43791818,,,,,,,,,,,,
-flashdata-youtube-trainability,43791814,,,,,,,,,,,,
-flashdata-youtube-suggestions,43791809,,,,,,,,,,,,
-cedar-policy-mcp-schema-generator,43791806,,,,,,,,,,,,
-flashdata-youtube-search-extended,43791805,,,,,,,,,,,,
-flashdata-youtube-search,43791799,,,,,,,,,,,,
-flashdata-youtube-metadata,43791794,,,,,,,,,,,,
-flashdata-youtube-cloud-storage,43791785,,,,,,,,,,,,
-archival-structures,43791776,,,,2026-11-02T17:27:21+00:00,,,,,,,,
-flashdata-youtube-channel,43791774,,,,,,,,,,,,
-flashdata-youtube-captions,43791758,,,,,,,,,,,,
+haystack-enterprise-sdk,43791905,1.1.4,Python SDK and CLI for the Haystack Enterprise Platform,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence; Typing :: Typed,2026-11-17T16:24:23+00:00,2026-12-02T12:07:39+00:00,https://github.com/deepset-ai/haystack-enterprise-sdk,v1.1.4,0,,python,Apache-2.0,"agents, deepset, haystack, llm, pipelines, rag, sdk"
+klayout-pex-plugin-palace,43791871,,,,2026-11-17T16:23:38+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+skeltahtls,43791865,,,,2026-11-17T16:23:17+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+agtmls-scorecard,43791857,0.0.35,"Score a repository against the AgtMLS rubric, and say how much of the rubric could actually be evaluated",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Topic :: Software Development :: Quality Assurance,2026-11-17T16:23:04+00:00,2026-12-02T12:07:39+00:00,https://github.com/sebastienrousseau/agtmls-scorecard,v0.0.35,0,,,Apache-2.0,"agtmls, ci, quality, scorecard, supply-chain"
+parrotia,43791839,1.5.3,"Fast, free, fully local audio/video transcription powered by Whisper.",Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: X11 Applications; Intended Audience :: End Users/Desktop; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.9; Topic :: Multimedia :: Sound/Audio :: Speech; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-17T16:22:30+00:00,2026-12-02T12:07:39+00:00,https://github.com/igorbispo99/ParrotIA,v1.5.3,0,,,AGPL-3.0,"whisper, transcription, speech-to-text, subtitles, faster-whisper, offline"
+rusender,43791836,,,,2026-11-17T16:22:23+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+bad-ass-mcp,43791831,2.2.1,"Cross-platform desktop GUI automation MCP: accessibility tree first, vision as last resort",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Desktop Environment; Topic :: Software Development :: Testing,2026-11-17T16:22:12+00:00,2026-12-02T12:07:39+00:00,https://github.com/HoldMyBeer-gg/bad-ass-mcp,v2.2.1,0,,accessibility; accessibility-tree; ai-agents; at-spi; axuielement; claude; computer-use; cross-platform; desktop-automation; electron; gui-automation; linux; llm-tools; macos; mcp; mcp-server; model-context-protocol; python; ui-automation; windows,MIT,"a11y, accessibility, automation, claude, desktop, gui, mcp"
+llama-index-tools-flashdata,43791826,,,,2026-11-17T16:21:47+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+flashdata-youtube-video-download-api,43791823,,,,2026-11-17T16:21:42+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+flashdata-youtube-transcript,43791818,0.3.0,Export timestamped automatic captions for retrieval with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:37+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-transcript"
+flashdata-youtube-trainability,43791814,0.3.0,Record Creative Commons license-label evidence with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:32+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-trainability"
+flashdata-youtube-suggestions,43791809,0.3.0,Expand research topics with localized autocomplete with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:28+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-suggestions"
+cedar-policy-mcp-schema-generator,43791806,,,,2026-11-17T16:21:24+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+flashdata-youtube-search-extended,43791805,0.3.0,Build a larger video discovery dataset with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:23+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-search-extended"
+flashdata-youtube-search,43791799,0.3.0,Discover videos for a research shortlist with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:19+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-search"
+flashdata-youtube-metadata,43791794,0.3.0,Inspect video metadata and chapters before ingestion with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:14+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-metadata"
+flashdata-youtube-cloud-storage,43791785,0.3.0,Deliver authorized YouTube media to your cloud storage with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:09+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-download"
+archival-structures,43791776,,,,2026-11-17T16:21:05+00:00,2026-12-02T12:07:39+00:00,,,,,,,
+flashdata-youtube-channel,43791774,0.3.0,Snapshot channel metadata and recent videos with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:21:05+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-channel"
+flashdata-youtube-captions,43791758,0.3.0,Export uploader captions for subtitle review with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:20:57+00:00,2026-12-02T12:07:39+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, json, uvx, youtube-captions"
 gemini-faf-mcp,43791751,,,,2026-11-17T16:20:54+00:00,2026-12-02T11:52:47+00:00,,,,,,,
 flashdata-haystack,43791745,,,,2026-11-17T16:20:52+00:00,2026-12-02T11:52:47+00:00,,,,,,,
 flashdata-google-videos,43791740,0.3.0,Find video tutorials across websites with the FlashData JSON CLI,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3,2026-11-17T16:20:47+00:00,2026-12-02T11:52:47+00:00,https://github.com/flashdatadev/flashdata-mcp,,,,,,"cli, flashdata, google-videos, json, uvx"
