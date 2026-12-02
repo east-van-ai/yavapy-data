@@ -115323,16 +115323,16 @@ fury,42459107,2.1.0,FURY - Free Unified Rendering in pYthon. A free and open-sou
 eous,42459051,0.3.0,Fuzzy hashing tool for PE and ELF binaries on x86 and x86-64,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Rust; Topic :: Security; Topic :: Software Development :: Disassemblers; Typing :: Typed,2026-10-19T20:45:09+00:00,2026-12-02T19:38:06+00:00,https://github.com/jiacwng/eous,v0.3.0,0,,binary-analysis; code-similarity; disassembly; elf; fuzzy-hashing; locality-sensitive-hashing; malware-analysis; minhash; portable-executable; x86,MIT,"binary-analysis, similarity, minhash, fuzzy-hashing, disassembly, pe, elf, malware"
 bound-entangled,42459019,,,,2026-10-19T20:44:36+00:00,2026-12-02T19:38:06+00:00,,,,,,,
 fastframe-pandas,42458987,0.1.1,Deterministic source rewrites for common pandas anti-patterns,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-10-19T20:44:01+00:00,2026-12-02T19:38:06+00:00,https://github.com/anurag-23werty/FastFrame,v0.1.1,0,,,MIT,"pandas, numpy, performance, linting, refactoring"
-ilwis,42458707,,,,,,,,,,,,
-inkvault,42458700,,,,,,,,,,,,
-agentpowers,42458655,,,,,,,,,,,,
-pypomes-s3,42458650,,,,,,,,,,,,
-sfskills-mcp,42458641,,,,,,,,,,,,
-kredent,42458605,,,,,,,,,,,,
-coder-music-cli,42458583,,,,,,,,,,,,
-qerexa,42458520,,,,,,,,,,,,
-veritas-research,42458506,,,,,,,,,,,,
-wirelessxpl,42458487,,,,,,,,,,,,
+ilwis,42458707,,,,2026-10-19T20:42:40+00:00,2026-12-02T19:52:59+00:00,,,,,,,
+inkvault,42458700,0.3.4,"A local long-term memory: rescue your Pieces history, keep every Claude Code and Codex session and your browser history, and search it all from any MCP client.",Development Status :: 3 - Alpha; Environment :: Console; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Utilities,2026-10-19T20:42:37+00:00,2026-12-02T19:52:59+00:00,https://github.com/sandoreclegane/inkvault,v0.3.4,0,,ai-memory; claude; claude-code; codex; inkvault; local-first; mcp; mcp-server; memory; pieces; pieces-for-developers; sqlite,MIT,"browser-history, claude, claude-code, codex, export, local-first, mcp, memory, pieces"
+agentpowers,42458655,0.1.12,"AgentPowers CLI — discover, install, and publish marketplace skills",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Libraries,2026-10-19T20:42:15+00:00,2026-12-02T19:52:59+00:00,https://github.com/AgentPowers-AI/agentpowers-app,,,,,,"agents, claude, cli, marketplace, skills"
+pypomes-s3,42458650,,,,2026-10-19T20:41:59+00:00,2026-12-02T19:52:59+00:00,,,,,,,
+sfskills-mcp,42458641,,,,2026-10-19T20:41:22+00:00,2026-12-02T19:52:59+00:00,,,,,,,
+kredent,42458605,,,,2026-10-19T20:39:51+00:00,2026-12-02T19:52:59+00:00,,,,,,,
+coder-music-cli,42458583,0.12.0,"A command-line music application for coders with daemon support, radio streaming, and AI-generated music",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Multimedia :: Sound/Audio :: Players,2026-10-19T20:39:24+00:00,2026-12-02T19:52:59+00:00,https://github.com/luongnv89/music-cli,v0.12.0,0,,coder; music-player; programming; terminal,MIT,"music, cli, daemon, radio, ai-music, focus, coding, background-music, lofi, productivity"
+qerexa,42458520,,,,2026-10-19T20:38:11+00:00,2026-12-02T19:52:59+00:00,,,,,,,
+veritas-research,42458506,1.0.1,"Veritas Deep Research Agent - deep, iterative web research with a live terminal UI",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Information Analysis,2026-10-19T20:37:53+00:00,2026-12-02T19:52:59+00:00,https://github.com/Nyvo2010/veritas,v1.0.1,0,,,MIT,"research, tui, llm, openai-compatible, tavily"
+wirelessxpl,42458487,,,,,2026-12-02T19:52:59+00:00,,,,,,,
 adxpl,42458467,,,,,,,,,,,,
 industrialxpl,42458462,,,,,,,,,,,,
 berthq-client,42458320,,,,,,,,,,,,
