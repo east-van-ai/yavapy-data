@@ -114659,16 +114659,16 @@ pdk-perspective,42466373,,,,2026-10-20T00:36:55+00:00,2026-12-02T14:22:47+00:00,
 polars-ta,42466329,,,,2026-10-20T00:35:09+00:00,2026-12-02T14:22:47+00:00,,,,,,,
 mcp-server-kicad,42466290,,,,2026-10-20T00:31:42+00:00,2026-12-02T14:22:47+00:00,,,,,,,
 arc76-algorand,42466279,,,,2026-10-20T00:30:40+00:00,2026-12-02T14:22:47+00:00,,,,,,,
-nvidia-tao-deploy,42466210,,,,,,,,,,,,
-nvidia-tao-pytorch,42466208,,,,,,,,,,,,
-shushrun,42466201,,,,,,,,,,,,
-nvidia-tao-ds,42466195,,,,,,,,,,,,
-nvidia-tao-core,42466168,,,,,,,,,,,,
-py-simba-pop-tools,42466134,,,,,,,,,,,,
-permspolicy,42466105,,,,,,,,,,,,
-viaheader,42466096,,,,,,,,,,,,
-e3series,42466069,,,,,,,,,,,,
-sprout-social-mcp,42466065,,,,,,,,,,,,
+nvidia-tao-deploy,42466210,7.3.0,NVIDIA's package for deploying models from TAO Toolkit.,Environment :: Console; License :: Other/Proprietary License; Natural Language :: English; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-20T00:26:09+00:00,2026-12-02T14:38:02+00:00,,,,,,,"nvidia, tao, tensorrt"
+nvidia-tao-pytorch,42466208,7.3.0,NVIDIA's package for DNN implementation on PyTorch for use with TAO Toolkit.,Environment :: Console; License :: OSI Approved :: Apache Software License; Natural Language :: English; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-20T00:25:51+00:00,2026-12-02T14:38:02+00:00,,,,,,,"nvidia, tao, pytorch"
+shushrun,42466201,1.2.0,Run a command quietly unless it fails.,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3 :: Only; Topic :: System :: Logging; Topic :: System :: Systems Administration; Topic :: Utilities,2026-10-20T00:25:33+00:00,2026-12-02T14:38:02+00:00,https://gitlab.com/paulto/shushrun,,,,,,"cron, journald, logging, stderr, systemd, wrapper"
+nvidia-tao-ds,42466195,7.3.0,NVIDIA's package for Data-services for use with TAO Toolkit.,Environment :: Console; License :: Other/Proprietary License; Natural Language :: English; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.8; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-20T00:25:25+00:00,2026-12-02T14:38:02+00:00,,,,,,,"nvidia, tao, tf2"
+nvidia-tao-core,42466168,7.3.0,NVIDIA's package for core modules common across TAO Toolkit DNNs.,Environment :: Console; License :: Other/Proprietary License; Natural Language :: English; Operating System :: POSIX :: Linux; Programming Language :: Python; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-20T00:24:56+00:00,2026-12-02T14:38:02+00:00,,,,,,,"nvidia, tao, core"
+py-simba-pop-tools,42466134,,,,2026-10-20T00:23:49+00:00,2026-12-02T14:38:02+00:00,,,,,,,
+permspolicy,42466105,0.2.0,"Parse, build and check Permissions-Policy headers and iframe allow attributes, typed and zero-dependency",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Internet :: WWW/HTTP; Topic :: Security; Typing :: Typed,2026-10-20T00:22:40+00:00,2026-12-02T14:38:02+00:00,https://github.com/JaviLianes8/permspolicy,,,,,MIT,"allow, feature-policy, headers, http, iframe, permissions-policy, rfc9651, security, structured-fields"
+viaheader,42466096,,,,2026-10-20T00:22:22+00:00,2026-12-02T14:38:02+00:00,,,,,,,
+e3series,42466069,,,,2026-09-08T10:15:53+00:00,2026-12-02T14:38:02+00:00,,,,,,,
+sprout-social-mcp,42466065,,,,2026-10-20T00:20:46+00:00,2026-12-02T14:38:02+00:00,,,,,,,
 geoslice,42466062,,,,,,,,,,,,
 tenspec,42466059,,,,,,,,,,,,
 merge-hydradb,42465901,,,,,,,,,,,,
