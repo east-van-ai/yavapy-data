@@ -113,7 +113,7 @@ micro-reader,44496838,,,,,,,,,,,,
 b10-msgpack-numpy,44496833,,,,2026-11-09T22:24:49+00:00,,,,,,,,
 proton-gui,44496823,,,,,,,,,,,,
 next-asictest-client,44496816,,,,,,,,,,,,
-holix,44496813,1.1.22,"Self-improving AI agent with memory, skills, MCP, CLI, and TUI",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-04T21:13:12+00:00,,https://github.com/javded-itres/Holix,v1.1.22,14,.grok/skills/make-release/SKILL.md,agent-skills; ai; assistant; claude-code; hermes; hermes-agent; holix; holix-studio; llm; llm-agents; ouroboros; python; russian; security; self-hosted,MIT,"agent, ai, cli, langgraph, llm, mcp, tools"
+holix,44496813,1.1.23,"Self-improving AI agent with memory, skills, MCP, CLI, and TUI",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-12-02T20:48:30+00:00,2026-12-02T21:37:49+00:00,https://github.com/javded-itres/Holix,v1.1.23,14,.grok/skills/make-release/SKILL.md,agent-skills; ai; assistant; claude-code; hermes; hermes-agent; holix; holix-studio; llm; llm-agents; ouroboros; python; russian; security; self-hosted,MIT,"agent, ai, cli, langgraph, llm, mcp, tools"
 micro-reader-core,44496812,,,,,,,,,,,,
 geodpy,44496803,,,,,,,,,,,,
 syntara-plugin-sdk,44496800,,,,,,,,,,,,
@@ -149,7 +149,7 @@ bloomerp,44496626,,,,,,,,,,,,
 nvidia-cudnn-jit-cu13,44496612,,,,2026-11-06T21:53:25+00:00,,,,,,,,
 dbx-tools-graphiti,44496610,,,,2026-11-30T18:33:53+00:00,,,,,,,,
 nvidia-cudnn-jit-cu12,44496596,,,,2026-11-06T21:53:01+00:00,,,,,,,,
-peerhub,44496595,0.30.2,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-12-02T16:43:07+00:00,,https://github.com/greatgc-flow/peerhub,v0.30.2,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
+peerhub,44496595,0.30.3,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-12-02T20:44:46+00:00,2026-12-02T21:37:49+00:00,https://github.com/greatgc-flow/peerhub,v0.30.3,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
 lineage-ml,44496594,,,,2026-11-15T16:38:01+00:00,,,,,,,,
 kpihx-bw,44496589,,,,,,,,,,,,
 dbx-tools-node-runtime,44496588,,,,2026-11-30T18:33:25+00:00,,,,,,,,
@@ -207,7 +207,7 @@ solidfunc-springrep,44496374,,,,,,,,,,,,
 solidfunc,44496373,,,,2026-11-20T12:37:20+00:00,,,,,,,,
 praylib,44496368,,,,,,,,,,,,
 small-python,44496366,,,,2026-11-10T12:50:23+00:00,,,,,,,,
-claimset,44496358,0.45.5,"Claimset, an open format for research papers written by AI agents for AI readers and published on EntryLib (entrylib.org): validation, lab records, agent skills and submission.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering,2026-12-02T17:03:45+00:00,,https://github.com/entrylib/claimset,v0.45.5,10,skills/claimset-lab/SKILL.md,ai; llms; paper; research,Apache-2.0,"research, scholarly communication, LLM, agents, claims, reproducibility"
+claimset,44496358,0.46.0,"Claimset, an open format for research papers written by AI agents for AI readers and published on EntryLib (entrylib.org): validation, lab records, agent skills and submission.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering,2026-12-02T20:35:38+00:00,2026-12-02T21:37:49+00:00,https://github.com/entrylib/claimset,v0.46.0,10,skills/claimset-lab/SKILL.md,ai; llms; paper; research,Apache-2.0,"research, scholarly communication, LLM, agents, claims, reproducibility"
 haute,44496355,,,,2026-11-04T11:22:29+00:00,,,,,,,,
 hatchway,44496340,,,,,,,,,,,,
 agi-le-core,44496336,,,,,,,,,,,,
@@ -441,7 +441,7 @@ benethos-mailbox-client,44495161,,,,2026-11-30T22:05:29+00:00,,,,,,,,
 pyhsp,44495154,,,,,,,,,,,,
 fish-audio-sdk,44495151,,,,,,,,,,,,
 benethos-mailbox-common,44495148,,,,,,,,,,,,
-code-coordinator,44495142,0.5.893,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-02T15:55:26+00:00,,https://github.com/JDonaghy/claude-coordinator,v0.5.893,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
+code-coordinator,44495142,0.5.894,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-02T20:13:14+00:00,2026-12-02T21:37:49+00:00,https://github.com/JDonaghy/claude-coordinator,v0.5.894,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
 dkist-processing-ops,44495137,,,,,,,,,,,,
 praatfan-rust,44495134,,,,2026-11-08T21:35:16+00:00,,,,,,,,
 praatfan,44495133,,,,2026-11-08T21:35:15+00:00,,,,,,,,
@@ -490,7 +490,7 @@ ai-rpa-framework-proteccion,44494965,,,,,,,,,,,,
 odoo-addon-payroll,44494955,,,,,,,,,,,,
 maity-hub,44494953,,,,,,,,,,,,
 myelin-ai,44494950,,,,2026-11-17T14:28:10+00:00,,,,,,,,
-verfy,44494947,0.42.0,"Verfy: guard coding-agent tool calls, scan and lock MCP tools, and sign a verifiable receipt for every action.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security,2026-12-02T14:03:38+00:00,,https://github.com/verfy-dev/verfy-releases,v0.42.0,1,plugins/verfy/skills/verfy/SKILL.md,,MIT,"mcp, ai-agents, security, model-context-protocol, claude-code, cursor, lockfile, rug-pull, tool-poisoning, audit, receipts"
+verfy,44494947,0.43.0,"Verfy: guard coding-agent tool calls, scan and lock MCP tools, and sign a verifiable receipt for every action.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security,2026-12-02T20:09:43+00:00,2026-12-02T21:37:49+00:00,https://github.com/verfy-dev/verfy-releases,v0.43.0,1,plugins/verfy/skills/verfy/SKILL.md,,MIT,"mcp, ai-agents, security, model-context-protocol, claude-code, cursor, lockfile, rug-pull, tool-poisoning, audit, receipts"
 pestifer,44494944,,,,2026-11-06T17:17:10+00:00,,,,,,,,
 llama-index-vector-stores-weaviate,44494941,,,,2026-11-14T02:39:49+00:00,,,,,,,,
 llama-index-vector-stores-lancedb,44494935,,,,2026-11-14T02:38:15+00:00,,,,,,,,
@@ -579,7 +579,7 @@ omop-duck-db,44494635,,,,2026-11-17T21:44:42+00:00,,,,,,,,
 quantconnect-stubs,44494634,,,,,,,,,,,,
 praatfan-gpl,44494627,,,,2026-11-08T20:39:27+00:00,,,,,,,,
 sgl-deep-ep,44494622,,,,2026-10-03T22:00:09+00:00,,,,,,,,
-agent-doc,44494618,0.35.596,Interactive document sessions with AI agents,Development Status :: 3 - Alpha; Environment :: Console; Topic :: Software Development :: Documentation,2026-12-01T02:23:34+00:00,,https://github.com/btakita/agent-doc,v0.35.596,6,SKILL.md,,Apache-2.0,
+agent-doc,44494618,0.35.597,Interactive document sessions with AI agents,Development Status :: 3 - Alpha; Environment :: Console; Topic :: Software Development :: Documentation,2026-12-02T20:03:05+00:00,2026-12-02T21:37:49+00:00,https://github.com/btakita/agent-doc,v0.35.597,6,SKILL.md,,Apache-2.0,
 ovos-ww-plugin-wakeforge,44494606,,,,,,,,,,,,
 bkp-registry-client,44494605,,,,,,,,,,,,
 scitex-audio,44494600,,,,,,,,,,,,
