@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-oysterav,44506609,,,,,,,,,,,,
-arenamcp,44506606,,,,,,,,,,,,
-agentinputlab,44506605,,,,2026-11-03T04:02:22+00:00,,,,,,,,
-hermes-scope-recall,44506600,,,,,,,,,,,,
-arcade-mcp,44506597,,,,2026-11-13T19:34:02+00:00,,,,,,,,
-reflex-hosting-cli,44506596,,,,,,,,,,,,
-reflex-build-sdk,44506591,,,,2026-10-27T01:03:27+00:00,,,,,,,,
-keycardai,44506588,,,,,,,,,,,,
-amiga-re-kit,44506585,,,,2026-12-02T19:58:49+00:00,,,,,,,,
-localcode,44506582,0.5.47,High-performance AI coding on consumer hardware.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development; Topic :: Software Development :: Code Generators,2026-12-01T13:16:21+00:00,,https://github.com/mjwsolo/localcode,v0.5.47,5,llama-cpp-turboquant/skills/code-review/SKILL.md,,Apache-2.0,"ai, cli, coding-assistant, gemma, local-first, tui"
+oysterav,44506609,0.12.0,Linux security orchestrator (CLI-first). Prefer AUR/deb/rpm for Polkit helper; pip is for CLI discovery.,Development Status :: 5 - Production/Stable; Environment :: Console; Environment :: X11 Applications :: GTK; Intended Audience :: End Users/Desktop; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Security,2026-12-03T02:05:51+00:00,2026-12-03T02:37:39+00:00,https://github.com/asafelobotomy/oysterAV,v0.12.0,0,,antivirus; clamav; malware; quarantine; rkhunter; rootkit,GPL-3.0,"antivirus, clamav, cli, linux, security"
+arenamcp,44506606,,,,2026-12-03T01:31:16+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+agentinputlab,44506605,,,,2026-12-03T01:31:22+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+hermes-scope-recall,44506600,4.2.0,"Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy, dsh, Antigravity and Cherry Studio: SQLite truth, source-backed recall and rebuildable vector companions.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-12-03T01:31:01+00:00,2026-12-03T02:37:39+00:00,https://github.com/c410979729-bit/scope-recall-hermes,v4.2.0,2,maintenance/skills/scope-recall-setup/SKILL.md,ai-agents; claude-code; codex; hermes; local-first; long-term-memory; mcp; onnx; reranker; sqlite,MIT,"hermes, codex, claude-code, mcp, memory, sqlite, lancedb, vector"
+arcade-mcp,44506597,,,,2026-12-03T01:30:54+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+reflex-hosting-cli,44506596,,,,2026-12-03T01:30:54+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+reflex-build-sdk,44506591,,,,2026-12-03T01:30:53+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+keycardai,44506588,,,,2026-12-03T01:30:48+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+amiga-re-kit,44506585,,,,2026-12-03T02:32:10+00:00,2026-12-03T02:37:39+00:00,,,,,,,
+localcode,44506582,0.5.47,High-performance AI coding on consumer hardware.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development; Topic :: Software Development :: Code Generators,2026-12-01T13:16:21+00:00,2026-12-03T02:37:39+00:00,https://github.com/mjwsolo/localcode,v0.5.47,5,llama-cpp-turboquant/skills/code-review/SKILL.md,,Apache-2.0,"ai, cli, coding-assistant, gemma, local-first, tui"
 23step,44506580,,,,,,,,,,,,
 caitlyn,44506577,,,,,,,,,,,,
 craft-dashboard,44506570,,,,2026-10-21T20:19:22+00:00,,,,,,,,
