@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-immunity-agent,44533105,,,,2026-11-14T14:49:22+00:00,,,,,,,,
-hol-guard,44533102,3.61.0,"Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-11-23T13:39:21+00:00,,https://github.com/hashgraph-online/hol-guard,v3.61.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"ai agent security, ai agents, ai antivirus, claude, cli, codex, cursor, gemini, mcp security, opencode, plugin security, prompt injection, runtime security, secrets detection, supply chain security"
-prismor,44533100,,,,2026-11-14T14:49:13+00:00,,,,,,,,
-blocksim,44533097,,,,,,,,,,,,
-solarmoonpy,44533093,,,,,,,,,,,,
-execution-plane,44533090,,,,,,,,,,,,
-agrowell-ikh-client,44533089,,,,,,,,,,,,
-erispulse-dashboard,44533086,,,,,,,,,,,,
-claude-automata,44533083,0.7.1,"One-command setup for the claude-automata ecosystem — Claude Code settings, marketplace, plugins, external CLIs",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.14,2026-12-03T01:37:06+00:00,,https://github.com/clomia/claude-automata,,,,claude-code; claude-code-plugin,Apache-2.0,"claude, claude-code, marketplace, plugins, setup"
-kollabor-webui,44533080,,,,,,,,,,,,
+immunity-agent,44533105,,,,2026-12-03T14:16:31+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+hol-guard,44533102,3.61.0,"Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-11-23T13:39:21+00:00,2026-12-03T14:37:36+00:00,https://github.com/hashgraph-online/hol-guard,v3.61.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"ai agent security, ai agents, ai antivirus, claude, cli, codex, cursor, gemini, mcp security, opencode, plugin security, prompt injection, runtime security, secrets detection, supply chain security"
+prismor,44533100,,,,2026-12-03T14:16:24+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+blocksim,44533097,,,,2026-12-03T14:16:16+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+solarmoonpy,44533093,,,,2026-12-03T14:16:11+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+execution-plane,44533090,,,,,2026-12-03T14:37:36+00:00,,,,,,,
+agrowell-ikh-client,44533089,,,,2026-12-03T14:15:53+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+erispulse-dashboard,44533086,,,,2026-12-03T14:15:51+00:00,2026-12-03T14:37:36+00:00,,,,,,,
+claude-automata,44533083,0.15.0,"One-command setup for the claude-automata ecosystem — Claude Code settings, marketplace, plugins, external CLIs",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.15,2026-12-03T14:15:49+00:00,2026-12-03T14:37:36+00:00,https://github.com/clomia/claude-automata,,,,claude-code; claude-code-plugin,Apache-2.0,"claude, claude-code, marketplace, plugins, setup"
+kollabor-webui,44533080,,,,2026-12-03T14:15:46+00:00,2026-12-03T14:37:36+00:00,,,,,,,
 kollabor-tui,44533079,,,,,,,,,,,,
 kollabor-rpc,44533078,,,,,,,,,,,,
 kollabor-plugins,44533077,,,,,,,,,,,,
