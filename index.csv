@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-claude-automata,44505729,,,,,,,,,,,,
-cryptodb,44505728,,,,2026-12-02T19:25:25+00:00,,,,,,,,
-midisimx,44505725,,,,,,,,,,,,
-crowdypy,44505724,,,,2026-11-22T01:59:53+00:00,,,,,,,,
-scitex-security,44505722,,,,,,,,,,,,
-clientx,44505717,,,,,,,,,,,,
-microgoose,44505715,,,,,,,,,,,,
-tree-sitter-language-pack-hermes-plugin,44505713,,,,,,,,,,,,
-modmex,44505709,,,,2026-10-20T00:08:59+00:00,,,,,,,,
-multissh3,44505705,,,,,,,,,,,,
+claude-automata,44505729,0.7.1,"One-command setup for the claude-automata ecosystem — Claude Code settings, marketplace, plugins, external CLIs",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.14,2026-12-03T01:37:06+00:00,2026-12-03T01:37:39+00:00,https://github.com/clomia/claude-automata,,,,claude-code; claude-code-plugin,Apache-2.0,"claude, claude-code, marketplace, plugins, setup"
+cryptodb,44505728,,,,2026-12-03T01:04:24+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+midisimx,44505725,26.12.3,"Greatly improved, enhanced, and streamlined fork of midisim for calculating, searching, and analyzing MIDI-to-MIDI similarity at scale",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: Science/Research; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Multimedia :: Sound/Audio; Topic :: Multimedia :: Sound/Audio :: MIDI; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Scientific/Engineering :: Information Analysis; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-12-03T01:01:10+00:00,2026-12-03T01:37:39+00:00,https://github.com/asigalov61/midisimx,v26.12.3,0,,large-scale; midi; midi-analysis; midi-similarity; midisim; midisimx; music; music-ai; music-information-retrieval,Apache-2.0,"MIDI, music, music AI, MIR, similarity, similarity search, symbolic music, MIDI similarity, music similarity, cosine somilarity, MIDI search, music search, music information retrieval, music analysis, MIDI analysis"
+crowdypy,44505724,,,,2026-12-02T06:10:45+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+scitex-security,44505722,,,,2026-12-03T01:01:07+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+clientx,44505717,,,,2026-12-03T01:01:03+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+microgoose,44505715,0.2.1,"The Goose programming language on microcontrollers: native firmware for ESP32, ESP32-S3 and STM32H7.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Manufacturing; Natural Language :: English; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: C; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Compilers; Topic :: Software Development :: Embedded Systems; Topic :: System :: Hardware,2026-12-03T01:01:02+00:00,2026-12-03T01:37:39+00:00,https://github.com/voodoomods/microgoose,v0.2.1,0,,,Apache-2.0,"can-bus, compiler, embedded, esp-idf, esp32, esp32-s3, firmware, freertos, goose, goose-lang, iot, microcontroller, mqtt, ota, platformio, stm32, stm32h7"
+tree-sitter-language-pack-hermes-plugin,44505713,,,,2026-12-03T01:01:01+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+modmex,44505709,,,,2026-12-03T01:01:01+00:00,2026-12-03T01:37:39+00:00,,,,,,,
+multissh3,44505705,,,,2026-12-03T01:03:02+00:00,2026-12-03T01:37:39+00:00,,,,,,,
 sqlalchemy-cf-analytics-engine,44505694,,,,,,,,,,,,
 aiopnsense,44505688,,,,2026-11-26T14:06:46+00:00,,,,,,,,
 pedacito,44505679,,,,,,,,,,,,
