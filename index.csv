@@ -136,7 +136,7 @@ lbagents-eval,44545073,,,,,,,,,,,,
 frigidaire,44545070,,,,,,,,,,,,
 lbagents,44545069,,,,,,,,,,,,
 redis-adbc-integrations,44545064,,,,,,,,,,,,
-shipmill,44545063,0.219.4,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-03T16:35:48+00:00,,https://github.com/shipmill/shipmill,v0.219.4,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
+shipmill,44545063,0.221.0,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-03T19:00:40+00:00,2026-12-03T19:37:40+00:00,https://github.com/shipmill/shipmill,v0.221.0,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
 bowmark-web,44545058,,,,2026-11-25T08:11:35+00:00,,,,,,,,
 adbc-driver-redis,44545055,,,,2026-11-27T00:13:35+00:00,,,,,,,,
 pyobs-qhyccd,44545054,,,,2026-11-17T10:12:57+00:00,,,,,,,,
@@ -261,7 +261,7 @@ scalio-m365,44544619,,,,,,,,,,,,
 scalio-connect,44544618,,,,,,,,,,,,
 pyobs-core,44544613,,,,,,,,,,,,
 megane,44544610,,,,,,,,,,,,
-xpd,44544609,4.5.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and dozens more data and ML libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-12-03T12:36:10+00:00,,https://github.com/bjoernaagaard/xpd,v4.5.0,6,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
+xpd,44544609,4.6.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and dozens more data and ML libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-12-03T18:46:57+00:00,2026-12-03T19:37:40+00:00,https://github.com/bjoernaagaard/xpd,v4.6.0,6,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
 scalio-license,44544604,,,,,,,,,,,,
 megacode-agent-sdk,44544594,,,,2026-11-06T05:34:30+00:00,,,,,,,,
 pz-rail-gpz-v1,44544592,,,,,,,,,,,,
@@ -356,7 +356,7 @@ exploderino,44544262,,,,,,,,,,,,
 mundorum-noid-collections,44544258,,,,2026-10-08T16:18:11+00:00,,,,,,,,
 c2cciutils,44544257,,,,2025-10-28T12:31:33+00:00,,,,,,,,
 optv,44544252,,,,,,,,,,,,
-nyshporka,44544245,0.49.11,"ШІ-помічник для генеалогів і дослідників минулого: агент знаходить архівні книги, читає старий рукопис і показує знайдене на скані",Development Status :: 4 - Beta; Environment :: Console; Environment :: Web Environment; Intended Audience :: End Users/Desktop; Intended Audience :: Science/Research; Natural Language :: Ukrainian; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Image Recognition; Topic :: Sociology :: Genealogy,2026-12-02T16:39:11+00:00,,https://github.com/SERGIUSH-UA/nyshporka,v0.49.11,19,.claude/skills/zvid/SKILL.md,,AGPL-3.0,"archives, genealogy, handwriting, htr, kraken, ocr, parseq"
+nyshporka,44544245,0.49.12,"ШІ-помічник для генеалогів і дослідників минулого: агент знаходить архівні книги, читає старий рукопис і показує знайдене на скані",Development Status :: 4 - Beta; Environment :: Console; Environment :: Web Environment; Intended Audience :: End Users/Desktop; Intended Audience :: Science/Research; Natural Language :: Ukrainian; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Image Recognition; Topic :: Sociology :: Genealogy,2026-12-03T18:38:53+00:00,2026-12-03T19:37:40+00:00,https://github.com/SERGIUSH-UA/nyshporka,v0.49.12,19,.claude/skills/zvid/SKILL.md,,AGPL-3.0,"archives, genealogy, handwriting, htr, kraken, ocr, parseq"
 tenaxisos-sdk,44544238,,,,,,,,,,,,
 nenya-vllm,44544234,,,,,,,,,,,,
 mat3ra-api-client,44544227,,,,2026-11-04T13:08:06+00:00,,,,,,,,
@@ -536,7 +536,7 @@ skip-django-chamber,44543517,,,,,,,,,,,,
 odoo-addon-sale-order-lot-selection,44543514,,,,2026-11-11T04:08:49+00:00,,,,,,,,
 crc-pulp-service-client,44543512,,,,2026-11-13T11:48:02+00:00,,,,,,,,
 crc-pulp-file-client,44543509,,,,2026-11-13T11:47:56+00:00,,,,,,,,
-unharness,44543506,4.2.0,Compile a manifesto stack into a session's system prompt and launch Claude Code with it.,Environment :: Console; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-11-03T02:19:17+00:00,,https://github.com/ryzhakar/llm-manifestos,v4.2.0,15,.claude/skills/test-digest/SKILL.md,,MIT,"claude-code, system-prompt, manifesto"
+unharness,44543506,4.3.0,Compile a manifesto stack into a session's system prompt and launch Claude Code with it.,Environment :: Console; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-12-03T18:18:15+00:00,2026-12-03T19:37:40+00:00,https://github.com/ryzhakar/llm-manifestos,v4.3.0,15,.claude/skills/test-digest/SKILL.md,,MIT,"claude-code, system-prompt, manifesto"
 crc-pulp-maven-client,44543503,,,,2026-11-13T11:47:50+00:00,,,,,,,,
 crc-pulp-rpm-client,44543500,,,,2026-11-13T11:47:43+00:00,,,,,,,,
 crc-pulp-npm-client,44543497,,,,2026-11-13T11:47:35+00:00,,,,,,,,
