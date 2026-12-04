@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-eidos-ai,44600446,,,,,,,,,,,,
-blobhub-cli,44600443,,,,,,,,,,,,
-scrapfly-sdk,44600440,,,,2026-11-15T21:35:07+00:00,,,,,,,,
-slurm-cli,44600437,,,,,,,,,,,,
-shipmill,44600436,0.227.1,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-04T12:28:05+00:00,,https://github.com/shipmill/shipmill,v0.227.1,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
-flowyml,44600431,,,,,,,,,,,,
-flowyml-light,44600428,,,,,,,,,,,,
-flowyml-runtime,44600423,,,,,,,,,,,,
-scilog,44600418,,,,,,,,,,,,
-stead,44600415,,,,,,,,,,,,
+eidos-ai,44600446,,,,2026-12-04T18:58:48+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+blobhub-cli,44600443,,,,2026-12-04T18:58:25+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+scrapfly-sdk,44600440,,,,2026-12-04T18:57:54+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+slurm-cli,44600437,1.2.2,A CLI tool for Slurm cluster management with autocomplete functionality,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Operating System :: Unix; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Python :: 3.9; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Clustering; Topic :: System :: Systems Administration,2026-12-04T18:57:48+00:00,2026-12-04T19:37:34+00:00,https://github.com/zhum/slurm-cli,,,,,,"slurm, cli, cluster, management"
+shipmill,44600436,0.228.0,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-04T18:57:48+00:00,2026-12-04T19:37:34+00:00,https://github.com/shipmill/shipmill,v0.228.0,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
+flowyml,44600431,,,,2026-12-04T18:57:33+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+flowyml-light,44600428,,,,2026-12-04T18:57:30+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+flowyml-runtime,44600423,,,,2026-12-04T18:57:27+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+scilog,44600418,,,,2026-12-04T18:57:25+00:00,2026-12-04T19:37:34+00:00,,,,,,,
+stead,44600415,0.5.0,Local-first context system and autonomous factories over plain Markdown + YAML frontmatter.,Development Status :: 3 - Alpha; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development,2026-12-04T18:57:18+00:00,2026-12-04T19:37:34+00:00,https://github.com/TheShinySylveon/stead,v0.5.0,0,,,Apache-2.0,"context, markdown, agents, factories, local-first, cli"
 perquisition,44600412,,,,,,,,,,,,
 ovos-phal-plugin-calendar,44600411,,,,,,,,,,,,
 py2docfx,44600406,,,,,,,,,,,,
