@@ -137,7 +137,7 @@ literegistry-podman-client,44556158,,,,2026-10-20T23:40:35+00:00,,,,,,,,
 reflection-method,44556150,,,,,,,,,,,,
 planetary-datasets,44556144,,,,2026-11-27T19:58:14+00:00,,,,,,,,
 bedcmmpitch,44556141,,,,,,,,,,,,
-xpd,44556138,4.7.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and dozens more data and ML libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-12-03T21:25:26+00:00,,https://github.com/bjoernaagaard/xpd,v4.7.0,6,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
+xpd,44556138,4.8.0,"Fast, opinionated linter for Python library habits with pandas, NumPy, SciPy, scikit-learn and dozens more data and ML libraries, for humans and coding agents",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-12-03T23:22:49+00:00,2026-12-04T00:37:47+00:00,https://github.com/bjoernaagaard/xpd,v4.8.0,6,skills/xpd/SKILL.md,,Apache-2.0,"pandas, python, linter, ast-grep, agents"
 kestrel-connector,44556137,,,,,,,,,,,,
 aqta-verify-receipt,44556131,,,,,,,,,,,,
 cnda-dl,44556130,,,,,,,,,,,,
@@ -146,7 +146,7 @@ ebtp,44556119,,,,,,,,,,,,
 vention-sim-grpc-py-sdk,44556114,,,,2026-11-25T13:34:18+00:00,,,,,,,,
 pigeon-home-runner,44556111,4.0.37.41,"Self-hosted, email-driven agent: tell your cloud SI to send signed jobs via email that execute on your machine.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-29T16:48:49+00:00,,https://github.com/Pigeon-Home/homing-pigeon,v4.0.37.41,0,,ai-agents; intrusion-detection-system; local-agent; ollama; remote-execution; secure-by-default; self-hosted; selinux; si; super-intelligence; superintelligence,Apache-2.0,"agent, self-hosted, email, automation, remote-execution"
 docler-rs,44556108,,,,,,,,,,,,
-piceli,44556103,0.101.2,"Kubernetes infrastructure as typed Python: model, plan, apply and observe",Development Status :: 2 - Pre-Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: System :: Clustering; Topic :: System :: Systems Administration; Typing :: Typed,2026-12-03T13:47:21+00:00,,https://github.com/pynenc/piceli,v0.101.2,1,skills/piceli/SKILL.md,,MIT,"deployment, devops, gitops, helm, infrastructure-as-code, k8s, kubernetes, kustomize, typed"
+piceli,44556103,0.102.0,"Kubernetes infrastructure as typed Python: model, plan, apply and observe",Development Status :: 2 - Pre-Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: System :: Clustering; Topic :: System :: Systems Administration; Typing :: Typed,2026-12-03T23:21:54+00:00,2026-12-04T00:37:47+00:00,https://github.com/pynenc/piceli,v0.102.0,1,skills/piceli/SKILL.md,,MIT,"deployment, devops, gitops, helm, infrastructure-as-code, k8s, kubernetes, kustomize, typed"
 maf-cachebench,44556098,,,,,,,,,,,,
 crewai-tools,44556095,,,,,,,,,,,,
 crewai-files,44556092,,,,,,,,,,,,
@@ -186,7 +186,7 @@ vitnify,44555922,,,,,,,,,,,,
 safeeyes,44555915,,,,,,,,,,,,
 querysource,44555914,,,,2026-11-02T19:14:45+00:00,,,,,,,,
 brepy,44555909,,,,2026-10-19T17:09:15+00:00,,,,,,,,
-code-coordinator,44555897,0.5.906,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-03T20:54:20+00:00,,https://github.com/JDonaghy/claude-coordinator,v0.5.906,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
+code-coordinator,44555897,0.5.907,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-03T23:15:56+00:00,2026-12-04T00:37:47+00:00,https://github.com/JDonaghy/claude-coordinator,v0.5.907,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
 plaid-python,44555893,,,,2026-11-17T21:32:01+00:00,,,,,,,,
 introspection-recipe-check,44555889,,,,,,,,,,,,
 tenet-lab,44555887,,,,2026-12-02T14:26:08+00:00,,,,,,,,
