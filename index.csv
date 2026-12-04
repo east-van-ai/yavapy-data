@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-blade-agent-kit,44579701,,,,2026-11-23T10:07:19+00:00,,,,,,,,
-openrouter,44579698,,,,2026-11-13T09:58:44+00:00,,,,,,,,
-bap-elk-backends,44579695,,,,,,,,,,,,
-axiom-appkit,44579692,,,,2026-11-13T19:23:58+00:00,,,,,,,,
-zest-releaser,44579690,,,,,,,,,,,,
-soulbot,44579687,,,,,,,,,,,,
-scitex-writer,44579684,2.49.10,LaTeX manuscript compilation system for scientific documents with MCP server,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering; Topic :: Text Processing :: Markup :: LaTeX,2026-12-04T07:19:32+00:00,,https://github.com/scitex-ai/scitex-writer,v2.49.10,1,src/scitex_writer/_skills/scitex-writer/SKILL.md,academic; arxiv; bibtex; cli; compilation; diff; latex; manuscript; mcp; open-science; paper; pdf; pdf-compilation; publishing; python; reproducible-research; scientific-writing; scitex; section-preview; versioning,AGPL-3.0,"academic, bibliography, bibtex, compilation, latex, manuscript, mcp, mcp-server, paper, scientific-writing, scitex"
-alpielocal,44579683,,,,,,,,,,,,
-fuck-data-brokers,44579680,,,,,,,,,,,,
-airbox-python,44579677,,,,,,,,,,,,
+blade-agent-kit,44579701,,,,2026-12-03T09:23:34+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+openrouter,44579698,,,,2026-12-04T11:21:31+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+bap-elk-backends,44579695,,,,2026-06-22T09:22:30+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+axiom-appkit,44579692,,,,2026-12-04T11:21:25+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+zest-releaser,44579690,,,,2026-12-04T11:21:20+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+soulbot,44579687,,,,2026-12-04T11:21:13+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+scitex-writer,44579684,2.49.11,LaTeX manuscript compilation system for scientific documents with MCP server,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering; Topic :: Text Processing :: Markup :: LaTeX,2026-12-04T11:20:59+00:00,2026-12-04T11:37:37+00:00,https://github.com/scitex-ai/scitex-writer,v2.49.11,1,src/scitex_writer/_skills/scitex-writer/SKILL.md,academic; arxiv; bibtex; cli; compilation; diff; latex; manuscript; mcp; open-science; paper; pdf; pdf-compilation; publishing; python; reproducible-research; scientific-writing; scitex; section-preview; versioning,AGPL-3.0,"academic, bibliography, bibtex, compilation, latex, manuscript, mcp, mcp-server, paper, scientific-writing, scitex"
+alpielocal,44579683,,,,2026-12-04T11:20:59+00:00,2026-12-04T11:37:37+00:00,,,,,,,
+fuck-data-brokers,44579680,1.0.0.post202612041136,"Make data brokers delete you: legal deletion letters, form help, reply reading and chasing. No dependencies.",Environment :: Console; Intended Audience :: End Users/Desktop; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Security,2026-12-04T11:36:32+00:00,2026-12-04T11:37:37+00:00,https://github.com/gary23w/f-ck_data_brokers,,,,ccpa; cli; data-brokers; data-deletion; gdpr; lgpd; mcp; mcp-server; opt-out; personal-data; pipeda; privacy; privacy-tools; python,MIT,"ccpa, data brokers, deletion request, gdpr, mcp, opt-out, privacy"
+airbox-python,44579677,,,,,2026-12-04T11:37:37+00:00,,,,,,,
 siopechat,44579675,,,,,,,,,,,,
 dex-connector-amazon-sns,44579674,,,,,,,,,,,,
 livingproof-booster-t1,44579671,,,,,,,,,,,,
