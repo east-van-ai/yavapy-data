@@ -118877,16 +118877,16 @@ barie-hetzner-mcp,42425050,,,,2026-10-19T06:02:32+00:00,2026-12-04T03:07:47+00:0
 andris,42424836,,,,2026-10-19T05:59:41+00:00,2026-12-04T03:07:47+00:00,,,,,,,
 svuvm,42424648,,,,2026-10-19T05:56:09+00:00,2026-12-04T03:07:47+00:00,,,,,,,
 remote-pc-mcp,42424604,,,,2026-10-19T05:55:22+00:00,2026-12-04T03:07:47+00:00,,,,,,,
-nestor-meaning,42424579,,,,,,,,,,,,
-simllms,42424559,,,,,,,,,,,,
-okfile,42424542,,,,,,,,,,,,
-pmtu-diag,42424539,,,,,,,,,,,,
-joule-ble,42424522,,,,,,,,,,,,
-ocr-advance-magnifier-realtime,42424491,,,,,,,,,,,,
-avero-devdeck,42424476,,,,,,,,,,,,
-plotdeck,42424458,,,,,,,,,,,,
-py-simba-pop,42424391,,,,,,,,,,,,
-rulestamp-dependency-checker-eol-dates,42424369,,,,,,,,,,,,
+nestor-meaning,42424579,,,,2026-10-19T05:54:13+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+simllms,42424559,,,,2026-10-19T05:53:09+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+okfile,42424542,2.16.4,Python CLI for uploading files and publishing static sites to OkFile,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet; Topic :: Utilities,2026-10-19T05:52:39+00:00,2026-12-04T03:22:46+00:00,https://github.com/okfilecom/okfile,,,,,Apache-2.0,"okfile, upload, publish, cli, cloudflare, r2"
+pmtu-diag,42424539,1.6,Bidirectional Path MTU diagnostics via raw ICMP (scapy),Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Intended Audience :: Telecommunications Industry; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: System :: Networking; Topic :: System :: Networking :: Monitoring,2026-10-19T05:52:29+00:00,2026-12-04T03:22:46+00:00,https://github.com/ewaldj/pmtu-diag,,,,,GPL-3.0,"diagnostics, icmp, mtu, network, pmtu, pmtud, scapy"
+joule-ble,42424522,,,,2026-10-19T05:51:50+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+ocr-advance-magnifier-realtime,42424491,,,,2026-10-19T05:50:32+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+avero-devdeck,42424476,0.1.6,A browser-authenticated GitHub command center for developers,Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development,2026-10-19T05:49:58+00:00,2026-12-04T03:22:46+00:00,,,,,,,"cli, developer-tools, github, releases, repositories"
+plotdeck,42424458,,,,2026-10-19T05:48:51+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+py-simba-pop,42424391,,,,2026-10-19T05:46:28+00:00,2026-12-04T03:22:46+00:00,,,,,,,
+rulestamp-dependency-checker-eol-dates,42424369,1.0.1,"Dependency checker for package.json, composer.json and requirements.txt. On the sample package.json (Angular 19 + Express API, _fixtures/dirty.json) checked on 2026-09-28 it finds six dependencies pas (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-19T05:45:08+00:00,2026-12-04T03:22:46+00:00,,,,,,,"dependency checker, end of life, eol, package.json, outdated dependencies, requirements.txt, composer, angular, express"
 rostrum,42424361,,,,,,,,,,,,
 robottraining-jobs,42424350,,,,,,,,,,,,
 antchain-intellicar,42424336,,,,,,,,,,,,
