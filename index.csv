@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-rusticai-forge,44566979,,,,,,,,,,,,
-realdep,44566976,,,,,,,,,,,,
-galileo-luna-ft,44566973,,,,,,,,,,,,
-boardwright,44566968,,,,,,,,,,,,
-datus-db-core,44566965,,,,,,,,,,,,
-sealwright,44566962,,,,,,,,,,,,
-adp-operator,44566959,,,,2026-11-24T06:35:28+00:00,,,,,,,,
-pixelcut,44566956,1.9.13,"Lossless image splitter and joiner: cut pictures into grids, wedges or label-map shapes without changing a pixel, plus color-to-alpha, upscale and batch.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics; Topic :: Multimedia :: Graphics :: Graphics Conversion,2026-11-17T03:52:32+00:00,,https://github.com/CalyieX/pixelcut,v1.9.13,0,,cli; color-to-alpha; comic; game-assets; image-processing; image-slicer; image-splitting; image-upscaling; lossless; opencv; photo; pixel-perfect; python; sprite-cutting; ssim; touch-menu; transparent-background; ui-assets,MIT,"image-splitting, image-slicer, lossless, pixel-perfect, color-to-alpha, transparent-background, sprite, ui-assets, game-assets, batch, upscale, cli"
-snareline,44566953,,,,,,,,,,,,
-livingproof,44566950,,,,2026-12-02T13:25:39+00:00,,,,,,,,
+rusticai-forge,44566979,,,,2026-12-04T04:57:33+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+realdep,44566976,,,,2026-12-04T04:57:31+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+galileo-luna-ft,44566973,,,,2026-12-04T04:57:26+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+boardwright,44566968,0.18.0,"Generate and edit KiCad boards and schematics from a short Python description, checked by KiCad itself.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Manufacturing; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Electronic Design Automation (EDA),2026-12-04T04:57:15+00:00,2026-12-04T05:37:36+00:00,https://github.com/heibench/boardwright,v0.18.0,1,skills/boardwright/SKILL.md,autorouter; eda; electronics; kicad; pcb; python,Apache-2.0,"autorouter, eda, electronics, kicad, pcb, schematic"
+datus-db-core,44566965,,,,2026-12-04T04:56:59+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+sealwright,44566962,,,,2026-12-04T04:56:44+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+adp-operator,44566959,,,,2026-12-04T05:08:36+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+pixelcut,44566956,1.9.17,"Lossless image splitter and joiner: cut pictures into grids, wedges or label-map shapes without changing a pixel, plus color-to-alpha, upscale and batch.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics; Topic :: Multimedia :: Graphics :: Graphics Conversion,2026-12-04T04:56:27+00:00,2026-12-04T05:37:36+00:00,https://github.com/CalyieX/pixelcut,v1.9.17,0,,cli; color-to-alpha; comic; game-assets; image-processing; image-slicer; image-splitting; image-upscaling; lossless; opencv; photo; pixel-perfect; python; sprite-cutting; ssim; touch-menu; transparent-background; ui-assets,MIT,"image-splitting, image-slicer, lossless, pixel-perfect, color-to-alpha, transparent-background, sprite, ui-assets, game-assets, batch, upscale, cli"
+snareline,44566953,,,,2026-12-04T04:56:04+00:00,2026-12-04T05:37:36+00:00,,,,,,,
+livingproof,44566950,,,,2026-12-04T05:29:25+00:00,2026-12-04T05:37:36+00:00,,,,,,,
 clio-relay,44566949,,,,,,,,,,,,
 forter-tacp,44566944,,,,,,,,,,,,
 xrefkit,44566939,,,,,,,,,,,,
