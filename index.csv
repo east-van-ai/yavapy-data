@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-stanli,44588587,,,,,,,,,,,,
-tai42-e2e,44588586,,,,,,,,,,,,
-pdfconversionapi,44588580,,,,,,,,,,,,
-certinspect,44588575,,,,,,,,,,,,
-tai42-skeleton,44588572,,,,2026-11-12T04:42:24+00:00,,,,,,,,
-tai42-agents,44588569,,,,,,,,,,,,
-collective-sentry,44588568,,,,,,,,,,,,
-temporal-typing,44588565,,,,,,,,,,,,
-agentbench-ai,44588562,,,,,,,,,,,,
-tzero-mcp,44588559,,,,,,,,,,,,
+stanli,44588587,,,,2026-12-04T14:54:07+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+tai42-e2e,44588586,,,,2026-12-04T14:54:01+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+pdfconversionapi,44588580,,,,2026-12-04T14:53:48+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+certinspect,44588575,2.9.0,Command-line TLS certificate inspector,Environment :: Console; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security :: Cryptography,2026-12-04T15:05:32+00:00,2026-12-04T15:22:37+00:00,https://github.com/mangrisano/certinspect,v2.9.0,0,,certificate; cli; ocsp; pki; security; security-tools; tls-certificate; x509; x509certificates,MIT,"tls, ssl, certificate, x509, cli"
+tai42-skeleton,44588572,,,,2026-12-04T14:53:21+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+tai42-agents,44588569,,,,2026-12-04T14:53:18+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+collective-sentry,44588568,,,,2026-12-04T14:10:52+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+temporal-typing,44588565,,,,2026-12-04T14:53:17+00:00,2026-12-04T15:22:37+00:00,,,,,,,
+agentbench-ai,44588562,0.3.1,"Agentic coding benchmark: 26 tasks with executable graders, local vs cloud models",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-12-04T14:58:36+00:00,2026-12-04T15:22:37+00:00,https://github.com/tiagoflino/agentbench,v0.3.1,0,,agents; benchmark; codex; evaluation; llm; tool-calling,MIT,"llm, benchmark, agents, codex, claude-code, evaluation, tool-calling"
+tzero-mcp,44588559,12.3.9,"Local AST context compression, code analysis and MCP tools",Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Code Generators; Topic :: Software Development :: Quality Assurance,2026-12-04T14:53:12+00:00,2026-12-04T15:22:37+00:00,https://github.com/toprakahmetaydogmus/TZeroAlgorithm,v12.3.9,28,.agents/skills/tzero/SKILL.md,ai-agents; antigravity; ast; claude; claude-code; cline; codebase-indexing; context-window; cursor; developer-tools; hallucination-guard; mcp; mcp-server; model-context-protocol; polyglot; python; rust; token-optimizer; token-reduction; windsurf,AGPL-3.0,"mcp, mcp-server, model-context-protocol, claude, claude-code, claude-desktop, cursor, windsurf, cline, copilot, context-builder, token-reduction, token-optimizer, token-saver, ast-analysis, ast-parser, codebase-context, context-window, rag, code-intelligence, developer-tools, zero-leak, security-guard, prompt-engineering, pre-commit, swift, kotlin"
 tai42-cli,44588558,,,,,,,,,,,,
 agnix,44588553,0.62.1,"Linter for AI agent configurations. Validates SKILL.md, CLAUDE.md, hooks, MCP, and more.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-11-30T10:13:03+00:00,,https://github.com/agent-sh/agnix,v0.62.1,88,skills/agnix/SKILL.md,agent; ai; ai-agents; ai-coding-assistant; claude; cli; code-quality; codex; copilot; cursor; devtools; linter; llm; lsp; mcp; opencode; rust; skills; vscode; vscode-extension,Apache-2.0,"agent, linter, claude, claude-code, mcp, model-context-protocol, skills, validation, cursor, copilot, codex, ai"
 marin-zephyr,44588552,,,,2026-12-03T23:11:27+00:00,,,,,,,,
