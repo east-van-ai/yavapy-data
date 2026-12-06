@@ -125297,16 +125297,16 @@ autonoesis,42347626,,,,2026-10-17T02:37:37+00:00,2026-12-06T15:22:44+00:00,,,,,,
 bmc-sensor-audit,42347597,,,,2026-10-17T02:36:32+00:00,2026-12-06T15:22:44+00:00,,,,,,,
 diagramboxes,42347584,,,,2026-10-17T02:36:22+00:00,2026-12-06T15:22:44+00:00,,,,,,,
 notelight,42347560,0.2.0,"Private semantic search over your own files, for you and your AI agents.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Rust; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Text Processing :: Indexing; Typing :: Typed,2026-10-17T02:35:24+00:00,2026-12-06T15:22:44+00:00,https://github.com/searope/notelight,v0.2.0,0,,bm25; embeddings; local-first; mcp; pyo3; python; rag; rust; semantic-search; vector-search,Apache-2.0,"search, semantic-search, rag, mcp, embeddings, bm25"
-super-agents,42347492,,,,,,,,,,,,
-metisprism-contracts,42347406,,,,,,,,,,,,
-metisprism-cli,42347401,,,,,,,,,,,,
-metisprism-sdk,42347398,,,,,,,,,,,,
-metisprism,42347395,,,,,,,,,,,,
-govrail,42347312,,,,,,,,,,,,
-plotline,42347255,,,,,,,,,,,,
-catholic-bible,42347243,,,,,,,,,,,,
-oracle-metalenguaje,42347237,,,,,,,,,,,,
-pemja,42347124,,,,,,,,,,,,
+super-agents,42347492,,,,2026-10-17T02:30:32+00:00,2026-12-06T15:38:04+00:00,,,,,,,
+metisprism-contracts,42347406,0.0.2,MetisPrism setup helper: shows how to install MetisPrism tools from your account and checks your local Python and GPU setup.,Development Status :: 2 - Pre-Alpha; Environment :: Console; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3,2026-10-17T02:24:32+00:00,2026-12-06T15:38:04+00:00,,,,,,,"gpu, metisprism, ml-infrastructure"
+metisprism-cli,42347401,0.0.2,MetisPrism setup helper: shows how to install MetisPrism tools from your account and checks your local Python and GPU setup.,Development Status :: 2 - Pre-Alpha; Environment :: Console; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3,2026-10-17T02:24:30+00:00,2026-12-06T15:38:04+00:00,,,,,,,"gpu, metisprism, ml-infrastructure"
+metisprism-sdk,42347398,0.0.2,MetisPrism setup helper: shows how to install MetisPrism tools from your account and checks your local Python and GPU setup.,Development Status :: 2 - Pre-Alpha; Environment :: Console; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3,2026-10-17T02:24:28+00:00,2026-12-06T15:38:04+00:00,,,,,,,"gpu, metisprism, ml-infrastructure"
+metisprism,42347395,0.0.2,MetisPrism setup helper: shows how to install MetisPrism tools from your account and checks your local Python and GPU setup.,Development Status :: 2 - Pre-Alpha; Environment :: Console; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3,2026-10-17T02:24:26+00:00,2026-12-06T15:38:04+00:00,,,,,,,"gpu, metisprism, ml-infrastructure"
+govrail,42347312,,,,2026-10-17T02:21:09+00:00,2026-12-06T15:38:04+00:00,,,,,,,
+plotline,42347255,0.2.0,Turn images into drawings for pen plotters.,Development Status :: 2 - Pre-Alpha; Environment :: Console; Environment :: Web Environment; Intended Audience :: End Users/Desktop; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Rust; Topic :: Artistic Software; Topic :: Multimedia :: Graphics :: Graphics Conversion,2026-10-17T02:18:51+00:00,2026-12-06T15:38:04+00:00,https://github.com/JonathanRJoyner/plotline,,,,,,
+catholic-bible,42347243,,,,2026-10-17T02:18:26+00:00,2026-12-06T15:38:04+00:00,,,,,,,
+oracle-metalenguaje,42347237,,,,2026-10-17T02:18:18+00:00,2026-12-06T15:38:04+00:00,,,,,,,
+pemja,42347124,,,,2026-10-17T02:12:59+00:00,2026-12-06T15:38:04+00:00,,,,,,,
 actrone-memory,42347034,,,,,,,,,,,,
 greenerplatform-mcp,42347028,,,,,,,,,,,,
 pymoku,42347002,,,,,,,,,,,,
