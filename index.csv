@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-pycartosym,44665971,,,,,,,,,,,,
-declarative-diagram,44665968,,,,,,,,,,,,
-agy-companion,44665965,,,,,,,,,,,,
-g4f,44665962,,,,2026-11-11T19:10:19+00:00,,,,,,,,
-logifos,44665956,,,,,,,,,,,,
-rdp-kit-client,44665953,,,,2026-11-29T13:24:36+00:00,,,,,,,,
-brill-postagger,44665936,,,,,,,,,,,,
-cognitrix,44665933,,,,2026-11-13T15:08:41+00:00,,,,,,,,
-superwise-api,44665930,,,,,,,,,,,,
-vipi-scanner,44665927,0.6.1,"Detect visual prompt injections in images with OCR, a Python CLI, and a GitHub Action",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security,2026-11-10T11:10:20+00:00,,https://github.com/EnXan/VIPI,v0.6.1,0,,ai-security; github-actions; llm-security; ocr; prompt-injection; python; visual-prompt-injection,Apache-2.0,"GitHub Actions, LLM security, OCR, image prompt injection, image scanner, visual prompt injection"
+pycartosym,44665971,,,,2026-12-06T08:24:43+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+declarative-diagram,44665968,,,,2026-12-06T08:24:31+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+agy-companion,44665965,0.2.2,"A tiny, blazing-fast Rust proxy that brings your ChatGPT, Ollama Cloud, and Gemini API subscriptions into Antigravity's model picker — with live context, cache, and cost tracking.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Rust; Topic :: Software Development :: Build Tools,2026-12-06T08:24:25+00:00,2026-12-06T08:37:35+00:00,https://github.com/Jacksunwei/agy-companion,v0.2.2,8,.agents/skills/release/SKILL.md,agy; ai-coding; antigravity; byom; chatgpt; cli; codex; developer-tools; gemini; gemini-api; llm-proxy; local-first; model-picker; ollama; ollama-cloud; openai; prompt-caching; rust; token-usage,Apache-2.0,"antigravity, agy, byom, proxy, sidecar, gemini, cache, ollama, usage, cost, companion"
+g4f,44665962,,,,2026-12-06T08:24:21+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+logifos,44665956,,,,2026-12-06T08:24:16+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+rdp-kit-client,44665953,,,,2026-12-06T08:24:14+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+brill-postagger,44665936,,,,2025-03-18T17:10:43+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+cognitrix,44665933,,,,2026-12-06T08:23:49+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+superwise-api,44665930,,,,2026-12-06T08:23:33+00:00,2026-12-06T08:37:35+00:00,,,,,,,
+vipi-scanner,44665927,0.28.2,"Detect visual prompt injections in images with OCR, a Python CLI, and a GitHub Action",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security,2026-12-06T08:22:44+00:00,2026-12-06T08:37:35+00:00,https://github.com/EnXan/VIPI,v0.28.2,0,,ai-agents; ai-security; github-actions; llm; llm-guardrails; llm-security; ocr; prompt-injection; python; visual-prompt-injection,Apache-2.0,"GitHub Actions, LLM security, OCR, image prompt injection, image scanner, visual prompt injection"
 rdx-data-mcp,44665924,,,,,,,,,,,,
 pvsyst-cli-mcp,44665921,,,,,,,,,,,,
 rindo-provisioner,44665916,,,,,,,,,,,,
