@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-godot-affected-checks,44656170,,,,,,,,,,,,
-llama-mcp-bridge,44656167,,,,,,,,,,,,
-anixcode,44656164,0.8.0,AI coding agent for the terminal. Bring your own API key.,Development Status :: 3 - Alpha; Environment :: Console; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development,2026-11-16T15:46:37+00:00,,https://github.com/an1zy/anixcode,v0.8.0,0,,,MIT,"ai, agent, coding, terminal, tui, llm, deepseek, openai"
-dsqlite,44656161,,,,,,,,,,,,
-tracecite-docs,44656158,,,,2026-11-06T13:48:40+00:00,,,,,,,,
-sdd-scaffolder,44656155,,,,,,,,,,,,
-card-legal-data-press-fss,44656152,,,,,,,,,,,,
-trainerbase,44656150,,,,2026-10-29T10:42:40+00:00,,,,,,,,
-card-legal-data-press,44656149,,,,,,,,,,,,
-card-legal-data,44656147,,,,,,,,,,,,
+godot-affected-checks,44656170,,,,2026-12-06T00:50:07+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+llama-mcp-bridge,44656167,,,,2026-12-06T00:49:50+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+anixcode,44656164,0.13.0,AI coding agent for the terminal. Bring your own API key.,Development Status :: 3 - Alpha; Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development,2026-12-06T00:49:47+00:00,2026-12-06T01:37:40+00:00,https://github.com/an1zy/anixcode,v0.13.0,0,,agentic-coding; ai-agent; ai-coding-agent; anthropic; claude-code; cli; coding-agent; deepseek; developer-tools; headless-browser; llm; mcp; model-context-protocol; ollama; openai; opencode; python; terminal; textual; tui,MIT,"ai, agent, ai-agent, coding-agent, coding-assistant, terminal, tui, cli, llm, mcp, model-context-protocol, claude-code, opencode, deepseek, openai, anthropic, gemini, ollama, textual, headless-browser, developer-tools"
+dsqlite,44656161,,,,2026-12-06T00:49:28+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+tracecite-docs,44656158,,,,2026-12-06T00:49:22+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+sdd-scaffolder,44656155,1.4.0,"Automatización en Python para generar, extender y auditar proyectos de Spec-Driven Development (SDD) multi-IDE.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Code Generators,2026-12-06T00:49:19+00:00,2026-12-06T01:37:40+00:00,https://github.com/Kniball4726/EstructuraSDD,v1.4.0,0,,,MIT,"sdd, spec-driven-development, scaffolding, cli, opencode, antigravity, mcp"
+card-legal-data-press-fss,44656152,,,,2026-12-06T00:49:10+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+trainerbase,44656150,,,,2026-12-06T00:49:11+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+card-legal-data-press,44656149,,,,2026-12-06T00:49:10+00:00,2026-12-06T01:37:40+00:00,,,,,,,
+card-legal-data,44656147,,,,2026-12-06T00:49:08+00:00,2026-12-06T01:37:40+00:00,,,,,,,
 card-legal-data-guidelines,44656143,,,,,,,,,,,,
 card-legal-data-precedents,44656141,,,,,,,,,,,,
 pywxm,44656139,,,,,,,,,,,,
