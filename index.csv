@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-pitchmeld,44683832,,,,,,,,,,,,
-tsls,44683830,,,,,,,,,,,,
-save-token-harness,44683822,,,,,,,,,,,,
-garuda-pilot,44683814,,,,,,,,,,,,
-nextpyp-cli,44683804,,,,,,,,,,,,
-agentpace,44683800,0.13.1,"Stop estimating agent work in human weeks. agentpace measures how long coding agents actually take: P50/P80/P90 ranges from real Claude Code and Codex runs, the human part stated apart, never derived. Open CC0 dataset, zero-dependency Python CLI, agent skill.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Typing :: Typed,2026-11-10T10:25:10+00:00,,https://github.com/mohamedzhioua/agentpace,v0.13.1,4,skills/pace-log/SKILL.md,agent-skills; agentic-coding; ai-agents; ai-coding; claude-code; cli; codex; coding-agents; dataset; developer-tools; effort-estimation; estimation; forecasting; llm; monte-carlo; open-data; project-planning; python; software-estimation; time-estimation,MIT,"agent-skills, ai-agents, claude-code, codex, coding-agents, dataset, estimation, forecasting"
-appthreat-nyxstone,44683795,,,,,,,,,,,,
-streamtex,44683792,,,,,,,,,,,,
-synveda-sdk,44683781,,,,,,,,,,,,
-loadtracer,44683780,,,,,,,,,,,,
+pitchmeld,44683832,1.0.1,Please see https://pitchmeld.ing,Development Status :: 1 - Planning; Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3,2026-12-06T17:24:29+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+tsls,44683830,,,,2026-12-06T17:23:59+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+save-token-harness,44683822,,,,2026-12-06T17:23:50+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+garuda-pilot,44683814,,,,2026-12-06T17:23:45+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+nextpyp-cli,44683804,,,,2026-12-06T17:23:36+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+agentpace,44683800,0.14.0,"Stop estimating agent work in human weeks. agentpace measures how long coding agents actually take: P50/P80/P90 ranges from real Claude Code and Codex runs, the human part stated apart, never derived. Open CC0 dataset, zero-dependency Python CLI, agent skill.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Typing :: Typed,2026-12-06T17:37:08+00:00,2026-12-06T17:37:35+00:00,https://github.com/mohamedzhioua/agentpace,v0.14.0,4,skills/pace-log/SKILL.md,agent-skills; agentic-coding; ai-agents; ai-coding; claude-code; cli; codex; coding-agents; dataset; developer-tools; effort-estimation; estimation; forecasting; llm; monte-carlo; open-data; project-planning; python; software-estimation; time-estimation,MIT,"agent-skills, ai-agents, claude-code, codex, coding-agents, dataset, estimation, forecasting"
+appthreat-nyxstone,44683795,,,,2026-12-06T17:23:22+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+streamtex,44683792,,,,2026-12-06T17:23:17+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+synveda-sdk,44683781,,,,2026-12-06T17:22:52+00:00,2026-12-06T17:37:35+00:00,,,,,,,
+loadtracer,44683780,,,,2026-12-06T17:22:51+00:00,2026-12-06T17:37:35+00:00,,,,,,,
 quantized-lab,44683777,,,,2026-11-01T14:47:32+00:00,,,,,,,,
 plugin-scanner,44683765,3.61.0,"Lint, verify, and gate plugin ecosystems for maintainers, CI, and publish workflows.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-11-23T13:39:29+00:00,,https://github.com/hashgraph-online/hol-guard,v3.61.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"ai agent security, ai agents, ai antivirus, claude, cli, codex, cursor, gemini, mcp security, opencode, plugin security, prompt injection, runtime security, secrets detection, supply chain security"
 fake-sg,44683764,,,,,,,,,,,,
