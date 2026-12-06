@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-detectocloud-sdk,44676637,,,,,,,,,,,,
-robodata-workbench,44676636,,,,,,,,,,,,
-asciify-graphic,44676634,,,,,,,,,,,,
-cdk-ecr-deployment,44676627,,,,2026-11-24T15:03:44+00:00,,,,,,,,
-chatcc-app,44676626,,,,,,,,,,,,
-flashctc,44676615,,,,,,,,,,,,
-macore-client-dev,44676606,,,,2026-11-28T23:40:44+00:00,,,,,,,,
-siopechat-backend,44676603,,,,,,,,,,,,
-freehand-agent,44676600,0.1.23,"FreeHand — Local AI agent with Tailscale access, OAuth integrations, and cross-agent memory import",Development Status :: 3 - Alpha; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-11-20T08:03:43+00:00,,https://github.com/TracySmithConsulting/freehand,v0.1.23,0,,,MIT,"ai, agent, oauth, local, tailscale, gmail, zoom, github"
-itasca-mcp,44676597,,,,,,,,,,,,
+detectocloud-sdk,44676637,,,,2026-12-06T13:59:37+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+robodata-workbench,44676636,,,,2026-12-06T13:57:25+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+asciify-graphic,44676634,1.2.3,"A powerful tool to convert any picture or video file into an ASCII code picture, animation video, or interactive terminal playback.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics; Topic :: Multimedia :: Video,2026-12-06T14:17:59+00:00,2026-12-06T14:37:35+00:00,https://github.com/Ahmad-H-PS/asciify-graphic,v1.2.3,0,,,MIT,"ascii, ascii-art, video-to-ascii, image-to-ascii, animation, terminal"
+cdk-ecr-deployment,44676627,,,,2026-12-06T14:15:11+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+chatcc-app,44676626,,,,2026-12-06T13:57:21+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+flashctc,44676615,,,,2026-12-06T14:31:54+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+macore-client-dev,44676606,,,,2026-12-06T13:57:04+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+siopechat-backend,44676603,,,,2026-12-06T13:56:52+00:00,2026-12-06T14:37:35+00:00,,,,,,,
+freehand-agent,44676600,0.1.35,"FreeHand — Local AI agent with Tailscale access, OAuth integrations, and cross-agent memory import",Development Status :: 3 - Alpha; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: GNU Affero General Public License v3; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-12-06T13:56:47+00:00,2026-12-06T14:37:35+00:00,https://github.com/TracySmithConsulting/freehand,v0.1.35,0,,,AGPL-3.0,"ai, agent, oauth, local, tailscale, gmail, zoom, github"
+itasca-mcp,44676597,,,,2026-12-06T13:56:40+00:00,2026-12-06T14:37:35+00:00,,,,,,,
 vcm,44676594,,,,,,,,,,,,
 plan-manager-client-dev,44676591,,,,,,,,,,,,
 livingproof-booster-t1,44676588,,,,,,,,,,,,
