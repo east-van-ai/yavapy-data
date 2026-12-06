@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-datacut-native,44690917,,,,,,,,,,,,
-alexfitter,44690915,,,,2026-11-07T16:24:23+00:00,,,,,,,,
-tigerhash,44690911,,,,,,,,,,,,
-mantos,44690910,0.109.2,The Mantos CLI — reach your Mantos tenant's API from a terminal,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-11-14T20:22:21+00:00,,,,,,,,"agents, api, cli, mantos"
-history4feed,44690907,,,,,,,,,,,,
-agrometeorologiapy,44690904,,,,2026-10-24T12:37:24+00:00,,,,,,,,
-vcspull,44690900,,,,2026-10-24T10:18:01+00:00,,,,,,,,
-visualli-bindings,44690897,,,,2026-11-15T13:11:12+00:00,,,,,,,,
-aimart-parquet,44690894,,,,,,,,,,,,
-uselemma-tracing,44690891,,,,2026-11-16T23:58:45+00:00,,,,,,,,
+datacut-native,44690917,,,,2026-12-06T21:01:36+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+alexfitter,44690915,,,,2026-12-06T21:01:30+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+tigerhash,44690911,,,,2026-12-06T21:07:07+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+mantos,44690910,0.143.0,The Mantos CLI — reach your Mantos tenant's API from a terminal,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-12-06T21:01:20+00:00,2026-12-06T21:37:37+00:00,,,,,,,"agents, api, cli, mantos"
+history4feed,44690907,,,,2026-12-06T21:01:15+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+agrometeorologiapy,44690904,,,,2026-12-06T21:01:06+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+vcspull,44690900,,,,2026-12-06T21:00:51+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+visualli-bindings,44690897,,,,2026-12-06T21:00:29+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+aimart-parquet,44690894,,,,2026-12-06T21:00:23+00:00,2026-12-06T21:37:37+00:00,,,,,,,
+uselemma-tracing,44690891,,,,2026-12-06T21:00:19+00:00,2026-12-06T21:37:37+00:00,,,,,,,
 mcpp-bin,44690888,,,,,,,,,,,,
 pico-vllm,44690883,,,,,,,,,,,,
 yontu,44690880,0.7.0,"Türkçe metin denetleyicisi: TDK yazım ve noktalama, yapay zekâ izleri, tür üslubu, yoğunlaştırma.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Natural Language :: Turkish; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Topic :: Text Processing :: Linguistic,2026-12-06T18:08:19+00:00,,https://github.com/senrecep/yontu,v0.7.0,2,skills/yontu/SKILL.md,agent-skills; ai-humanizer; ai-writing; claude-code; claude-plugin; claude-skills; codex; cursor; english; gemini-cli; gemini-cli-extension; humanizer; linter; mcp; mcp-server; tdk; turkish; turkish-humanizer; turkish-nlp; writing-style,MIT,"türkçe, turkish, linter, tdk, yazım, noktalama, mcp, claude"
