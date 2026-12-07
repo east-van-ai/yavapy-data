@@ -126804,16 +126804,16 @@ scriptoria,42327838,0.11.0,"Deterministic scriptorium-keeper (the `scrip` CLI): 
 cynric,42327829,,,,2026-10-16T15:23:06+00:00,2026-12-07T05:22:45+00:00,,,,,,,
 handsbot-maestro-sdk,42327751,,,,2026-10-16T15:48:58+00:00,2026-12-07T05:22:45+00:00,,,,,,,
 shell-is-all-you-need,42327732,0.2.0,Zero-dependency launcher for the shell-is-all-you-need MCP server,Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only,2026-10-16T15:48:28+00:00,2026-12-07T05:22:45+00:00,https://github.com/shell-is-all-you-need/mcp,v0.2.0,0,,mcp; mcp-client; mcp-server; mcp-servers; mcp-tools; modelcontextprotocol; shell; shell-scripts,MIT,"mcp, cli, shell, ai"
-convo-cli,42327723,,,,,,,,,,,,
-swh-auth,42327651,,,,,,,,,,,,
-syntrends,42327634,,,,,,,,,,,,
-sentryward,42327622,,,,,,,,,,,,
-punchbowl,42327523,,,,,,,,,,,,
-ebb-ai,42327516,,,,,,,,,,,,
-skidl,42327505,,,,,,,,,,,,
-scodoc-api,42327491,,,,,,,,,,,,
-objgraph,42327486,,,,,,,,,,,,
-ruffus,42327433,,,,,,,,,,,,
+convo-cli,42327723,0.1.1,A local terminal RAG assistant for chatting with selected files.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Text Processing :: General,2026-10-16T15:48:18+00:00,2026-12-07T05:38:01+00:00,https://github.com/madvillax/convo,v0.1.1,0,,,MIT,"cli, local-first, rag, terminal, textual"
+swh-auth,42327651,,,,2026-10-16T15:46:51+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+syntrends,42327634,,,,2026-10-16T15:46:13+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+sentryward,42327622,,,,2026-10-16T15:45:54+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+punchbowl,42327523,,,,2026-10-16T15:43:45+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+ebb-ai,42327516,,,,2026-10-16T15:43:23+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+skidl,42327505,3.0.0,A Python package for textually describing electronic circuit schematics.,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Programming Language :: Python :: Implementation :: CPython; Topic :: Scientific/Engineering :: Electronic Design Automation (EDA); Topic :: Software Development :: Libraries :: Python Modules,2026-10-16T15:43:03+00:00,2026-12-07T05:38:01+00:00,https://github.com/devbisme/skidl,3.0.0,0,,eda; electronics; kicad; python; schematics,MIT,"skidl, kicad, electronic, circuit, schematics"
+scodoc-api,42327491,,,,2026-10-16T15:41:24+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+objgraph,42327486,,,,2026-10-16T15:41:22+00:00,2026-12-07T05:38:01+00:00,,,,,,,
+ruffus,42327433,3.0.0,Light-weight Python Computational Pipeline Management,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Intended Audience :: Information Technology; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Programming Language :: Python; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering; Topic :: Scientific/Engineering :: Bio-Informatics; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries; Topic :: System :: Distributed Computing,2026-10-16T15:39:41+00:00,2026-12-07T05:38:01+00:00,https://github.com/cgat-developers/ruffus,v3.0.0,0,,,MIT,make task pipeline parallel bioinformatics science
 personio-py,42327414,,,,,,,,,,,,
 recete-python-sdk,42327402,,,,,,,,,,,,
 atmoswing-api,42327390,,,,,,,,,,,,
