@@ -181,7 +181,7 @@ allin-governance,44710244,2.5.29,工作区治理中枢的公共核：可执行�
 tatolab-stream,44710241,,,,2026-12-06T06:52:35+00:00,,,,,,,,
 kedacode,44710238,,,,2026-11-04T01:41:36+00:00,,,,,,,,
 hermaily,44710235,,,,,,,,,,,,
-heinzel,44710232,0.9.73,An open-source crew of Heinzels that drafts your team's busywork and asks before anything leaves your machine.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-06T20:25:40+00:00,,https://github.com/helmut-hoffer-von-ankershoffen/heinzel,v0.9.73,21,.claude/skills/codify/SKILL.md,ai-agents; claude-code; cli; mcp; modulith; pluggy; product-development; python; typer; uv,MIT,"agents, cli, pluggy, product-development, typer, workflows"
+heinzel,44710232,0.9.74,An open-source crew of Heinzels that drafts your team's busywork and asks before anything leaves your machine.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-07T07:41:19+00:00,2026-12-07T08:37:43+00:00,https://github.com/helmut-hoffer-von-ankershoffen/heinzel,v0.9.74,21,.claude/skills/codify/SKILL.md,ai-agents; claude-code; cli; mcp; modulith; pluggy; product-development; python; typer; uv,MIT,"agents, cli, pluggy, product-development, typer, workflows"
 discoger,44710227,,,,2026-11-19T07:34:58+00:00,,,,,,,,
 mcpshelf,44710226,,,,,,,,,,,,
 mosox,44710219,,,,2026-11-13T09:41:06+00:00,,,,,,,,
@@ -223,7 +223,7 @@ rational,44710093,,,,2026-11-03T01:18:42+00:00,,,,,,,,
 apemind-sdk,44710090,,,,2026-11-30T22:05:11+00:00,,,,,,,,
 poly-build,44710087,,,,,,,,,,,,
 kvscope,44710081,,,,,,,,,,,,
-shipmill,44710078,0.252.0,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-07T07:34:35+00:00,,https://github.com/shipmill/shipmill,v0.252.0,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
+shipmill,44710078,0.252.0,"The open-source AI software factory for GitHub: agents triage issues and land pull requests, and release lanes publish, deploy, and roll back by policy",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Topic :: Software Development :: Bug Tracking; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Typing :: Typed,2026-12-07T07:34:35+00:00,2026-12-07T08:37:43+00:00,https://github.com/shipmill/shipmill,v0.252.0,6,skills/product-intake/SKILL.md,ai-agents; changelog; claude-code; continuous-delivery; devops; github-actions; issue-triage; python; release-automation; semantic-versioning,MIT,"ai-agents, changelog, claude-code, continuous-delivery, github, github-actions, issue-triage, release-automation, semantic-versioning"
 elitea-sdk,44710077,,,,2026-11-26T10:00:09+00:00,,,,,,,,
 uep,44710072,,,,,,,,,,,,
 vidovo,44710069,,,,,,,,,,,,
@@ -330,7 +330,7 @@ kymoscope,44709636,,,,2026-11-14T16:50:48+00:00,,,,,,,,
 agenttrafficcop,44709631,,,,,,,,,,,,
 config2py,44709628,,,,2026-10-26T10:48:09+00:00,,,,,,,,
 krova,44709625,,,,,,,,,,,,
-verfy,44709620,0.51.0,"Verfy: guard coding-agent tool calls, scan and lock MCP tools, and sign a verifiable receipt for every action.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security,2026-12-07T05:08:36+00:00,,https://github.com/verfy-dev/verfy-releases,v0.51.0,1,plugins/verfy/skills/verfy/SKILL.md,,MIT,"mcp, ai-agents, security, model-context-protocol, claude-code, cursor, lockfile, rug-pull, tool-poisoning, audit, receipts"
+verfy,44709620,0.52.0,"Verfy: guard coding-agent tool calls, scan and lock MCP tools, and sign a verifiable receipt for every action.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security,2026-12-07T07:19:26+00:00,2026-12-07T08:37:43+00:00,https://github.com/verfy-dev/verfy-releases,v0.52.0,1,plugins/verfy/skills/verfy/SKILL.md,,MIT,"mcp, ai-agents, security, model-context-protocol, claude-code, cursor, lockfile, rug-pull, tool-poisoning, audit, receipts"
 setsig-sdk,44709617,,,,,,,,,,,,
 punt-oo-ratchet,44709614,,,,,,,,,,,,
 peliscan-mcp,44709609,,,,,,,,,,,,
@@ -354,7 +354,7 @@ groundworkers,44709541,,,,2026-11-23T12:20:42+00:00,,,,,,,,
 coffee-tag,44709538,,,,,,,,,,,,
 talk-notes,44709535,,,,,,,,,,,,
 cognitivesystems,44709532,,,,,,,,,,,,
-mulebox,44709531,1.69.1,"Send AI coding agents' builds and tests to Linux machines on your network, through one queue",Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Testing,2026-12-06T16:11:50+00:00,,https://github.com/typerhack/mulebox,v1.69.1,2,skills/mulebox/SKILL.md,,MIT,
+mulebox,44709531,1.71.1,"Send AI coding agents' builds and tests to Linux machines on your network, through one queue",Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Testing,2026-12-07T07:16:09+00:00,2026-12-07T08:37:43+00:00,https://github.com/typerhack/mulebox,v1.71.1,2,skills/mulebox/SKILL.md,,MIT,
 aidev-ai-blueking,44709527,,,,2026-11-19T06:57:21+00:00,,,,,,,,
 langchain-turnstile,44709523,,,,2026-10-17T07:17:50+00:00,,,,,,,,
 ytfetch,44709520,,,,2026-11-15T08:48:47+00:00,,,,,,,,
