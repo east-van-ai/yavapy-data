@@ -339,7 +339,7 @@ pyoctomap,44722232,,,,,,,,,,,,
 truvelocity-tevv,44722231,,,,,,,,,,,,
 acex-driver-fortinet-fortios-cli,44722229,,,,,,,,,,,,
 lupaxa-proc-aquarium,44722219,,,,,,,,,,,,
-heinzel,44722205,0.9.74,An open-source crew of Heinzels that drafts your team's busywork and asks before anything leaves your machine.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-07T07:41:19+00:00,,https://github.com/helmut-hoffer-von-ankershoffen/heinzel,v0.9.74,21,.claude/skills/codify/SKILL.md,ai-agents; claude-code; cli; mcp; modulith; pluggy; product-development; python; typer; uv,MIT,"agents, cli, pluggy, product-development, typer, workflows"
+heinzel,44722205,0.9.75,An open-source crew of Heinzels that drafts your team's busywork and asks before anything leaves your machine.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-07T13:09:49+00:00,2026-12-07T14:07:41+00:00,https://github.com/helmut-hoffer-von-ankershoffen/heinzel,v0.9.75,21,.claude/skills/codify/SKILL.md,ai-agents; claude-code; cli; mcp; modulith; pluggy; product-development; python; typer; uv,MIT,"agents, cli, pluggy, product-development, typer, workflows"
 django-multitenant-dt,44722199,,,,,,,,,,,,
 lab-control,44722197,,,,,,,,,,,,
 siopechat-backend,44722194,,,,2026-12-06T13:56:52+00:00,,,,,,,,
