@@ -127909,16 +127909,16 @@ chronoscope,42316790,0.0.6,A cross-platform matplotlib-based observability tool,
 legalize-cli,42316771,0.5.3,CLI and MCP tools for querying Korean legal data mirrored by legalize-kr.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Legal Industry; Natural Language :: Korean; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Utilities,2026-10-16T10:54:46+00:00,2026-12-07T14:22:48+00:00,https://github.com/legalize-kr/cli-tools,v0.5.3,0,,cli; korean-law; korean-precedent; legal-documents; legal-tech; legalize-kr; mcp-server; python,Apache-2.0,"cli, github, korean, law, legalize-kr"
 ilink-sdk,42316756,,,,2026-10-16T10:54:34+00:00,2026-12-07T14:22:48+00:00,,,,,,,
 py-mea-span,42316733,,,,2026-10-16T10:53:45+00:00,2026-12-07T14:22:48+00:00,,,,,,,
-tono-py,42316709,,,,,,,,,,,,
-prompt-llm,42316701,,,,,,,,,,,,
-omniecs,42316667,,,,,,,,,,,,
-pycosmo,42316647,,,,,,,,,,,,
-kavach-pii,42316642,,,,,,,,,,,,
-mopidy,42316562,,,,,,,,,,,,
-rulestamp-livewire-client-surface-audit,42316511,,,,,,,,,,,,
-rulestamp-eaa-form-lint-wcag22,42316500,,,,,,,,,,,,
-rulestamp-dora-register-lint,42316484,,,,,,,,,,,,
-rulestamp-datenschutzerklaerung-tdddg-lint,42316468,,,,,,,,,,,,
+tono-py,42316709,,,,2026-10-16T10:52:51+00:00,2026-12-07T14:38:09+00:00,,,,,,,
+prompt-llm,42316701,0.2.0,A zero-dependency CLI tool to prompt LLMs by reego.software,Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3,2026-10-16T10:52:42+00:00,2026-12-07T14:38:09+00:00,https://github.com/reego-software/prompt_llm,v0.2.0,0,,,MIT,"anthropic, claude, cli, gemini, groq, llm, mistral, ollama, openai, tool-calling"
+omniecs,42316667,,,,2026-10-16T10:51:26+00:00,2026-12-07T14:38:09+00:00,,,,,,,
+pycosmo,42316647,,,,2026-10-16T10:50:43+00:00,2026-12-07T14:38:09+00:00,,,,,,,
+kavach-pii,42316642,,,,2026-10-16T10:50:23+00:00,2026-12-07T14:38:09+00:00,,,,,,,
+mopidy,42316562,,,,2026-10-16T10:47:06+00:00,2026-12-07T14:38:09+00:00,,,,,,,
+rulestamp-livewire-client-surface-audit,42316511,1.0.7,"Marks every line of a Livewire or Blade file that the visitor's browser can call, rewrite or read (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:55+00:00,2026-12-07T14:38:09+00:00,,,,,,,"laravel, livewire, blade, php, security, audit, linter"
+rulestamp-eaa-form-lint-wcag22,42316500,1.0.9,"Names every WCAG 2.2 AA form failure on its line, with the criterion and the fix (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:47+00:00,2026-12-07T14:38:09+00:00,,,,,,,"accessibility, wcag, a11y, eaa, html, forms, lint, en-301-549"
+rulestamp-dora-register-lint,42316484,1.0.8,"24 checks on the register CSV before it reaches the supervisor — LEI check digits, ISO dates and codes, references that resolve (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:31+00:00,2026-12-07T14:38:09+00:00,,,,,,,"dora, register of information, lei, csv, compliance, fintech, eu, audit"
+rulestamp-datenschutzerklaerung-tdddg-lint,42316468,1.0.3,"Veraltete Zitate (TMG, TTDSG, Privacy Shield, alte SCC) und fehlende Art.-13-Angaben finden – 16 rules, mit Zeile und Ersatz (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:15+00:00,2026-12-07T14:38:09+00:00,,,,,,,"datenschutzerklärung, dsgvo, tdddg, ddg, privacy policy, data privacy framework, datenschutz"
 uxsim,42316428,,,,,,,,,,,,
 elenvind,42316411,,,,,,,,,,,,
 solid-jobs-py,42316405,,,,,,,,,,,,
