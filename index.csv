@@ -127919,16 +127919,16 @@ rulestamp-livewire-client-surface-audit,42316511,1.0.7,"Marks every line of a Li
 rulestamp-eaa-form-lint-wcag22,42316500,1.0.9,"Names every WCAG 2.2 AA form failure on its line, with the criterion and the fix (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:47+00:00,2026-12-07T14:38:09+00:00,,,,,,,"accessibility, wcag, a11y, eaa, html, forms, lint, en-301-549"
 rulestamp-dora-register-lint,42316484,1.0.8,"24 checks on the register CSV before it reaches the supervisor — LEI check digits, ISO dates and codes, references that resolve (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:31+00:00,2026-12-07T14:38:09+00:00,,,,,,,"dora, register of information, lei, csv, compliance, fintech, eu, audit"
 rulestamp-datenschutzerklaerung-tdddg-lint,42316468,1.0.3,"Veraltete Zitate (TMG, TTDSG, Privacy Shield, alte SCC) und fehlende Art.-13-Angaben finden – 16 rules, mit Zeile und Ersatz (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-16T10:45:15+00:00,2026-12-07T14:38:09+00:00,,,,,,,"datenschutzerklärung, dsgvo, tdddg, ddg, privacy policy, data privacy framework, datenschutz"
-uxsim,42316428,,,,,,,,,,,,
-elenvind,42316411,,,,,,,,,,,,
-solid-jobs-py,42316405,,,,,,,,,,,,
-identifiability,42316402,,,,,,,,,,,,
-throttlebounce,42316323,,,,,,,,,,,,
-pyqa40x-i2c,42316317,,,,,,,,,,,,
-flexivtdk,42316291,,,,,,,,,,,,
-rundex,42316255,,,,,,,,,,,,
-minicpmo-utils,42316208,,,,,,,,,,,,
-adbhoneypot,42316164,,,,,,,,,,,,
+uxsim,42316428,,,,2026-10-16T10:44:01+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+elenvind,42316411,,,,2026-10-16T10:43:25+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+solid-jobs-py,42316405,,,,2026-10-16T10:43:14+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+identifiability,42316402,0.5.1,Parameter identifiability analysis in Python,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Bio-Informatics,2026-10-16T10:43:13+00:00,2026-12-07T14:52:47+00:00,https://github.com/jmrohwer/identifiability,,,,,BSD-3-Clause,"identifiability, parameter analysis, bioinformatics"
+throttlebounce,42316323,,,,2026-10-16T10:40:29+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+pyqa40x-i2c,42316317,,,,2026-10-16T10:40:14+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+flexivtdk,42316291,,,,2026-07-30T10:27:33+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+rundex,42316255,,,,2026-10-16T10:35:19+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+minicpmo-utils,42316208,,,,2026-10-16T10:33:19+00:00,2026-12-07T14:52:47+00:00,,,,,,,
+adbhoneypot,42316164,3.0.2,An ADB Honeypot,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Information Technology; Intended Audience :: Science/Research; Intended Audience :: System Administrators; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 2; Programming Language :: Python :: 2.7; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.6; Programming Language :: Python :: 3.7; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Security,2026-05-17T09:07:30+00:00,2026-12-07T14:52:47+00:00,https://gitlab.com/bontchev/adbhoneypot,,,,,,
 elasticpot,42316159,,,,,,,,,,,,
 ftpot,42316154,,,,,,,,,,,,
 ipphoney,42316138,,,,,,,,,,,,
