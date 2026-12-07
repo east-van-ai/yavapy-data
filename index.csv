@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-postel-studio,44747563,,,,,,,,,,,,
-tencentcloud-sdk-python-wsa,44747562,,,,2026-10-26T19:34:54+00:00,,,,,,,,
-text2tashkeel,44747559,,,,,,,,,,,,
-swapback,44747556,0.4.9,Local proxy that swaps personal data for placeholders before an LLM call and restores it byte-exact in the reply. Fails closed. OpenAI-compatible.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: Proxy Servers; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security,2026-11-10T04:27:12+00:00,,https://github.com/rmpmrepo1278/swapback,v0.4.9,0,,ai-agents; anonymization; anthropic; data-protection; llm; llm-security; openai; pii; pii-redaction; privacy; proxy; redaction,MIT,"pii, privacy, llm, proxy, redaction, anonymization, pseudonymization, openai, anthropic, ai-agents, data-protection"
-tencentcloud-sdk-python-vod,44747551,,,,,,,,,,,,
-tencentcloud-sdk-python-tsf,44747548,,,,,,,,,,,,
-fastship,44747544,,,,,,,,,,,,
-linguatag,44747543,,,,2026-12-07T15:10:05+00:00,,,,,,,,
-convox-sandbox,44747538,,,,,,,,,,,,
-tencentcloud-sdk-python-trro,44747537,,,,2026-12-02T02:50:22+00:00,,,,,,,,
+postel-studio,44747563,0.5.0,以仓库为第一视图的 Agent 工作台,Development Status :: 2 - Pre-Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Typing :: Typed,2026-12-07T22:13:43+00:00,2026-12-07T22:37:43+00:00,https://github.com/postel-studio/postel-studio,0.5.0,0,,,MIT,"git, agent, workbench, code-review, bot, worktree"
+tencentcloud-sdk-python-wsa,44747562,,,,2026-12-07T22:13:44+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+text2tashkeel,44747559,,,,2026-06-07T15:37:14+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+swapback,44747556,0.6.1,Local proxy that swaps personal data for placeholders before an LLM call and restores it byte-exact in the reply. Fails closed. OpenAI-compatible.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: Proxy Servers; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security,2026-12-07T22:13:42+00:00,2026-12-07T22:37:43+00:00,https://github.com/rmpmrepo1278/swapback,v0.6.1,0,,agent-security; ai-agents; anthropic; data-protection; llm; llm-gateway; llm-proxy; llm-security; local-first; openai; openclaw; pii; pii-redaction; privacy; prompt-injection; redaction; reversible-redaction,MIT,"pii, privacy, llm, proxy, redaction, anonymization, pseudonymization, openai, anthropic, ai-agents, data-protection"
+tencentcloud-sdk-python-vod,44747551,,,,2026-12-07T22:13:33+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+tencentcloud-sdk-python-tsf,44747548,,,,2026-12-07T22:13:17+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+fastship,44747544,,,,2026-12-07T22:13:10+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+linguatag,44747543,,,,2026-12-07T22:35:06+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+convox-sandbox,44747538,,,,2026-12-07T22:33:11+00:00,2026-12-07T22:37:43+00:00,,,,,,,
+tencentcloud-sdk-python-trro,44747537,,,,2026-12-07T22:13:04+00:00,2026-12-07T22:37:43+00:00,,,,,,,
 tencentcloud-sdk-python-tcss,44747534,,,,,,,,,,,,
 tencentcloud-sdk-python-tcr,44747531,,,,2026-12-06T20:00:25+00:00,,,,,,,,
 shaperules,44747527,,,,,,,,,,,,
