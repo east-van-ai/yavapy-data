@@ -129526,16 +129526,16 @@ proclaunch,42300443,,,,2026-10-16T01:06:39+00:00,2026-12-08T04:07:46+00:00,,,,,,
 commandport,42300432,,,,2026-10-16T01:06:36+00:00,2026-12-08T04:07:46+00:00,,,,,,,
 pixelagent,42300429,,,,2026-10-16T01:06:32+00:00,2026-12-08T04:07:46+00:00,,,,,,,
 pyeast,42300344,2.0.2,A Python toolkit for yeast engineering,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Bio-Informatics,2026-10-16T01:01:28+00:00,2026-12-08T04:07:46+00:00,https://github.com/TomLoan/PYEAST,v2.0.2,0,,,GPL-2.0,"bioinformatics, cloning, golden-gate, primer-design, synthetic-biology, yeast"
-hydroid-cli,42300334,,,,,,,,,,,,
-aind-registration-utils,42300165,,,,,,,,,,,,
-tbcore,42300152,,,,,,,,,,,,
-hcs-cli,42300068,,,,,,,,,,,,
-hcs-core,42300062,,,,,,,,,,,,
-py-easy-mcp,42300045,,,,,,,,,,,,
-vibeinc-ai-art-team,42300042,,,,,,,,,,,,
-pii-masker-ai,42300034,,,,,,,,,,,,
-commit-shield,42300025,,,,,,,,,,,,
-prhub,42300016,,,,,,,,,,,,
+hydroid-cli,42300334,0.5.0,Finds blocking calls reachable on the event loop in async FastAPI code.,Development Status :: 3 - Alpha; Environment :: Console; Framework :: AsyncIO; Framework :: FastAPI; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-10-16T01:00:48+00:00,2026-12-08T04:22:52+00:00,https://github.com/agusmdev/hydroid,v0.5.0,1,.claude/skills/hydroid-self-improve/SKILL.md,asyncio; fastapi; linter; python; rust; static-analysis,MIT,"fastapi, asyncio, static-analysis, linter, event-loop"
+aind-registration-utils,42300165,,,,2026-10-16T00:58:36+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+tbcore,42300152,,,,2026-10-16T00:58:28+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+hcs-cli,42300068,,,,2026-10-16T00:54:45+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+hcs-core,42300062,,,,2026-10-16T00:54:40+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+py-easy-mcp,42300045,,,,2026-10-16T00:53:50+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+vibeinc-ai-art-team,42300042,0.2.1,"AI-first Blender art-team toolkit driven by MCP: concept, 3D, art-director review, self-fix, packs, layout, camera, render",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics :: 3D Modeling,2026-10-16T00:53:49+00:00,2026-12-08T04:22:52+00:00,https://github.com/VibeIncStudio/ai-art-team,,,,,,"blender, mcp, game-art, 3d, ai, procedural, asset-pipeline"
+pii-masker-ai,42300034,,,,2026-10-16T00:53:44+00:00,2026-12-08T04:22:52+00:00,,,,,,,
+commit-shield,42300025,0.4.1,"Fast, zero-dependency Git commit message and staged file linter.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Version Control :: Git,2026-10-16T00:53:34+00:00,2026-12-08T04:22:52+00:00,https://github.com/lui01212/commit-guard,v0.4.1,0,,conventional-commits; developer-tools; git; hacktoberfest; linter; pre-commit; python; security,MIT,"commit, conventional-commits, developer-tools, git, linter, pre-commit, security"
+prhub,42300016,0.2.1,"One GitHub poller for many coding agents: they wait on local PR, CI and deploy state instead of each polling the API",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Rust; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git,2026-10-16T00:52:28+00:00,2026-12-08T04:22:52+00:00,https://github.com/danielnc/prhub,v0.2.1,0,,ci; claude-code; cli; coding-agents; deployments; github; pull-requests; rate-limit,MIT,"github, pull-requests, rate-limit, ci, deployments, coding-agents, claude-code, codex, cli"
 raztodo-web,42300004,,,,,,,,,,,,
 lvtypedesc,42299959,,,,,,,,,,,,
 extremeweatherbench,42299951,,,,,,,,,,,,
