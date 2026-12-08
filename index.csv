@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-starlette-native-compression,44764550,,,,,,,,,,,,
-manuwright,44764547,1.11.7,Verification engine for AI-assisted medical manuscript writing,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Healthcare Industry; Intended Audience :: Science/Research; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Medical Science Apps.; Topic :: Text Processing,2026-12-08T02:40:08+00:00,,https://github.com/grotyx/Academic_writing_c_claudecode,v1.11.7,2,skills/manuwright/SKILL.md,academic-writing; ai-agents; claude-code; claude-code-plugin; codex-plugin; gemini-cli-extension; manuscript; medical-writing; research-tools; scientific-writing,NOASSERTION,"academic writing, citations, claude code, codex, gemini cli, manuscript, medical writing, research tools"
-agent-aimail,44764535,,,,2026-11-30T00:53:35+00:00,,,,,,,,
-lucidmotors,44764529,,,,,,,,,,,,
-livingproof-verifier,44764526,,,,2026-12-06T02:49:47+00:00,,,,,,,,
-leptris,44764523,,,,2026-12-05T17:11:24+00:00,,,,,,,,
-tend,44764512,,,,,,,,,,,,
-livingproof-results,44764507,,,,,,,,,,,,
-bolster,44764498,,,,,,,,,,,,
-qwegle-qtum,44764487,,,,,,,,,,,,
+starlette-native-compression,44764550,,,,2026-12-08T06:48:32+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+manuwright,44764547,1.11.10,Verification engine for AI-assisted medical manuscript writing,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Healthcare Industry; Intended Audience :: Science/Research; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Medical Science Apps.; Topic :: Text Processing,2026-12-08T07:01:34+00:00,2026-12-08T07:35:09+00:00,https://github.com/grotyx/Academic_writing_c_claudecode,v1.11.10,2,skills/manuwright/SKILL.md,academic-writing; ai-agents; claude-code; claude-code-plugin; codex-plugin; gemini-cli-extension; manuscript; medical-writing; research-tools; scientific-writing,NOASSERTION,"academic writing, citations, claude code, codex, gemini cli, manuscript, medical writing, research tools"
+agent-aimail,44764535,,,,2026-12-08T06:47:51+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+lucidmotors,44764529,,,,2026-12-08T06:47:20+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+livingproof-verifier,44764526,,,,2026-12-08T07:07:05+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+leptris,44764523,,,,2026-12-08T06:47:01+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+tend,44764512,,,,2026-12-08T06:46:45+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+livingproof-results,44764507,,,,2026-12-08T07:16:28+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+bolster,44764498,,,,2026-12-08T06:46:32+00:00,2026-12-08T07:35:09+00:00,,,,,,,
+qwegle-qtum,44764487,,,,2026-12-08T06:46:17+00:00,2026-12-08T07:35:09+00:00,,,,,,,
 meal-scheduler,44764482,,,,,,,,,,,,
 jobd,44764478,0.5.59,"Self-hostable GPU-aware job broker for your own machines, with native MCP/agent integration",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering; Topic :: System :: Distributed Computing,2026-11-16T05:03:04+00:00,,https://github.com/musharna/jobd,v0.5.59,0,,distributed-systems; fastapi; gpu; homelab; job-queue; job-scheduler; mcp; self-hosted; tailscale,MIT,"gpu, homelab, job-queue, mcp, scheduler, self-hosted"
 deskc,44764475,,,,,,,,,,,,
