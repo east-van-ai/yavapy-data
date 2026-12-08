@@ -129657,16 +129657,16 @@ cs-lex,42298728,,,,2026-10-15T23:57:26+00:00,2026-12-08T05:22:52+00:00,,,,,,,
 familiar-agent,42298704,,,,2026-10-15T23:56:23+00:00,2026-12-08T05:22:52+00:00,,,,,,,
 drift-evidence,42298553,0.4.1,Does a device's real network traffic match what it's declared to be allowed to contact? Checked against a real packet capture.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Security,2026-10-15T23:50:45+00:00,2026-12-08T05:22:52+00:00,https://github.com/MaXiMo000/drift,v0.4.1,0,,cli; iot; network; pcap; privacy; provenance; python,MIT,"iot, privacy, network, pcap, evidence, provenance"
 sourced-evidence,42298544,0.4.1,Per-claim grounded/contradicted/unverified checking of LLM output against its own source context -- never a blended trust score.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-10-15T23:50:39+00:00,2026-12-08T05:22:52+00:00,https://github.com/MaXiMo000/sourced,v0.4.1,0,,cli; grounding; llm; provenance; python; rag; verification,MIT,"verification, grounding, llm, rag, evidence, provenance"
-carabiner-sec,42298538,,,,,,,,,,,,
-logit-classifier,42298458,,,,,,,,,,,,
-discord-py-utilities,42298434,,,,,,,,,,,,
-arxo-codegen,42298370,,,,,,,,,,,,
-uni-calendar-coloring,42298295,,,,,,,,,,,,
-boson-video,42298228,,,,,,,,,,,,
-lazysort,42298174,,,,,,,,,,,,
-fake-py-cloudpathlib-storage,42298140,,,,,,,,,,,,
-zaff,42298135,,,,,,,,,,,,
-bydtech-model-retire,42298126,,,,,,,,,,,,
+carabiner-sec,42298538,0.4.1,"Make any repo secure by default, keep it that way, and prove the controls fire.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-10-15T23:50:32+00:00,2026-12-08T05:37:53+00:00,https://github.com/MaXiMo000/carabiner,v0.4.1,0,,cli; devsecops; github-actions; pre-commit; sarif; security; static-analysis,MIT,"security, sast, secrets, sarif, pre-commit, github-actions, gitlab-ci, devsecops, supply-chain"
+logit-classifier,42298458,,,,2026-10-15T23:45:30+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+discord-py-utilities,42298434,,,,2026-10-15T23:44:07+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+arxo-codegen,42298370,,,,2026-10-15T23:42:52+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+uni-calendar-coloring,42298295,1.4.0,Sync a read-only university calendar into a color-coded Google Calendar.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Education; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Education; Topic :: Office/Business :: Scheduling; Topic :: Utilities,2026-10-15T23:35:36+00:00,2026-12-08T05:37:53+00:00,https://github.com/Bert0ns/uni-calendar-coloring,v1.4.0,22,.agents/skills/tdd/SKILL.md,,MIT,"calendar, cli, google-calendar, ical, timetable, tui, university"
+boson-video,42298228,,,,2026-10-15T23:34:12+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+lazysort,42298174,,,,2026-10-15T23:28:45+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+fake-py-cloudpathlib-storage,42298140,,,,2026-10-15T23:26:25+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+zaff,42298135,,,,2026-10-15T23:26:13+00:00,2026-12-08T05:37:53+00:00,,,,,,,
+bydtech-model-retire,42298126,0.1.1,"Find deprecated, retiring and retired LLM model IDs in a codebase before a provider shuts them off.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Software Development :: Quality Assurance; Typing :: Typed,2026-10-15T23:25:14+00:00,2026-12-08T05:37:53+00:00,https://github.com/BYDTechSolutions/model-retire,v0.1.1,0,,anthropic; cli; deprecation; gemini; llm; openai; python; static-analysis,MIT,"anthropic, bedrock, ci, cli, cohere, deprecation, gemini, llm, mistral, model, openai, scanner, vertex-ai"
 untrust,42298121,,,,,,,,,,,,
 xex2,42298100,,,,,,,,,,,,
 nur,42298068,,,,,,,,,,,,
