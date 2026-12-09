@@ -61769,26 +61769,26 @@ airsmodel,44045029,,,,2026-04-07T09:17:28+00:00,,,,,,,,
 paymobx,44045023,,,,2026-11-09T22:27:44+00:00,,,,,,,,
 kameleoon-client-python,44045014,,,,,,,,,,,,
 django-stravakit,44045004,,,,2026-10-30T18:58:28+00:00,,,,,,,,
-sartor,44044988,,,,,,,,,,,,
-nobox-chat-sdk,44044980,,,,,,,,,,,,
-byom,44044965,,,,,,,,,,,,
-ringglabs,44044942,,,,,,,,,,,,
-unitree-webrtc-rs,44044933,,,,2026-10-26T03:31:37+00:00,,,,,,,,
-marionette-driver,44044929,,,,,,,,,,,,
-zope-deprecation,44044893,,,,,,,,,,,,
-mkdown,44044845,,,,,,,,,,,,
-fs-onedrivefs,44044823,,,,,,,,,,,,
-simulo,44044811,0.35.0,"Python SDK and CLI for cloud-native robotics simulation, reinforcement learning, and robot policy training on managed GPUs.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: Science/Research; License :: OSI Approved :: BSD License; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Scientific/Engineering :: Visualization; Topic :: Software Development :: Libraries :: Application Frameworks; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Distributed Computing; Typing :: Typed,2026-11-05T19:43:36+00:00,,https://github.com/simulo-org/simulo-samples,,,,python; reinforcement-learning; robotics; samples; simulation,MIT,"simulo, robotics, robotics simulation, robot training, robot learning, reinforcement learning, cloud robotics, cloud simulation, GPU simulation, policy training, physical AI, embodied AI, OpenUSD, USD, URDF, ONNX, MCAP, Python SDK"
-dtoolcore,44044805,,,,,,,,,,,,
-alarmkpi,44044788,,,,,,,,,,,,
-immunopipe,44044771,,,,,,,,,,,,
-zope-keyreference,44044766,,,,,,,,,,,,
-rulestamp-uscore-profile-gap-lint,44044694,,,,,,,,,,,,
-rulestamp-toriteki-hacchusho-lint-jp,44044686,,,,,,,,,,,,
-groupdocs-signature-cloud,44044681,,,,,,,,,,,,
-rulestamp-testimonial-lint-ftc-465,44044672,,,,,,,,,,,,
-dokker,44044664,,,,,,,,,,,,
-fs-googledrivefs,44044650,,,,,,,,,,,,
+sartor,44044988,0.3.1,"Privacy-first resume tailoring: your evidence in, a tailored resume out — every claim traceable, nothing invented. Bring your own model (OpenAI-compatible, Ollama, Anthropic).",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Text Processing,2026-11-23T07:57:17+00:00,2026-12-09T13:52:41+00:00,https://github.com/michael-borck/sartor,v0.3.1,0,,,MIT,"ats, career, cli, cv, llm, privacy, resume, tailoring"
+nobox-chat-sdk,44044980,,,,2026-11-23T07:57:09+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+byom,44044965,,,,2026-11-23T07:56:20+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+ringglabs,44044942,,,,2026-11-23T07:55:45+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+unitree-webrtc-rs,44044933,,,,2026-11-23T07:55:22+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+marionette-driver,44044929,,,,2026-11-23T07:55:18+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+zope-deprecation,44044893,,,,2026-11-23T07:53:36+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+mkdown,44044845,,,,2026-11-23T07:51:08+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+fs-onedrivefs,44044823,,,,2026-11-23T07:50:24+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+simulo,44044811,0.39.0,"Python SDK and CLI for cloud-native robotics simulation, reinforcement learning, and robot policy training on managed GPUs.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: Science/Research; License :: OSI Approved :: BSD License; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Scientific/Engineering :: Visualization; Topic :: Software Development :: Libraries :: Application Frameworks; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Distributed Computing; Typing :: Typed,2026-11-23T07:49:55+00:00,2026-12-09T13:52:41+00:00,https://github.com/simulo-org/simulo-samples,,,,python; reinforcement-learning; robotics; samples; simulation,MIT,"simulo, robotics, robotics simulation, robot training, robot learning, reinforcement learning, cloud robotics, cloud simulation, GPU simulation, policy training, physical AI, embodied AI, OpenUSD, USD, URDF, ONNX, MCAP, Python SDK"
+dtoolcore,44044805,,,,2026-11-23T07:49:36+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+alarmkpi,44044788,0.1.0,ISA-18.2 / EEMUA 191 alarm performance KPIs and a one-file HTML report from alarm journal exports,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Manufacturing; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering; Topic :: Scientific/Engineering :: Information Analysis; Topic :: Utilities; Typing :: Typed,2026-11-23T07:48:54+00:00,2026-12-09T13:52:41+00:00,https://github.com/DanShinde/alarmkpi,v0.1.0,0,,alarm-management; eemua-191; hmi; industrial-automation; isa-18-2; process-safety; python; scada,MIT,"alarm-flood, alarm-management, automation, chattering-alarms, dcs, eemua-191, hmi, ignition, industrial, isa-18.2, kpi, operator, process-safety, scada"
+immunopipe,44044771,,,,2026-11-23T07:48:12+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+zope-keyreference,44044766,,,,2026-11-23T07:48:10+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+rulestamp-uscore-profile-gap-lint,44044694,1.0.6,"Finds the FHIR R4 resources still pinned to US Core 3.1.1 or 5.0.1, and the USCDI v3 Patient elements they never carried. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-11-23T07:46:17+00:00,2026-12-09T13:52:41+00:00,,,,,,,"fhir, us core, uscdi, hl7, interoperability, onc certification, healthcare"
+rulestamp-toriteki-hacchusho-lint-jp,44044686,1.0.2,発注書・支払条件を2026年1月施行の取適法で1行ずつ検査 (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-11-23T07:45:56+00:00,2026-12-09T13:52:41+00:00,,,,,,,"取適法, 下請法, 発注書, 支払条件, 手形, 中小受託取引適正化法, 契約書, lint"
+groupdocs-signature-cloud,44044681,,,,2026-11-23T07:45:38+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+rulestamp-testimonial-lint-ftc-465,44044672,1.0.2,"Fake, placeholder and AI-drafted testimonials in landing-page code, checked against 16 CFR Part 465 (up to $53,088 per violation) (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-11-23T07:45:27+00:00,2026-12-09T13:52:41+00:00,,,,,,,"testimonial, fake reviews, ftc, 16 cfr 465, landing page, compliance, reviews, lint"
+dokker,44044664,,,,2026-11-23T07:45:24+00:00,2026-12-09T13:52:41+00:00,,,,,,,
+fs-googledrivefs,44044650,,,,2026-11-23T07:45:06+00:00,2026-12-09T13:52:41+00:00,,,,,,,
 rulestamp-tdm-reservation-lint,44044649,1.0.8,"Finds the robots.txt lines that reserve nothing — retired crawler tokens, shadowed groups, rules above the first User-agent. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-11-23T07:45:06+00:00,2026-12-09T13:37:53+00:00,,,,,,,"robots.txt, GPTBot, ClaudeBot, TDM reservation, AI crawler, opt-out, copyright, AI Act"
 pyxantech,44044637,,,,2026-11-23T07:44:52+00:00,2026-12-09T13:37:53+00:00,,,,,,,
 cnn-classifier-toolkit,44044634,0.1.1,"A config-driven, reproducible PyTorch toolkit for CNN image classification.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-11-23T07:44:49+00:00,2026-12-09T13:37:53+00:00,https://github.com/pengzhao-ai/cnn-classifier,v0.1.1,0,,,Apache-2.0,"classification, cnn, deep-learning, experiment-tracking, image-classification, pytorch, reproducible-research, toolkit"
