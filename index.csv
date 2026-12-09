@@ -132376,16 +132376,16 @@ agentperf,42267374,0.4.1,Measure how well a computer serves AI coding agents - a
 langchain-proxmint,42267354,,,,2026-10-15T09:54:16+00:00,2026-12-09T05:07:53+00:00,,,,,,,
 cbtone,42267303,0.1.4,"Hawkish/dovish tone signals from public central-bank communication, with contamination-aware evaluation and event-study tools.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Financial and Insurance Industry; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Office/Business :: Financial; Topic :: Scientific/Engineering :: Information Analysis; Topic :: Text Processing :: Linguistic; Typing :: Typed,2026-10-15T09:52:29+00:00,2026-12-09T05:07:53+00:00,https://github.com/thanatchon36/cbtone,v0.1.4,0,,,Apache-2.0,"central-banks, event-study, finance, hawkish-dovish, llm, monetary-policy, nlp, text-analysis"
 pluggy,42267252,,,,2026-10-15T09:50:58+00:00,2026-12-09T05:07:53+00:00,,,,,,,
-rulestamp-license-flip-audit,42267154,,,,,,,,,,,,
-rulestamp-lectura-facil-lint-es,42267147,,,,,,,,,,,,
-rulestamp-kokuho-dasshutsu-kigen-lint-jp,42267134,,,,,,,,,,,,
-rulestamp-ingress-nginx-retirement-lint,42267123,,,,,,,,,,,,
-eigenmind,42267098,,,,,,,,,,,,
-tosend,42267093,,,,,,,,,,,,
-figenai-email,42267087,,,,,,,,,,,,
-figen-fcli,42267076,,,,,,,,,,,,
-figen-deploy,42267068,,,,,,,,,,,,
-figen-encyclopedia-atlas,42267055,,,,,,,,,,,,
+rulestamp-license-flip-audit,42267154,0.1.8,"Finds the dependencies whose licence changed under you - Terraform 1.6+ BUSL, Redis 7.4+ SSPL, Bitnami's August 2025 move, Elastic 7.11 - and names the exact version where each flip happened. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-15T09:45:58+00:00,2026-12-09T05:22:46+00:00,,,,,,,"license, compliance, dependencies, sbom, audit"
+rulestamp-lectura-facil-lint-es,42267147,1.0.3,"12 reglas de lectura fácil para guías y formularios de trámite (RD 707/2026, UNE 153101) (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-15T09:45:42+00:00,2026-12-09T05:22:46+00:00,,,,,,,"accesibilidad cognitiva, lectura facil, lenguaje claro, RD 707/2026, UNE 153101, accesibilidad, spanish, linter"
+rulestamp-kokuho-dasshutsu-kigen-lint-jp,42267134,1.0.2,国保 脱退14日・健保 資格取得届5日・任意継続20日・雇用保険 翌月10日を、入退社チェックリストの行ごとに条文と照合する 13 rules (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-15T09:45:24+00:00,2026-12-09T05:22:46+00:00,,,,,,,"国民健康保険, 国保 脱退, 入退社 手続き, 任意継続, 社会保険 届出 期限, 雇用保険, HR, onboarding"
+rulestamp-ingress-nginx-retirement-lint,42267123,1.0.7,Names the Gateway API field that replaces each retired ingress-nginx annotation — or tells you there isn't one (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-15T09:45:06+00:00,2026-12-09T05:22:46+00:00,,,,,,,"ingress-nginx, gateway-api, kubernetes, aks, ingress, migration, yaml, retirement"
+eigenmind,42267098,,,,2026-10-15T09:44:15+00:00,2026-12-09T05:22:46+00:00,,,,,,,
+tosend,42267093,,,,2026-10-15T09:43:57+00:00,2026-12-09T05:22:46+00:00,,,,,,,
+figenai-email,42267087,,,,2026-10-15T09:43:53+00:00,2026-12-09T05:22:46+00:00,,,,,,,
+figen-fcli,42267076,,,,2026-10-15T09:43:47+00:00,2026-12-09T05:22:46+00:00,,,,,,,
+figen-deploy,42267068,,,,2026-10-15T09:43:41+00:00,2026-12-09T05:22:46+00:00,,,,,,,
+figen-encyclopedia-atlas,42267055,,,,2026-10-15T09:43:33+00:00,2026-12-09T05:22:46+00:00,,,,,,,
 journald-send,42267028,,,,,,,,,,,,
 emodul,42267014,,,,,,,,,,,,
 firefly-meadow,42266886,,,,,,,,,,,,
