@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-lakeapi2sql,44827784,,,,,,,,,,,,
-cc-profiles,44827782,,,,,,,,,,,,
-hinting-diff,44827778,,,,,,,,,,,,
-data-ops-cli,44827773,,,,2026-11-06T13:21:43+00:00,,,,,,,,
-agentic-router-gateway,44827772,,,,,,,,,,,,
-dataops-sdk,44827763,,,,2026-11-06T13:21:38+00:00,,,,,,,,
-oss-intake,44827758,,,,,,,,,,,,
-regbh-bench,44827755,,,,,,,,,,,,
-forgexa-cli,44827750,1.111.1,Forgexa CLI — command-line client and AI agent runtime for the Forgexa platform,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Quality Assurance,2026-11-26T01:53:13+00:00,,https://github.com/forgexa/forgexa,,,,,,"forgexa, ai, software-factory, cli, devops, agent"
-town-engine,44827749,,,,,,,,,,,,
+lakeapi2sql,44827784,,,,2026-12-09T10:27:13+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+cc-profiles,44827782,,,,2026-12-09T10:02:11+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+hinting-diff,44827778,0.4.0,Compare the TrueType hinting of two versions of a font in a browser,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Text Processing :: Fonts; Typing :: Typed,2026-12-09T10:02:09+00:00,2026-12-09T10:37:42+00:00,https://github.com/klim-type-foundry/hinting-diff,v0.4.0,0,,font-quality; fonts; fonttools; github-workflows; hinting; truetype; typography,Apache-2.0,"fonts, truetype, hinting, diff"
+data-ops-cli,44827773,,,,2026-12-09T10:02:08+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+agentic-router-gateway,44827772,,,,2026-12-09T10:02:07+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+dataops-sdk,44827763,,,,2026-12-09T10:02:03+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+oss-intake,44827758,0.24.0,"Assess third-party open source before adoption and on a schedule: vulnerabilities and malicious packages (Trivy, Grype, OSV), triage, new releases, release lag, project health and VEX.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-12-09T10:01:56+00:00,2026-12-09T10:37:42+00:00,https://github.com/ntavakol/OSS-Intake,v0.24.0,0,,cisa-kev; maven; npm; open-source-security; osv; pypi; sbom; security-tools; supply-chain-security; vulnerability-scanner,Apache-2.0,"security, sbom, vulnerability, trivy, grype, osv, supply-chain, vex, openvex, cyclonedx, malicious-packages, sca"
+regbh-bench,44827755,,,,2026-12-09T10:01:54+00:00,2026-12-09T10:37:42+00:00,,,,,,,
+forgexa-cli,44827750,1.123.1,Forgexa CLI — command-line client and AI agent runtime for the Forgexa platform,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Quality Assurance,2026-12-09T10:35:30+00:00,2026-12-09T10:37:42+00:00,https://github.com/forgexa/forgexa,,,,,,"forgexa, ai, software-factory, cli, devops, agent"
+town-engine,44827749,,,,2026-12-09T10:01:48+00:00,2026-12-09T10:37:42+00:00,,,,,,,
 kurultai,44827746,,,,,,,,,,,,
 sherpa-onnx-core,44827743,,,,2026-11-22T13:08:00+00:00,,,,,,,,
 imbik-rectifier,44827742,,,,,,,,,,,,
