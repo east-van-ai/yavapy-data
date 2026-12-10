@@ -136683,16 +136683,16 @@ django-compat-patcher,42217770,,,,2026-10-14T08:51:27+00:00,2026-12-10T18:07:54+
 erp-call-qc-mcp,42217724,,,,2026-10-14T08:49:26+00:00,2026-12-10T18:07:54+00:00,,,,,,,
 dftest,42217719,,,,2026-10-14T08:49:24+00:00,2026-12-10T18:07:54+00:00,,,,,,,
 refactor-cli,42217683,,,,2026-10-14T08:48:55+00:00,2026-12-10T18:07:54+00:00,,,,,,,
-fastogb,42217664,,,,,,,,,,,,
-tasnif,42217659,,,,,,,,,,,,
-pq-befu,42217647,,,,,,,,,,,,
-rulestamp-i18n-fr-ca-bill96-lint,42217607,,,,,,,,,,,,
-django-duplicator,42217599,,,,,,,,,,,,
-rulestamp-gpsr-listing-lint,42217591,,,,,,,,,,,,
-dhi-orbit,42217590,,,,,,,,,,,,
-rulestamp-docker-hub-pull-limit-lint,42217577,,,,,,,,,,,,
-rulestamp-pld-liability-window-lint,42217570,,,,,,,,,,,,
-cn-shop-mcp,42217339,,,,,,,,,,,,
+fastogb,42217664,,,,2026-10-14T08:48:30+00:00,2026-12-10T18:22:46+00:00,,,,,,,
+tasnif,42217659,,,,2026-10-14T08:48:12+00:00,2026-12-10T18:22:46+00:00,,,,,,,
+pq-befu,42217647,,,,2026-10-14T08:47:41+00:00,2026-12-10T18:22:46+00:00,,,,,,,
+rulestamp-i18n-fr-ca-bill96-lint,42217607,1.0.4,Finds the France-French and left-over English lines in your fr-CA locale file before an OQLF complaint does. (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-14T08:45:57+00:00,2026-12-10T18:22:46+00:00,,,,,,,"i18n, localization, fr-CA, quebec, bill-96, oqlf, french, linter"
+django-duplicator,42217599,,,,2026-10-14T08:45:43+00:00,2026-12-10T18:22:46+00:00,,,,,,,
+rulestamp-gpsr-listing-lint,42217591,1.0.8,Audits a product feed row by row against Article 19 of the EU General Product Safety Regulation (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-14T08:45:40+00:00,2026-12-10T18:22:46+00:00,,,,,,,"gpsr, product feed, ecommerce, compliance, csv, eu, marketplace"
+dhi-orbit,42217590,,,,2026-10-14T08:45:38+00:00,2026-12-10T18:22:46+00:00,,,,,,,
+rulestamp-docker-hub-pull-limit-lint,42217577,1.0.2,"Finds every anonymous Docker Hub pull in GitHub Actions, compose, GitLab CI, Kubernetes and Dockerfiles, including the service containers your login step never covers. Docker Hub limit: 100 pulls per  (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-14T08:45:32+00:00,2026-12-10T18:22:46+00:00,,,,,,,"docker, docker hub, rate limit, toomanyrequests, github actions, docker-compose, ci, kubernetes"
+rulestamp-pld-liability-window-lint,42217570,1.0.7,"12 rules read your CHANGELOG.md the way Directive (EU) 2024/2853 will read it from 2026-12-09: undated releases lose the start of the 10-year window in Art. 17(2), and the AS-IS clause is void under A (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-14T08:45:15+00:00,2026-12-10T18:22:46+00:00,,,,,,,"changelog, product liability, eu compliance, release notes, cve, cra, linter"
+cn-shop-mcp,42217339,0.1.0,Compliant product search & price comparison MCP server for Taobao/JD/PDD,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP,2026-10-14T08:41:28+00:00,2026-12-10T18:22:46+00:00,,,,,,,"cps, jd, mcp, pinduoduo, price-comparison, shopping, taobao"
 argparse-manpage,42217297,,,,,,,,,,,,
 safety-law-mapper,42217273,,,,,,,,,,,,
 xyberos-crud,42217267,,,,,,,,,,,,
