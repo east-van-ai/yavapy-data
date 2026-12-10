@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-polyester-sdk,44892106,,,,2026-11-11T02:52:01+00:00,,,,,,,,
-arcane-mage,44892103,,,,2026-11-19T16:05:34+00:00,,,,,,,,
-energysystemmodels,44892100,,,,2026-12-10T08:03:34+00:00,,,,,,,,
-nl2cad-gaeb,44892097,,,,,,,,,,,,
-qontract-reconcile,44892094,,,,,,,,,,,,
-ovos-control-panel,44892091,,,,2026-11-22T20:08:46+00:00,,,,,,,,
-testbench-defect-service,44892088,0.3.1,A REST API service for the imbus testbench to manage defects.,Environment :: Console; Environment :: Web Environment; Framework :: AsyncIO; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-11-11T09:04:50+00:00,,https://github.com/imbus/testbench-defect-service,v0.3.1,0,,,Apache-2.0,"testbench, defect, testing, rest-api, jira, defect-management, test-automation"
-layer,44892085,1.0.150,Command-line interface for Layer — AI asset generation for game studios.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Topic :: Multimedia :: Graphics; Topic :: Software Development :: Build Tools,2026-12-09T22:07:42+00:00,,,,,,,,"layer, ai, generative, game-development, cli"
-ogquery,44892084,,,,,,,,,,,,
-agentic-sandboxes,44892079,,,,,,,,,,,,
+polyester-sdk,44892106,,,,2026-11-27T05:05:24+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+arcane-mage,44892103,,,,2026-12-10T13:07:18+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+energysystemmodels,44892100,,,,2026-12-10T13:07:16+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+nl2cad-gaeb,44892097,,,,2026-12-10T13:07:12+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+qontract-reconcile,44892094,,,,2024-12-10T07:50:47+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+ovos-control-panel,44892091,,,,2026-12-10T13:06:59+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+testbench-defect-service,44892088,0.3.3,A REST API service for the imbus testbench to manage defects.,Environment :: Console; Environment :: Web Environment; Framework :: AsyncIO; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-12-10T13:06:42+00:00,2026-12-10T13:37:37+00:00,https://github.com/imbus/testbench-defect-service,v0.3.3,0,,,Apache-2.0,"testbench, defect, testing, rest-api, jira, defect-management, test-automation"
+layer,44892085,1.0.154,Command-line interface for Layer — AI asset generation for game studios.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Topic :: Multimedia :: Graphics; Topic :: Software Development :: Build Tools,2026-12-10T13:06:40+00:00,2026-12-10T13:37:37+00:00,,,,,,,"layer, ai, generative, game-development, cli"
+ogquery,44892084,,,,2026-12-10T13:23:11+00:00,2026-12-10T13:37:37+00:00,,,,,,,
+agentic-sandboxes,44892079,0.1.0b3,Keep your coding agent contained: an isolated Docker sandbox for any folder.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security; Topic :: Software Development,2026-12-10T13:20:57+00:00,2026-12-10T13:37:37+00:00,https://github.com/from-developers-for-developers/agentic-sandboxes,v0.1.0b3,26,.claude/skills/ww/SKILL.md,,GPL-3.0,"agents, claude-code, coding-agents, docker, isolation, privacy, sandbox"
 mesh2cad,44892076,,,,2026-11-14T12:57:14+00:00,,,,,,,,
 b2e,44892073,,,,,,,,,,,,
 cmpnd,44892071,,,,2026-11-29T05:43:19+00:00,,,,,,,,
