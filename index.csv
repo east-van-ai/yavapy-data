@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-stalwart-agents,44918327,,,,2026-12-04T19:59:24+00:00,,,,,,,,
-fast-stringcase,44918326,,,,,,,,,,,,
-compact-interval-set,44918324,,,,,,,,,,,,
-jinjo,44918316,,,,,,,,,,,,
-oldap-tools,44918295,,,,2026-12-02T16:18:12+00:00,,,,,,,,
-harness-lock,44918282,,,,2026-11-19T23:56:35+00:00,,,,,,,,
-gitbills,44918269,,,,,,,,,,,,
-cybrid-api-bank-python,44918263,,,,2026-12-03T18:08:31+00:00,,,,,,,,
-bitranox-skills,44918260,12.7.0,"The bitranox Claude Code skill collection and its hooks, installable without the plugin marketplace.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development,2026-12-10T21:31:41+00:00,,https://github.com/bitranox/bitranox-skills,v12.7.0,100,plugins/bitranox/skills/devops-bmk/SKILL.md,agent-memory; agent-skills; agentic-ai; ai-agents; anthropic; claude; claude-code; claude-code-hooks; claude-code-plugin; claude-code-skills; developer-tools; llm; long-term-memory; plugin-marketplace; prompt-engineering; pypi; python; self-improving; self-learning,NOASSERTION,"agent-skills, ai-agents, anthropic, claude, claude-code"
-hlock,44918259,,,,2026-11-19T23:56:06+00:00,,,,,,,,
+stalwart-agents,44918327,,,,2026-12-10T23:15:28+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+fast-stringcase,44918326,,,,2026-12-10T23:15:23+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+compact-interval-set,44918324,,,,2026-12-10T23:15:17+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+jinjo,44918316,,,,2026-12-10T23:15:14+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+oldap-tools,44918295,,,,2026-12-10T23:15:00+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+harness-lock,44918282,,,,2026-12-10T23:14:52+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+gitbills,44918269,0.18.0,"Offline PR security X-Ray (14 rules), anti-slop and AGENTS.md policy preflight, queue triage and contributor standing for GitHub pull requests, as a CLI and an MCP server. Standard library only.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Version Control :: Git,2026-12-10T23:14:43+00:00,2026-12-10T23:37:36+00:00,https://github.com/fitzss/gitbills,v0.18.0,2,SKILL.md,agents-md; ai-agents; anti-tautology; claude-code; code-review; codex; cursor; developer-tools; github-action; github-actions; github-cli; mcp; mcp-server; open-source; pull-requests; security; static-analysis; testing,MIT,"github, pull-requests, security, code-review, agents-md, ai-agents, preflight, triage, mcp, mcp-server"
+cybrid-api-bank-python,44918263,,,,2026-12-10T23:14:35+00:00,2026-12-10T23:37:36+00:00,,,,,,,
+bitranox-skills,44918260,12.7.1,"The bitranox Claude Code skill collection and its hooks, installable without the plugin marketplace.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development,2026-12-10T23:14:31+00:00,2026-12-10T23:37:36+00:00,https://github.com/bitranox/bitranox-skills,v12.7.1,100,plugins/bitranox/skills/devops-bmk/SKILL.md,agent-memory; agent-skills; agentic-ai; ai-agents; anthropic; claude; claude-code; claude-code-hooks; claude-code-plugin; claude-code-skills; developer-tools; llm; long-term-memory; plugin-marketplace; prompt-engineering; pypi; python; self-improving; self-learning,NOASSERTION,"agent-skills, ai-agents, anthropic, claude, claude-code"
+hlock,44918259,,,,2026-12-10T23:14:31+00:00,2026-12-10T23:37:36+00:00,,,,,,,
 exostriker,44918254,,,,,,,,,,,,
 edgalaxydata-loader,44918249,,,,,,,,,,,,
 cybrid-api-organization-python,44918246,,,,2026-12-10T23:14:10+00:00,,,,,,,,
