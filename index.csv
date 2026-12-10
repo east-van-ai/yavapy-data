@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-kicad-mcp-pro,44897104,,,,2026-11-25T15:17:39+00:00,,,,,,,,
-ani-tupi,44897101,,,,,,,,,,,,
-openfisca-country-template,44897100,,,,2026-11-09T14:13:53+00:00,,,,,,,,
-agentsquid,44897095,0.1.6,"Locally running chat agent with access to Claude Code, Codex, and bash",Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Build Tools,2026-11-08T11:14:38+00:00,,https://github.com/agent-squid/squid,v0.1.6,0,,,MIT,
-vulnscout,44897092,,,,,,,,,,,,
-doxtr-secops,44897089,,,,,,,,,,,,
-ab-analysis-kit,44897086,,,,,,,,,,,,
-margin-of-safety-mcp,44897083,,,,,,,,,,,,
-docling-jobkit,44897080,,,,2026-11-23T10:35:32+00:00,,,,,,,,
-django-squash-ng,44897077,,,,,,,,,,,,
+kicad-mcp-pro,44897104,,,,2026-12-10T15:12:57+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+ani-tupi,44897101,2.22.3,Assista anime e leia mangá direto do terminal sem anúncios,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: GNU General Public License v3 (GPLv3); Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Multimedia :: Video,2026-12-10T15:28:28+00:00,2026-12-10T15:37:38+00:00,https://github.com/levyvix/ani-tupi,v2.22.3,2,.agents/skills/ani-tupi-plugin/SKILL.md,anime; cli; manga; portuguese; streaming,MPL-2.0,"anime, cli, manga, streaming, terminal"
+openfisca-country-template,44897100,,,,2026-12-10T15:12:29+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+agentsquid,44897095,0.1.6,"Locally running chat agent with access to Claude Code, Codex, and bash",Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Build Tools,2026-11-08T11:14:38+00:00,2026-12-10T15:37:38+00:00,https://github.com/agent-squid/squid,v0.1.6,0,,,MIT,
+vulnscout,44897092,0.9.0,"Turns a dependency vulnerability scan into a ranked, source-cited action list.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Security,2026-12-10T15:27:22+00:00,2026-12-10T15:37:38+00:00,https://github.com/doanxem99/vulnscout,,,,,,"security, vulnerability, osv, sbom, supply-chain, cisa-kev"
+doxtr-secops,44897089,,,,2026-12-10T15:12:06+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+ab-analysis-kit,44897086,,,,2026-12-10T15:11:55+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+margin-of-safety-mcp,44897083,,,,2026-12-10T15:11:50+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+docling-jobkit,44897080,,,,2026-12-10T15:11:42+00:00,2026-12-10T15:37:38+00:00,,,,,,,
+django-squash-ng,44897077,0.0.16,A migration squasher that doesn't care how Humpty Dumpty was put together.,Development Status :: 5 - Production/Stable; Environment :: Console; Framework :: Django; Framework :: Django :: 5.2; Framework :: Django :: 6.0; Framework :: Django :: 6.1; Intended Audience :: Developers; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: Implementation :: CPython; Programming Language :: Python :: Implementation :: PyPy; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-12-10T15:11:37+00:00,2026-12-10T15:37:38+00:00,https://github.com/metalcamp/django-squash,v0.0.16,0,,,MIT,"django, migration, squashing, squash"
 londonaicentre-mesa-runner,44897076,,,,,,,,,,,,
 python-to-kubernetes-framework,44897069,,,,,,,,,,,,
 bash32-lint,44897066,,,,,,,,,,,,
