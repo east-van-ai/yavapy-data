@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-chloedb-server,44919256,0.3.16,"ChloeDB's server, prebuilt: a search database (full text, vectors, graphs, SQL) over HTTP and gRPC, with a command center in the browser",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Rust; Topic :: Database :: Database Engines/Servers,2026-12-10T06:14:00+00:00,,https://github.com/chloetech-ai/chloedb,,,,,,"search, database, full-text, vector, bm25, sql, server"
-surtgis,44919254,,,,2026-11-07T01:31:23+00:00,,,,,,,,
-nds-mapviewer,44919245,2026.5.0,"CLI to run the NDS MapViewer Docker container for visualizing map data (NDS.Live, GeoJSON, and more)",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: GIS,2026-11-12T05:53:20+00:00,,,,,,,,"nds, ndslive, mapviewer, docker, maps"
-denas-cli,44919242,,,,,,,,,,,,
-maf-compaction,44919241,,,,,,,,,,,,
-vdjmatch,44919236,,,,,,,,,,,,
-omnimancer-cli,44919235,,,,2026-10-20T17:06:44+00:00,,,,,,,,
-uc30,44919232,,,,,,,,,,,,
-whispermlx,44919225,,,,,,,,,,,,
-pythontk,44919224,,,,,,,,,,,,
+chloedb-server,44919256,0.3.17,"ChloeDB's server, prebuilt: a search database (full text, vectors, graphs, SQL) over HTTP and gRPC, with a command center in the browser",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Rust; Topic :: Database :: Database Engines/Servers,2026-12-10T23:45:32+00:00,2026-12-11T00:37:38+00:00,https://github.com/chloetech-ai/chloedb,,,,,,"search, database, full-text, vector, bm25, sql, server"
+surtgis,44919254,,,,2026-12-10T23:45:18+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+nds-mapviewer,44919245,2026.5.0,"CLI to run the NDS MapViewer Docker container for visualizing map data (NDS.Live, GeoJSON, and more)",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: Other/Proprietary License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: GIS,2026-11-12T05:53:20+00:00,2026-12-11T00:37:38+00:00,,,,,,,"nds, ndslive, mapviewer, docker, maps"
+denas-cli,44919242,0.0.1,"CLI for DENAS, a double-entry accounting system backed by DynamoDB",Development Status :: 2 - Pre-Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-12-10T23:45:04+00:00,2026-12-11T00:37:38+00:00,https://github.com/danieljnchen/denas-cli,v0.0.1,0,,,MIT,"accounting, double-entry, ledger, cli, aws, lambda"
+maf-compaction,44919241,,,,2026-12-10T23:45:03+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+vdjmatch,44919236,,,,2026-12-10T23:45:00+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+omnimancer-cli,44919235,,,,2026-12-10T23:45:00+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+uc30,44919232,,,,2026-12-11T00:23:34+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+whispermlx,44919225,,,,2026-12-10T23:44:36+00:00,2026-12-11T00:37:38+00:00,,,,,,,
+pythontk,44919224,,,,2026-12-10T23:44:36+00:00,2026-12-11T00:37:38+00:00,,,,,,,
 grayling,44919220,,,,,,,,,,,,
 ragtriage,44919218,,,,,,,,,,,,
 dftracer-utils,44919214,,,,2026-10-10T22:05:39+00:00,,,,,,,,
