@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-mecheyeapi,44924640,,,,,,,,,,,,
-openjiuwen-security,44924639,,,,2026-12-02T06:22:32+00:00,,,,,,,,
-tysirai,44924637,,,,2026-12-07T09:06:59+00:00,,,,,,,,
-python-fasthtml,44924634,,,,2026-11-09T04:44:03+00:00,,,,,,,,
-treelite,44924631,,,,2026-10-27T18:38:35+00:00,,,,,,,,
-dumpsterpanda,44924626,,,,,,,,,,,,
-halyard,44924621,,,,,,,,,,,,
-bibliome-mcp,44924620,,,,,,,,,,,,
-html-to-markdown,44924615,,,,,,,,,,,,
-gramps-web-toolkit,44924609,1.7.0,Command-line tools for running AI research agents against a Gramps Web family tree without letting them write guesses into it,Environment :: Console; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Sociology :: Genealogy,2026-12-10T01:01:28+00:00,,https://github.com/GeiserX/gramps-web-toolkit,v1.7.0,2,.agents/skills/beads/SKILL.md,ai-agents; ancestry; archives; boe; civil-registry; digital-humanities; family-history; family-tree; familysearch; genealogy; gramps; gramps-web; handwriting-recognition; htr; http-cache; iiif; multi-agent; ocr; parish-registers; spain,GPL-3.0,"ai-agents, family-tree, genealogy, gramps, gramps-web"
+mecheyeapi,44924640,,,,2026-12-11T02:54:44+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+openjiuwen-security,44924639,,,,2026-12-02T06:22:32+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+tysirai,44924637,,,,2026-12-11T02:47:26+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+python-fasthtml,44924634,,,,2026-12-11T02:46:29+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+treelite,44924631,,,,2026-12-11T02:46:25+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+dumpsterpanda,44924626,,,,2026-12-11T02:46:19+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+halyard,44924621,0.2.14,"Your AI work leaves a trail. Halyard makes that trail legible, auditable, and client-safe.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Office/Business :: Financial :: Accounting,2026-12-11T02:46:16+00:00,2026-12-11T03:37:38+00:00,https://github.com/Kormiloio/Halyard,v0.2.14,2,.agents/skills/halyard-spec/SKILL.md,,MIT,"agent, ai-observability, ai-spend, ai-work-intelligence, claude, copilot, cursor, gemini, invoicing, plaintext"
+bibliome-mcp,44924620,,,,2026-12-11T02:46:16+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+html-to-markdown,44924615,,,,2026-12-11T02:45:54+00:00,2026-12-11T03:37:38+00:00,,,,,,,
+gramps-web-toolkit,44924609,1.7.1,Command-line tools for running AI research agents against a Gramps Web family tree without letting them write guesses into it,Environment :: Console; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Sociology :: Genealogy,2026-12-11T02:45:25+00:00,2026-12-11T03:37:38+00:00,https://github.com/GeiserX/gramps-web-toolkit,v1.7.1,2,.agents/skills/beads/SKILL.md,ai-agents; ancestry; archives; boe; civil-registry; digital-humanities; family-history; family-tree; familysearch; genealogy; gramps; gramps-web; handwriting-recognition; htr; http-cache; iiif; multi-agent; ocr; parish-registers; spain,GPL-3.0,"ai-agents, family-tree, genealogy, gramps, gramps-web"
 papyrus-newsroom,44924604,,,,2026-12-06T10:57:27+00:00,,,,,,,,
 signet-lang,44924603,,,,,,,,,,,,
 shapers-mcp,44924598,,,,,,,,,,,,
