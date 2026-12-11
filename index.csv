@@ -606,7 +606,7 @@ isitbroken,44962076,,,,,,,,,,,,
 ovos-skill-geometry-practice,44962073,,,,,,,,,,,,
 hue-entertainment,44962067,0.6.0,Async Python client for the Philips Hue Entertainment streaming API (DTLS-PSK + HueStream).,Environment :: Console; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-11-11T17:51:09+00:00,,https://github.com/music-assistant/hue-entertainment,0.6.0,0,,,Apache-2.0,
 ioc-scope-ontology,44962059,,,,2026-11-05T17:51:47+00:00,,,,,,,,
-runpane,44962056,2.4.281,Thin PyPI installer and remote setup CLI for Pane,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Software Development,2026-12-10T13:55:08+00:00,,https://github.com/greenfield-inc/Pane,v2.4.281,41,claude-plugin/skills/pane/SKILL.md,agent-manager; agentic-ai; agents; ai; aider; claude-code; cli; codex; coding-agents; cursor-ai; desktop; developer; electron; git; opencode; orchestration; parallel-agents; terminal; windows; worktree-manager,NOASSERTION,"pane, installer, remote, daemon, cli"
+runpane,44962056,2.4.282,Thin PyPI installer and remote setup CLI for Pane,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Software Development,2026-12-11T21:04:09+00:00,2026-12-11T22:52:39+00:00,https://github.com/greenfield-inc/Pane,v2.4.282,41,claude-plugin/skills/pane/SKILL.md,agent-manager; agentic-ai; agents; ai; aider; claude-code; cli; codex; coding-agents; cursor-ai; desktop; developer; electron; git; opencode; orchestration; parallel-agents; terminal; windows; worktree-manager,NOASSERTION,"pane, installer, remote, daemon, cli"
 ovos-skill-geography-practice,44962050,,,,,,,,,,,,
 rb2-slack,44962045,,,,,,,,,,,,
 ovos-skill-adventure,44962041,,,,,,,,,,,,
@@ -622,7 +622,7 @@ bsk-rl,44962009,,,,2026-11-09T20:05:24+00:00,,,,,,,,
 a2o-cortex,44962006,,,,,,,,,,,,
 semafore,44962001,,,,,,,,,,,,
 manypens,44961998,,,,2026-12-07T16:00:24+00:00,,,,,,,,
-cleome,44961995,0.7.0,"Dynamic unicode-range WOFF2 slicer and @font-face CSS generator for Japanese, Korean, and Chinese web fonts",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Topic :: Internet :: WWW/HTTP; Topic :: Text Processing :: Fonts; Typing :: Typed,2026-11-22T01:20:02+00:00,,https://github.com/myakura/cleome,v0.7.0,1,skills/cleome/SKILL.md,,MIT,"cjk, font-face, opentype, subsetting, unicode-range, variable-fonts, webfont, woff2"
+cleome,44961995,0.7.1,"Dynamic unicode-range WOFF2 slicer and @font-face CSS generator for Japanese, Korean, and Chinese web fonts",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.15; Topic :: Internet :: WWW/HTTP; Topic :: Text Processing :: Fonts; Typing :: Typed,2026-12-11T21:00:53+00:00,2026-12-11T22:52:39+00:00,https://github.com/myakura/cleome,v0.7.1,1,skills/cleome/SKILL.md,,MIT,"cjk, font-face, opentype, subsetting, unicode-range, variable-fonts, webfont, woff2"
 puppetcam,44961986,,,,2026-11-24T20:28:10+00:00,,,,,,,,
 supermimic-pytorch,44961983,,,,,,,,,,,,
 amicoscript,44961980,,,,,,,,,,,,
