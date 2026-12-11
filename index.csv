@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-pysvf,44941505,,,,2026-11-25T04:13:28+00:00,,,,,,,,
-ai-search-journey-lab,44941503,,,,,,,,,,,,
-beaconmc,44941500,,,,,,,,,,,,
-erispulse-onebot12adapter,44941494,,,,2026-11-09T16:45:43+00:00,,,,,,,,
-otari-cli,44941489,,,,,,,,,,,,
-lkthink-agent,44941488,,,,,,,,,,,,
-targa-wording,44941485,,,,,,,,,,,,
-ai-structural-memory,44941482,0.1.7,Memoria estructural determinista para agentes de IA,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Documentation; Topic :: Software Development :: Quality Assurance,2026-12-10T22:43:46+00:00,,,,,,,,"ai, agents, llm, context, ast, code-map, django"
-erispulse-raffle,44941479,,,,,,,,,,,,
-webknossos,44941476,,,,,,,,,,,,
+pysvf,44941505,,,,2026-12-11T12:32:40+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+ai-search-journey-lab,44941503,,,,2026-12-11T12:22:09+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+beaconmc,44941500,0.2.0,"Compiler for Beacon, a small language that builds Minecraft datapacks",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Games/Entertainment; Topic :: Software Development :: Compilers; Typing :: Typed,2026-12-11T12:22:06+00:00,2026-12-11T12:37:38+00:00,https://github.com/Omlettuce/Beacon,v0.2.0,0,,,MIT,"compiler, datapack, language, mcfunction, minecraft"
+erispulse-onebot12adapter,44941494,,,,2026-12-11T12:21:52+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+otari-cli,44941489,,,,2026-12-10T18:47:21+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+lkthink-agent,44941488,,,,2026-12-11T12:21:47+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+targa-wording,44941485,,,,2026-12-11T12:21:41+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+ai-structural-memory,44941482,0.1.9,Memoria estructural determinista para agentes de IA,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Documentation; Topic :: Software Development :: Quality Assurance,2026-12-11T12:21:39+00:00,2026-12-11T12:37:38+00:00,,,,,,,"ai, agents, llm, context, ast, code-map, django"
+erispulse-raffle,44941479,,,,2026-12-11T12:21:19+00:00,2026-12-11T12:37:38+00:00,,,,,,,
+webknossos,44941476,,,,2026-12-11T12:21:14+00:00,2026-12-11T12:37:38+00:00,,,,,,,
 cluster-tools,44941473,,,,,,,,,,,,
 typhonlight,44941470,,,,,,,,,,,,
 veratag-django-cms-extension,44941465,,,,,,,,,,,,
