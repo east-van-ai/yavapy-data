@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-linexcel,44946924,,,,,,,,,,,,
-ocx-rules,44946921,,,,2026-11-20T08:48:31+00:00,,,,,,,,
-dcc-mcp-excel,44946918,,,,2026-10-17T07:28:59+00:00,,,,,,,,
-aprofiles,44946917,,,,,,,,,,,,
-ocx-integrity,44946912,,,,2026-11-20T09:23:47+00:00,,,,,,,,
-showenv,44946909,,,,,,,,,,,,
-nemo-relay,44946906,,,,2026-11-04T16:16:55+00:00,,,,,,,,
-nemo-relay-plugin,44946905,,,,2026-11-04T16:16:54+00:00,,,,,,,,
-nemo-relay-cli-bin,44946903,,,,2026-11-04T16:16:51+00:00,,,,,,,,
-codex-stats,44946900,1.23.4,"Local-first usage dashboard and leaderboard for AI coding agent sessions: tokens, cost and activity across Codex, OpenCode, Claude Code, Hermes and DeepSeek Harness, read straight from the databases those tools already keep on your machine.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Monitoring; Topic :: Utilities,2026-12-06T06:51:53+00:00,,https://github.com/vivek378521/codex-stats,v1.23.4,0,,,MIT,"ai, analytics, claude, cli, codex, cost, dashboard, developer-tools, hermes, leaderboard, local-first, metrics, observability, opencode, privacy, reporting, sqlite, terminal, tokens, usage"
+linexcel,44946924,,,,2026-12-11T14:53:12+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+ocx-rules,44946921,,,,2026-12-11T14:53:05+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+dcc-mcp-excel,44946918,,,,2026-12-11T14:52:50+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+aprofiles,44946917,,,,2026-12-11T14:52:49+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+ocx-integrity,44946912,,,,2026-12-11T14:52:46+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+showenv,44946909,3.0.3,"Report of a project's environment: OS, Python, pip, installed packages, disk usage and folder structure",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Topic :: Utilities,2026-12-11T14:52:44+00:00,2026-12-11T15:37:39+00:00,https://github.com/brunocampos01/showenv,v3.0.3,0,,cli; environment; library; pip; pypi-package; python; python-library; python3,MIT,"environment, report, pip, virtualenv, tree, cli"
+nemo-relay,44946906,,,,2026-12-03T15:12:33+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+nemo-relay-plugin,44946905,,,,2026-12-03T15:12:32+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+nemo-relay-cli-bin,44946903,,,,2026-12-03T15:12:30+00:00,2026-12-11T15:37:39+00:00,,,,,,,
+codex-stats,44946900,1.26.0,"Local-first usage dashboard and leaderboard for AI coding agent sessions: tokens, cost and activity across Codex, OpenCode, Claude Code, Hermes and DeepSeek Harness, read straight from the databases those tools already keep on your machine.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Monitoring; Topic :: Utilities,2026-12-11T15:20:12+00:00,2026-12-11T15:37:39+00:00,https://github.com/vivek378521/codex-stats,v1.26.0,0,,,MIT,"ai, analytics, claude, cli, codex, cost, dashboard, developer-tools, hermes, leaderboard, local-first, metrics, observability, opencode, privacy, reporting, sqlite, terminal, tokens, usage"
 fused-render,44946899,,,,2026-12-08T17:22:49+00:00,,,,,,,,
 scoped-authz,44946894,,,,,,,,,,,,
 norns-sdk,44946887,,,,2026-11-06T18:49:20+00:00,,,,,,,,
