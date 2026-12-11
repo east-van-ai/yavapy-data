@@ -63289,26 +63289,26 @@ apify-bot-guard,44111001,,,,2026-11-24T14:58:57+00:00,2026-11-24T15:37:39+00:00,
 x-twitter-scraper,44110961,,,,2026-11-04T23:12:05+00:00,,,,,,,,
 avaframe,44110958,,,,,,,,,,,,
 recursionlens,44110947,,,,,,,,,,,,
-hevolus-xrcopilotlab,44110946,,,,2026-11-10T16:46:57+00:00,,,,,,,,
-ansible-rulebook,44110938,,,,,,,,,,,,
-datoso-seed-private,44110935,,,,,,,,,,,,
-datoso-seed-translatedenglish,44110927,,,,,,,,,,,,
-scope-azo,44110898,,,,,,,,,,,,
-scope-sco,44110895,,,,,,,,,,,,
-easy-date-ss,44110882,,,,,,,,,,,,
-tracarbon,44110862,,,,2026-11-03T10:51:11+00:00,,,,,,,,
-datoso-seed-whdload,44110856,,,,,,,,,,,,
-dgo-atlas,44110849,,,,,,,,,,,,
-datoso-seed-lostlevel,44110841,,,,,,,,,,,,
-datoso-seed-eggman,44110840,,,,,,,,,,,,
-datoso-seed-redump,44110833,,,,,,,,,,,,
-datoso-seed-pleasuredome,44110830,,,,,,,,,,,,
-datoso-plugin-internetarchive,44110827,,,,,,,,,,,,
-datoso-seed-fbneo,44110824,,,,,,,,,,,,
-datoso-seed-tdc,44110816,,,,,,,,,,,,
-alfred-python,44110803,,,,,,,,,,,,
-ltisuite-2-0,44110799,,,,,,,,,,,,
-rsloop,44110792,,,,,,,,,,,,
+hevolus-xrcopilotlab,44110946,,,,2026-11-24T14:58:02+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+ansible-rulebook,44110938,,,,2026-09-25T13:54:48+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+datoso-seed-private,44110935,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 3 - Alpha; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:57:53+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_private,,,,,,"emulators, roms"
+datoso-seed-translatedenglish,44110927,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:57:44+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_translatedenglish,v1.3.0,0,,,MIT,"emulators, roms"
+scope-azo,44110898,,,,2026-11-24T14:56:51+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+scope-sco,44110895,,,,2026-11-24T14:56:49+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+easy-date-ss,44110882,,,,,2026-12-11T07:37:51+00:00,,,,,,,
+tracarbon,44110862,,,,2026-11-24T14:55:40+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+datoso-seed-whdload,44110856,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:55:08+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_whdload,v1.3.0,0,,,MIT,"emulators, roms"
+dgo-atlas,44110849,,,,2026-11-24T14:54:54+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+datoso-seed-lostlevel,44110841,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:42+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_lostlevel,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-seed-eggman,44110840,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:41+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_eggman,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-seed-redump,44110833,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:40+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_redump,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-seed-pleasuredome,44110830,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:39+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_pleasuredome,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-plugin-internetarchive,44110827,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:39+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_plugin_internetarchive,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-seed-fbneo,44110824,1.3.0,Python command line tool to download and organize your Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:37+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_fbneo,v1.3.0,0,,,MIT,"emulators, roms"
+datoso-seed-tdc,44110816,1.3.0,Python command line tool to download and organize your TDC Rom Dat files.,Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Emulators,2026-11-24T14:54:34+00:00,2026-12-11T07:37:51+00:00,https://github.com/laromicas/datoso_seed_tdc,v1.3.0,0,,,MIT,"emulators, roms"
+alfred-python,44110803,,,,2026-11-24T14:54:23+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+ltisuite-2-0,44110799,,,,2026-11-24T14:54:21+00:00,2026-12-11T07:37:51+00:00,,,,,,,
+rsloop,44110792,,,,2026-11-24T14:54:12+00:00,2026-12-11T07:37:51+00:00,,,,,,,
 sgelt,44110775,,,,2026-11-24T14:54:01+00:00,2026-12-11T07:22:39+00:00,,,,,,,
 auth-jwks,44110757,,,,2026-11-24T14:53:45+00:00,2026-12-11T07:22:39+00:00,,,,,,,
 outmem,44110744,,,,2026-11-24T14:53:32+00:00,2026-12-11T07:22:39+00:00,,,,,,,
