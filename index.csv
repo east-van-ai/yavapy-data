@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-pqcfit,44987848,,,,2026-12-08T10:49:10+00:00,,,,,,,,
-astern,44987845,,,,2026-12-07T00:03:36+00:00,,,,,,,,
-unsloth,44987844,,,,,,,,,,,,
-vtskit,44987840,,,,2026-11-19T15:04:47+00:00,,,,,,,,
-hotfish,44987837,,,,,,,,,,,,
-django-icv-core,44987836,,,,,,,,,,,,
-canontree,44987835,,,,,,,,,,,,
-an,44987828,,,,2026-11-23T09:16:26+00:00,,,,,,,,
-openbrowser-ai,44987827,,,,2026-12-11T11:21:39+00:00,,,,,,,,
-onevcs-cli,44987818,,,,,,,,,,,,
+pqcfit,44987848,,,,2026-12-12T11:24:40+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+astern,44987845,,,,2026-12-12T11:03:53+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+unsloth,44987844,,,,2026-12-12T11:03:50+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+vtskit,44987840,,,,2026-12-12T11:03:51+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+hotfish,44987837,,,,2026-12-12T11:03:44+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+django-icv-core,44987836,,,,2026-12-12T11:03:43+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+canontree,44987835,0.1.0,"Turn scoped Markdown business rules and user flows into a CI-verified state graph, stdio MCP server, and interactive screen tree for Claude Code, Codex, and Cursor.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Rust; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Documentation,2026-12-12T11:03:42+00:00,2026-12-12T11:37:37+00:00,https://github.com/RoTorEx/canontree,v0.1.0,2,SKILL.md,business-rules; claude-code; coding-agents; cursor; developer-tools; living-documentation; markdown; mcp; mindmap; model-context-protocol; rust-cli; spec-driven-development; state-machine; user-flows,MIT,"canontree, claude-code, coding-agents, cursor, living-documentation, markdown, mcp, model-context-protocol, spec-driven-development, state-machine"
+an,44987828,,,,2026-12-12T11:03:25+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+openbrowser-ai,44987827,,,,2026-12-12T11:32:21+00:00,2026-12-12T11:37:37+00:00,,,,,,,
+onevcs-cli,44987818,0.73.6,"Version control and remote-host abstraction for agent workflows: host-neutral change requests, sessions, and a rules system.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Rust; Topic :: Software Development :: Version Control,2026-12-12T11:02:58+00:00,2026-12-12T11:37:37+00:00,https://github.com/nickderobertis/onevcs,v0.73.6,0,,,MIT,"cli, git, github, vcs, agent"
 solvapay,44987813,,,,2026-11-15T19:04:25+00:00,,,,,,,,
 ethan-agent,44987810,0.5.403,"Ethan — Lightweight personal AI agent with memory, skills, and multi-model support",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-11-14T20:25:53+00:00,,https://github.com/llm011/ethan-agent,v0.5.403,61,ethan/defaults/skills/qcc/SKILL.md,,MIT,"agent, ai, assistant, claude, gemini, llm, memory, skills"
 planspiel,44987808,,,,,,,,,,,,
