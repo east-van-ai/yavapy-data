@@ -151318,16 +151318,16 @@ open-constructs-aws-cdk,42049742,,,,2026-10-10T06:42:45+00:00,2026-12-16T01:52:4
 maskflow-bench,42049738,,,,2026-10-10T06:42:14+00:00,2026-12-16T01:52:45+00:00,,,,,,,
 mcp-gtw,42049730,,,,2026-10-10T06:41:28+00:00,2026-12-16T01:52:45+00:00,,,,,,,
 veriscript,42049724,1.6.0,"Offline document restoration: photo/scan in, searchable PDF + honest review flags out",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics :: Graphics Conversion; Topic :: Text Processing :: Linguistic,2026-10-10T06:41:13+00:00,2026-12-16T01:52:45+00:00,https://github.com/DontHash/VeriScript,v1.6.0,0,,devanagari; document-ocr; document-restore; nepali; ocr; offline; pdf-to-markdown; python; searchable-pdf,MIT,"ocr, devanagari, nepali, document-restore, searchable-pdf, offline"
-maskflow-sdk,42049714,,,,,,,,,,,,
-journalcheck,42049694,,,,,,,,,,,,
-racoogent,42049679,,,,,,,,,,,,
-layout-canvas,42049633,,,,,,,,,,,,
-wccls,42049583,,,,,,,,,,,,
-skylakegrep,42049542,,,,,,,,,,,,
-playground-data,42049517,,,,,,,,,,,,
-saferoute,42049453,,,,,,,,,,,,
-subreel,42049359,,,,,,,,,,,,
-pion-vllm-mlx,42049297,,,,,,,,,,,,
+maskflow-sdk,42049714,,,,2026-10-10T06:40:47+00:00,2026-12-16T02:07:45+00:00,,,,,,,
+journalcheck,42049694,1.0.5,"Systemd journal monitoring and notification tool with priority filtering, pattern matching and security violation detection",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: System; Topic :: System :: Logging; Topic :: System :: Monitoring; Topic :: System :: Systems Administration; Topic :: Utilities,2026-10-10T06:39:44+00:00,2026-12-16T02:07:45+00:00,https://github.com/gms1/journalcheck,v1.0.5,0,,admin; audit; journal; journald; logcheck; logging; monitoring; security; systemd,MIT,"admin, systemd, journal, logging, logcheck, monitoring, security, audit"
+racoogent,42049679,,,,2026-10-10T06:38:57+00:00,2026-12-16T02:07:45+00:00,,,,,,,
+layout-canvas,42049633,0.1.0,"Block-level, AI-native analog layout canvas: Block IR + parametric blocks + DRC/LVS/PEX verification + Virtuoso export.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Electronic Design Automation (EDA),2026-10-10T06:37:20+00:00,2026-12-16T02:07:45+00:00,https://github.com/Kairos2425/layout-canvas,v0.1.0,1,skills/layout-canvas/SKILL.md,,MIT,"analog, drc, eda, gds, layout, llm-agent, lvs, mcp, pdk, spectre, virtuoso"
+wccls,42049583,,,,2026-10-10T06:34:54+00:00,2026-12-16T02:07:45+00:00,,,,,,,
+skylakegrep,42049542,0.8.0,Fully-offline semantic search over your local files — powered by Ollama,Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Topic :: Software Development :: Libraries,2026-10-10T06:33:32+00:00,2026-12-16T02:07:45+00:00,https://github.com/danielchen26/skylakegrep,v0.8.0,0,,ai-agents; cli; code-search; embeddings; local-first; mcp; mcp-server; model-context-protocol; offline; ollama; privacy; python; rag; ripgrep; semantic-search; vector-search,Apache-2.0,"semantic-search, offline, mcp, embeddings, cli, rag"
+playground-data,42049517,,,,2026-10-10T06:32:21+00:00,2026-12-16T02:07:45+00:00,,,,,,,
+saferoute,42049453,,,,2026-10-10T06:26:27+00:00,2026-12-16T02:07:45+00:00,,,,,,,
+subreel,42049359,0.1.0,"Turn speech audio into subtitle reels: green-screen H.264, transparent WebM/ProRes, with word-by-word karaoke highlight.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.9; Topic :: Multimedia :: Sound/Audio :: Speech; Topic :: Multimedia :: Video :: Non-Linear Editor,2026-10-10T06:23:01+00:00,2026-12-16T02:07:45+00:00,https://github.com/paxoscn/subreel,v0.1.0,0,,,Apache-2.0,"subtitles, captions, karaoke, tts, asr, whisper, ffmpeg, ass, green-screen, chroma-key, video, cli"
+pion-vllm-mlx,42049297,,,,2026-10-10T06:20:42+00:00,2026-12-16T02:07:45+00:00,,,,,,,
 zyra-network,42049242,,,,,,,,,,,,
 zolva,42049196,,,,,,,,,,,,
 polyorderbooks,42049193,,,,,,,,,,,,
