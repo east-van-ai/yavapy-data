@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-attending,45183971,,,,,,,,,,,,
-zettcode-harness-agy,45183968,,,,,,,,,,,,
-alai-sh,45183963,0.1.0,A fast package and environment manager for Ansible collections.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Installation/Setup; Topic :: System :: Systems Administration,2026-11-05T07:16:54+00:00,,https://github.com/alai-sh/alai,v0.1.0,0,,,MIT,"ansible, collections, galaxy, package-manager"
-asassnv3,45183951,,,,,,,,,,,,
-norbix,45183946,,,,2026-11-18T06:54:40+00:00,,,,,,,,
-mfa-servicenow-mcp,45183940,,,,2026-12-08T23:56:55+00:00,,,,,,,,
-pulse-ai-cli,45183939,0.2.0,Pulse CLI — document extraction from your terminal (runpulse.com),Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-11-13T01:54:18+00:00,,,,,,,,"cli, document-extraction, ocr, pdf, pulse"
-vf-hive-serve,45183934,,,,2026-11-25T13:08:20+00:00,,,,,,,,
-vf-hive-apispec,45183932,,,,,,,,,,,,
-vf-hive-author,45183930,,,,2026-11-25T13:08:16+00:00,,,,,,,,
+attending,45183971,,,,2026-12-16T02:01:54+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+zettcode-harness-agy,45183968,,,,2026-12-16T02:01:52+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+alai-sh,45183963,0.2.0,A fast package and environment manager for Ansible collections.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Installation/Setup; Topic :: System :: Systems Administration,2026-12-16T02:01:48+00:00,2026-12-16T02:37:35+00:00,https://github.com/alai-sh/alai,v0.2.0,0,,,MIT,"ansible, collections, galaxy, package-manager"
+asassnv3,45183951,,,,2026-12-16T02:01:30+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+norbix,45183946,,,,2026-12-16T02:01:26+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+mfa-servicenow-mcp,45183940,,,,2026-12-16T02:01:20+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+pulse-ai-cli,45183939,2.0.1,"Pulse API v2 — document processing, pipelines and evals from the terminal",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-12-16T02:01:20+00:00,2026-12-16T02:37:35+00:00,https://github.com/Pulse-Software-Corp/pulse-ai-cli,,,,,MIT,"cli, document-extraction, ocr, pdf, pulse"
+vf-hive-serve,45183934,,,,2026-12-16T02:00:58+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+vf-hive-apispec,45183932,,,,2026-12-16T02:00:58+00:00,2026-12-16T02:37:35+00:00,,,,,,,
+vf-hive-author,45183930,,,,2026-12-16T02:00:58+00:00,2026-12-16T02:37:35+00:00,,,,,,,
 mobileauto-pro,45183928,,,,,,,,,,,,
 vf-hive-app,45183927,,,,2026-11-25T13:08:17+00:00,,,,,,,,
 vf-hive-prep,45183925,,,,2026-11-25T13:08:16+00:00,,,,,,,,
