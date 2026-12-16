@@ -1,5 +1,9 @@
 # YavaPy data
 
+**Moved.** This repository now lives at
+[github.com/yavapy/yavapy-data](https://github.com/yavapy/yavapy-data). This copy
+stops at its last harvest, on December 16, 2026, and is archived.
+
 The data behind YavaPy, which aggregates the Agent Skills that live beside
 published Python command-line tools. The aggregation is virtual: each row
 points to a skill in its own repository and never copies it. Two CSV files.
